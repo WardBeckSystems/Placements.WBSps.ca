@@ -1,0 +1,564 @@
+{
+ "key": "airport",
+ "name": "AIRPORT",
+ "rack": "places",
+ "col": "PUBLIC",
+ "what": "an airport terminal: paging mics at the gate podiums round a hub, check-in, security and baggage behind, evacuation zones, the listener at the central information desk facing the gates",
+ "half": [
+  60,
+  40
+ ],
+ "room": [
+  0.15,
+  0.4
+ ],
+ "hall": true,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "GATE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.771,
+   "y": 0.28
+  },
+  {
+   "ch": 2,
+   "name": "GATE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.628,
+   "y": 0.527
+  },
+  {
+   "ch": 3,
+   "name": "GATE 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.41,
+   "y": 0.71
+  },
+  {
+   "ch": 4,
+   "name": "GATE 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.142,
+   "y": 0.808
+  },
+  {
+   "ch": 5,
+   "name": "GATE 5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.142,
+   "y": 0.808
+  },
+  {
+   "ch": 6,
+   "name": "GATE 6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.41,
+   "y": 0.71
+  },
+  {
+   "ch": 7,
+   "name": "GATE 7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.628,
+   "y": 0.527
+  },
+  {
+   "ch": 8,
+   "name": "GATE 8",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.771,
+   "y": 0.28
+  },
+  {
+   "ch": 9,
+   "name": "INFO",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.05
+  },
+  {
+   "ch": 10,
+   "name": "SECURITY",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": -0.65
+  },
+  {
+   "ch": 11,
+   "name": "BAGGAGE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": -0.7
+  },
+  {
+   "ch": 12,
+   "name": "CURBSIDE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.95
+  },
+  {
+   "ch": 13,
+   "name": "CHECK-IN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": -0.7
+  },
+  {
+   "ch": 14,
+   "name": "FIRE CMD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.25,
+   "y": -0.3
+  },
+  {
+   "ch": 15,
+   "name": "AMB L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.85,
+   "y": 0.1
+  },
+  {
+   "ch": 16,
+   "name": "AMB R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": 0.1
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    10
+   ],
+   "size": [
+    170,
+    130
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -80,
+     52
+    ],
+    [
+     80,
+     52
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 0.8
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -80,
+     66
+    ],
+    [
+     80,
+     66
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 0.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 58,
+   "rz": 40,
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 18,
+   "rz": 12,
+   "fill": "#9aa0a8"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    -5
+   ],
+   "size": [
+    100,
+    60
+   ],
+   "step": 6,
+   "stroke": "@edge",
+   "w": 0.3
+  },
+  {
+   "t": "box",
+   "at": [
+    -46.2,
+    11.2
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -49.89600000000001,
+     12.096
+    ],
+    [
+     -66.125,
+     16.099999999999998
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    -37.7,
+    21.1
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -40.71600000000001,
+     22.788000000000004
+    ],
+    [
+     -53.934999999999995,
+     30.129999999999995
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    -24.6,
+    28.4
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -26.568000000000005,
+     30.672
+    ],
+    [
+     -35.19,
+     40.59499999999999
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8.5,
+    32.3
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -9.18,
+     34.884
+    ],
+    [
+     -12.19,
+     46.23
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    8.5,
+    32.3
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     9.18,
+     34.884
+    ],
+    [
+     12.19,
+     46.23
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    24.6,
+    28.4
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     26.568000000000005,
+     30.672
+    ],
+    [
+     35.19,
+     40.59499999999999
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    37.7,
+    21.1
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     40.71600000000001,
+     22.788000000000004
+    ],
+    [
+     53.934999999999995,
+     30.129999999999995
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "box",
+   "at": [
+    46.2,
+    11.2
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     49.89600000000001,
+     12.096
+    ],
+    [
+     66.125,
+     16.099999999999998
+    ]
+   ],
+   "width": 3,
+   "fill": "#8a8f96"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -56,
+     -16
+    ],
+    [
+     56,
+     -16
+    ]
+   ],
+   "h": 1.2,
+   "fill": "#5a5f66",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -30,
+    -28
+   ],
+   "size": [
+    24,
+    4
+   ],
+   "h": 1.0,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -26
+   ],
+   "size": [
+    10,
+    3
+   ],
+   "h": 1.6,
+   "fill": "#5a5f66",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    30,
+    -28
+   ],
+   "r": 4,
+   "rz": 2,
+   "fill": "#3a3d42",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -60,
+     -40
+    ],
+    [
+     60,
+     -40
+    ]
+   ],
+   "h": 12,
+   "fill": "@glass",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    1.8
+   ],
+   "s": "INFO",
+   "size": 1.6,
+   "fill": "@legend",
+   "y": 1.2
+  }
+ ]
+}

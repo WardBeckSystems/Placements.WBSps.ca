@@ -1,0 +1,372 @@
+{
+ "key": "coastalrow",
+ "name": "BEACH SPRINT",
+ "rack": "sports",
+ "col": "WATER",
+ "what": "the coastal rowing beach sprint: run, row out to the turning buoys and back, the listener at the finish line on the sand facing the sea",
+ "half": [
+  60,
+  290
+ ],
+ "near": 15,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "CREW A",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.1,
+   "y": 0.034
+  },
+  {
+   "ch": 2,
+   "name": "CREW B",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.1,
+   "y": 0.034
+  },
+  {
+   "ch": 3,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.028
+  },
+  {
+   "ch": 4,
+   "name": "BOAT A",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.1,
+   "y": 0.103
+  },
+  {
+   "ch": 5,
+   "name": "BOAT B",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.1,
+   "y": 0.103
+  },
+  {
+   "ch": 6,
+   "name": "SHORE",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.138
+  },
+  {
+   "ch": 7,
+   "name": "SURF",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.259
+  },
+  {
+   "ch": 8,
+   "name": "LANE A",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.133,
+   "y": 0.483
+  },
+  {
+   "ch": 9,
+   "name": "LANE B",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.133,
+   "y": 0.483
+  },
+  {
+   "ch": 10,
+   "name": "BUOY A",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.133,
+   "y": 0.931
+  },
+  {
+   "ch": 11,
+   "name": "BUOY B",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.133,
+   "y": 0.931
+  },
+  {
+   "ch": 12,
+   "name": "UMPIRE",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.4,
+   "y": 0.759
+  },
+  {
+   "ch": 13,
+   "name": "JUDGE",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.333,
+   "y": 0.0
+  },
+  {
+   "ch": 14,
+   "name": "STARTER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.267,
+   "y": 0.021
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.667,
+   "y": -0.028
+  },
+  {
+   "ch": 16,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.667,
+   "y": -0.028
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    140
+   ],
+   "size": [
+    160,
+    340
+   ],
+   "fill": "#2a6a96"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    10
+   ],
+   "size": [
+    160,
+    40
+   ],
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    32
+   ],
+   "size": [
+    160,
+    8
+   ],
+   "fill": "#c9b98a"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    40
+   ],
+   "size": [
+    160,
+    10
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    75
+   ],
+   "size": [
+    160,
+    8
+   ],
+   "fill": "#bfdced"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     30
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -14,
+     8
+    ],
+    [
+     14,
+     8
+    ]
+   ],
+   "stroke": "#c0392b",
+   "w": 2
+  },
+  {
+   "t": "circle",
+   "at": [
+    -8,
+    270
+   ],
+   "r": 1,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    8,
+    270
+   ],
+   "r": 1,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -8,
+    140
+   ],
+   "r": 1,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    8,
+    140
+   ],
+   "r": 1,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -14,
+    60
+   ],
+   "r": 0.6,
+   "fill": "#f2c230"
+  },
+  {
+   "t": "circle",
+   "at": [
+    14,
+    60
+   ],
+   "r": 0.6,
+   "fill": "#f2c230"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -14,
+    200
+   ],
+   "r": 0.6,
+   "fill": "#f2c230"
+  },
+  {
+   "t": "circle",
+   "at": [
+    14,
+    200
+   ],
+   "r": 0.6,
+   "fill": "#f2c230"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -6,
+    30
+   ],
+   "size": [
+    2,
+    7.5
+   ],
+   "fill": "@board"
+  },
+  {
+   "t": "rect",
+   "at": [
+    6,
+    30
+   ],
+   "size": [
+    2,
+    7.5
+   ],
+   "fill": "@board"
+  },
+  {
+   "t": "box",
+   "at": [
+    -20,
+    0
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 2.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    30,
+    -6
+   ],
+   "size": [
+    50,
+    5
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -34,
+    -6
+   ],
+   "size": [
+    30,
+    5
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

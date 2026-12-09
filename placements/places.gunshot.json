@@ -1,0 +1,625 @@
+{
+ "key": "gunshot",
+ "name": "GUNSHOT MAP",
+ "rack": "places",
+ "col": "MAPS",
+ "what": "a city grid with acoustic sensors on rooftops triangulating a shot, the listener at the operations room facing north",
+ "half": [
+  1500,
+  1500
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "ROOF 1",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.667,
+   "y": 0.667
+  },
+  {
+   "ch": 2,
+   "name": "ROOF 2",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.2,
+   "y": 0.867
+  },
+  {
+   "ch": 3,
+   "name": "ROOF 3",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.467,
+   "y": 0.8
+  },
+  {
+   "ch": 4,
+   "name": "ROOF 4",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.833,
+   "y": 0.467
+  },
+  {
+   "ch": 5,
+   "name": "ROOF 5",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.867,
+   "y": 0.2
+  },
+  {
+   "ch": 6,
+   "name": "ROOF 6",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.333,
+   "y": 0.333
+  },
+  {
+   "ch": 7,
+   "name": "ROOF 7",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.233,
+   "y": 0.3
+  },
+  {
+   "ch": 8,
+   "name": "ROOF 8",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.733,
+   "y": -0.067
+  },
+  {
+   "ch": 9,
+   "name": "ROOF 9",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.7,
+   "y": -0.333
+  },
+  {
+   "ch": 10,
+   "name": "ROOF 10",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.167,
+   "y": -0.167
+  },
+  {
+   "ch": 11,
+   "name": "ROOF 11",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.433,
+   "y": -0.267
+  },
+  {
+   "ch": 12,
+   "name": "ROOF 12",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.8,
+   "y": -0.533
+  },
+  {
+   "ch": 13,
+   "name": "ROOF 13",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.467,
+   "y": -0.8
+  },
+  {
+   "ch": 14,
+   "name": "ROOF 14",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.267,
+   "y": -0.767
+  },
+  {
+   "ch": 15,
+   "name": "SHOT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.1,
+   "y": 0.1
+  },
+  {
+   "ch": 16,
+   "name": "PATROL",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.133,
+   "y": -0.633
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    3600,
+    3600
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    3600,
+    3600
+   ],
+   "step": 100,
+   "stroke": "#6a6d72",
+   "w": 0.5
+  },
+  {
+   "t": "box",
+   "at": [
+    -1650,
+    -50
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 45,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1450,
+    -1450
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 18,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1450,
+    -1250
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 18,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1050,
+    -1650
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 12,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -850,
+    -1050
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 45,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -650,
+    150
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 18,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -650,
+    550
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 45,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    550,
+    -650
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    750,
+    1550
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 12,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1150,
+    -850
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 45,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1350,
+    -1250
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 12,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1750,
+    1350
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 45,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1750,
+    1750
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    50,
+    -650
+   ],
+   "size": [
+    600,
+    400
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -1800,
+     900
+    ],
+    [
+     -600,
+     1100
+    ],
+    [
+     400,
+     800
+    ],
+    [
+     1800,
+     1300
+    ]
+   ],
+   "width": 120,
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -650
+   ],
+   "s": "PARK",
+   "size": 80,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -1000,
+    1000
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -300,
+    1300
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    700,
+    1200
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1250,
+    700
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -1300,
+    300
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -500,
+    500
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    350,
+    450
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1100,
+    -100
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -1050,
+    -500
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -250,
+    -250
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    650,
+    -400
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1200,
+    -800
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -700,
+    -1200
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    400,
+    -1150
+   ],
+   "r": 35,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -500,
+     500
+    ],
+    [
+     150,
+     150
+    ]
+   ],
+   "stroke": "#e0a030",
+   "w": 0.8
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     350,
+     450
+    ],
+    [
+     150,
+     150
+    ]
+   ],
+   "stroke": "#e0a030",
+   "w": 0.8
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -250,
+     -250
+    ],
+    [
+     150,
+     150
+    ]
+   ],
+   "stroke": "#e0a030",
+   "w": 0.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    150,
+    150
+   ],
+   "r": 90,
+   "stroke": "#c8443a",
+   "w": 1.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    150,
+    150
+   ],
+   "r": 30,
+   "fill": "#c8443a"
+  },
+  {
+   "t": "text",
+   "at": [
+    150,
+    300
+   ],
+   "s": "SHOT",
+   "size": 70,
+   "fill": "#c8443a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    60,
+    60
+   ],
+   "h": 20,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

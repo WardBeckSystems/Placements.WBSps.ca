@@ -1,0 +1,431 @@
+{
+ "key": "croquet",
+ "name": "CROQUET",
+ "rack": "sports",
+ "col": "HISTORIC",
+ "what": "a croquet lawn with its six hoops and centre peg, the listener the referee at the near boundary facing up the lawn",
+ "half": [
+  16,
+  34
+ ],
+ "near": 6,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HOOP 1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.4,
+   "y": 0.22
+  },
+  {
+   "ch": 2,
+   "name": "HOOP 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.4,
+   "y": 0.22
+  },
+  {
+   "ch": 3,
+   "name": "HOOP 3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.4,
+   "y": 0.78
+  },
+  {
+   "ch": 4,
+   "name": "HOOP 4",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.4,
+   "y": 0.78
+  },
+  {
+   "ch": 5,
+   "name": "HOOP 5",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.34
+  },
+  {
+   "ch": 6,
+   "name": "HOOP 6",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.66
+  },
+  {
+   "ch": 7,
+   "name": "PEG",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.5
+  },
+  {
+   "ch": 8,
+   "name": "STRIKER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.19,
+   "y": 0.26
+  },
+  {
+   "ch": 9,
+   "name": "PARTNER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.19,
+   "y": 0.38
+  },
+  {
+   "ch": 10,
+   "name": "OPP 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.62,
+   "y": 0.59
+  },
+  {
+   "ch": 11,
+   "name": "OPP 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.62,
+   "y": 0.59
+  },
+  {
+   "ch": 12,
+   "name": "BENCH",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.84,
+   "y": 0.48
+  },
+  {
+   "ch": 13,
+   "name": "TENT L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.75,
+   "y": 0.06
+  },
+  {
+   "ch": 14,
+   "name": "TENT R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": 0.06
+  },
+  {
+   "ch": 15,
+   "name": "FAR END",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.94
+  },
+  {
+   "ch": 16,
+   "name": "REF",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": -0.01
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    17
+   ],
+   "size": [
+    36,
+    40
+   ],
+   "fill": "#4e8a52"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    17
+   ],
+   "size": [
+    25.6,
+    32
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    17
+   ],
+   "size": [
+    25.6,
+    32
+   ],
+   "stroke": "#f4f4f4",
+   "w": 1.4
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    3
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    7
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    11
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    15
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    19
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    23
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    27
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    31
+   ],
+   "size": [
+    25.6,
+    2
+   ],
+   "fill": "#43814b"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6.45,
+     7.4
+    ],
+    [
+     -6.3500000000000005,
+     7.4
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.3500000000000005,
+     7.4
+    ],
+    [
+     6.45,
+     7.4
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.3500000000000005,
+     26.6
+    ],
+    [
+     6.45,
+     26.6
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6.45,
+     26.6
+    ],
+    [
+     -6.3500000000000005,
+     26.6
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.05,
+     11.51
+    ],
+    [
+     0.05,
+     11.51
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.05,
+     22.490000000000002
+    ],
+    [
+     0.05,
+     22.490000000000002
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    17
+   ],
+   "size": [
+    0.05,
+    0.05
+   ],
+   "h": 0.46,
+   "fill": "#d8b040"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    17
+   ],
+   "r": 0.2,
+   "stroke": "#d8b040"
+  },
+  {
+   "t": "box",
+   "at": [
+    -14,
+    17
+   ],
+   "size": [
+    1.2,
+    4
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.6
+   ],
+   "size": [
+    1.2,
+    0.8
+   ],
+   "h": 0.9,
+   "fill": "@board"
+  },
+  {
+   "t": "text",
+   "at": [
+    -6.4,
+    6.4
+   ],
+   "s": "1",
+   "size": 0.8,
+   "fill": "#f4f4f4"
+  }
+ ]
+}

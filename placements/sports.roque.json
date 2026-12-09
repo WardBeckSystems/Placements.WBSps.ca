@@ -1,0 +1,452 @@
+{
+ "key": "roque",
+ "name": "ROQUE",
+ "rack": "sports",
+ "col": "HISTORIC",
+ "what": "a roque court of packed clay inside its cushioned border, the listener the referee at the near border facing across",
+ "half": [
+  11,
+  12
+ ],
+ "near": 5,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "STAKE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.77,
+   "y": 0.47
+  },
+  {
+   "ch": 2,
+   "name": "STAKE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.77,
+   "y": 0.47
+  },
+  {
+   "ch": 3,
+   "name": "ARCH 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.58,
+   "y": 0.27
+  },
+  {
+   "ch": 4,
+   "name": "ARCH 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.58,
+   "y": 0.67
+  },
+  {
+   "ch": 5,
+   "name": "ARCH C1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.31,
+   "y": 0.47
+  },
+  {
+   "ch": 6,
+   "name": "ARCH C2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.31,
+   "y": 0.47
+  },
+  {
+   "ch": 7,
+   "name": "CROWN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.37
+  },
+  {
+   "ch": 8,
+   "name": "PLAYER 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.27,
+   "y": 0.67
+  },
+  {
+   "ch": 9,
+   "name": "PLAYER 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.27,
+   "y": 0.25
+  },
+  {
+   "ch": 10,
+   "name": "BORDER L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.82,
+   "y": 0.17
+  },
+  {
+   "ch": 11,
+   "name": "BORDER R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.72,
+   "y": 0.66
+  },
+  {
+   "ch": 12,
+   "name": "BORDER F",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.86
+  },
+  {
+   "ch": 13,
+   "name": "REF",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": -0.03
+  },
+  {
+   "ch": 14,
+   "name": "BENCH L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.55,
+   "y": -0.25
+  },
+  {
+   "ch": 15,
+   "name": "BENCH R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.55,
+   "y": -0.25
+  },
+  {
+   "ch": 16,
+   "name": "FAR SIDE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.96
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    5.6
+   ],
+   "size": [
+    24,
+    16
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -7.32,
+     1.0499999999999998
+    ],
+    [
+     7.32,
+     1.0499999999999998
+    ],
+    [
+     9.15,
+     2.88
+    ],
+    [
+     9.15,
+     8.319999999999999
+    ],
+    [
+     7.32,
+     10.149999999999999
+    ],
+    [
+     -7.32,
+     10.149999999999999
+    ],
+    [
+     -9.15,
+     8.319999999999999
+    ],
+    [
+     -9.15,
+     2.88
+    ]
+   ],
+   "fill": "#c9b48a"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -7.32,
+     1.0499999999999998
+    ],
+    [
+     7.32,
+     1.0499999999999998
+    ],
+    [
+     9.15,
+     2.88
+    ],
+    [
+     9.15,
+     8.319999999999999
+    ],
+    [
+     7.32,
+     10.149999999999999
+    ],
+    [
+     -7.32,
+     10.149999999999999
+    ],
+    [
+     -9.15,
+     8.319999999999999
+    ],
+    [
+     -9.15,
+     2.88
+    ],
+    [
+     -7.32,
+     1.0499999999999998
+    ]
+   ],
+   "h": 0.2,
+   "fill": "#8a8577",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6.45,
+     3.1999999999999997
+    ],
+    [
+     -6.3500000000000005,
+     3.1999999999999997
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6.45,
+     8.0
+    ],
+    [
+     -6.3500000000000005,
+     8.0
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.3500000000000005,
+     3.1999999999999997
+    ],
+    [
+     6.45,
+     3.1999999999999997
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.3500000000000005,
+     8.0
+    ],
+    [
+     6.45,
+     8.0
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3.4499999999999997,
+     5.6
+    ],
+    [
+     -3.35,
+     5.6
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     3.35,
+     5.6
+    ],
+    [
+     3.4499999999999997,
+     5.6
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.25,
+     4.3999999999999995
+    ],
+    [
+     -1.15,
+     4.3999999999999995
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     1.15,
+     6.8
+    ],
+    [
+     1.25,
+     6.8
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -7.95,
+     5.6
+    ],
+    [
+     -7.8500000000000005,
+     5.6
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     7.8500000000000005,
+     5.6
+    ],
+    [
+     7.95,
+     5.6
+    ]
+   ],
+   "h": 0.25,
+   "fill": "#f4f4f4",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8.5,
+    5.6
+   ],
+   "size": [
+    0.05,
+    0.05
+   ],
+   "h": 0.5,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "box",
+   "at": [
+    8.5,
+    5.6
+   ],
+   "size": [
+    0.05,
+    0.05
+   ],
+   "h": 0.5,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.6
+   ],
+   "size": [
+    3,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     5.3
+    ],
+    [
+     0,
+     5.8999999999999995
+    ]
+   ],
+   "stroke": "#7a6a4a",
+   "w": 0.5
+  }
+ ]
+}

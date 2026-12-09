@@ -1,0 +1,312 @@
+{
+ "key": "wrestling",
+ "name": "WRESTLING",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "a wrestling mat (freestyle and Greco-Roman) in its arena, the listener the referee in the circle facing the far corner",
+ "half": [
+  8.5,
+  8.5
+ ],
+ "room": [
+  0.15,
+  0.45
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "RED",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.07,
+   "y": 0.05
+  },
+  {
+   "ch": 2,
+   "name": "BLUE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.07,
+   "y": 0.05
+  },
+  {
+   "ch": 3,
+   "name": "TAKEDOWN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.24
+  },
+  {
+   "ch": 4,
+   "name": "ZONE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": -0.35
+  },
+  {
+   "ch": 5,
+   "name": "ZONE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": 0.35
+  },
+  {
+   "ch": 6,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.8
+  },
+  {
+   "ch": 7,
+   "name": "JUDGE",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.21,
+   "y": -0.8
+  },
+  {
+   "ch": 8,
+   "name": "CHAIR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.75,
+   "y": -0.24
+  },
+  {
+   "ch": 9,
+   "name": "CORNER R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.69,
+   "y": 0.69
+  },
+  {
+   "ch": 10,
+   "name": "CORNER B",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.69,
+   "y": -0.69
+  },
+  {
+   "ch": 11,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.76,
+   "y": 0.24
+  },
+  {
+   "ch": 12,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.76,
+   "y": 0.24
+  },
+  {
+   "ch": 13,
+   "name": "CROWD F",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.85
+  },
+  {
+   "ch": 14,
+   "name": "CROWD N",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.35,
+   "y": -0.8
+  },
+  {
+   "ch": 15,
+   "name": "MAT",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.24
+  },
+  {
+   "ch": 16,
+   "name": "PA",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.33,
+   "y": 0.78
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.1,
+   "to": 1.4,
+   "tiers": 5,
+   "rise": 0.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    14,
+    14
+   ],
+   "fill": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 4.5,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 3.5,
+   "fill": "#e8c23a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.5,
+   "stroke": "#f4f4f4",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -0.5,
+     0
+    ],
+    [
+     0.5,
+     0
+    ]
+   ],
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -6,
+     6
+    ],
+    [
+     -4.5,
+     6
+    ],
+    [
+     -6,
+     4.5
+    ]
+   ],
+   "fill": "#c8362e"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     6,
+     -6
+    ],
+    [
+     4.5,
+     -6
+    ],
+    [
+     6,
+     -4.5
+    ]
+   ],
+   "fill": "#2f5fa8",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -7
+   ],
+   "size": [
+    5,
+    0.8
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6.6,
+    6.6
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    6.6,
+    -6.6
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6.8,
+    -2
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.6,
+   "fill": "@board"
+  }
+ ]
+}

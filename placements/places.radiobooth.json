@@ -1,0 +1,361 @@
+{
+ "key": "radiobooth",
+ "name": "RADIO BOOTH",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "an on-air radio studio: the host's mic on its arm, guests across the desk, phone-ins and the producer through the glass, the listener at the host's mic facing the guests",
+ "half": [
+  2.5,
+  2.5
+ ],
+ "room": [
+  0.04,
+  0.1
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HOST",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.12
+  },
+  {
+   "ch": 2,
+   "name": "GUEST 1",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.3,
+   "y": 0.6
+  },
+  {
+   "ch": 3,
+   "name": "GUEST 2",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.65
+  },
+  {
+   "ch": 4,
+   "name": "GUEST 3",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.3,
+   "y": 0.6
+  },
+  {
+   "ch": 5,
+   "name": "COHOST",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.6,
+   "y": 0.25
+  },
+  {
+   "ch": 6,
+   "name": "PHONE 1",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.85,
+   "y": -0.2
+  },
+  {
+   "ch": 7,
+   "name": "PHONE 2",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.85,
+   "y": -0.4
+  },
+  {
+   "ch": 8,
+   "name": "PHONE 3",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.7,
+   "y": -0.6
+  },
+  {
+   "ch": 9,
+   "name": "PHONE 4",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.5,
+   "y": -0.78
+  },
+  {
+   "ch": 10,
+   "name": "PRODUCER",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.8,
+   "y": 0.35
+  },
+  {
+   "ch": 11,
+   "name": "NEWS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": -0.1
+  },
+  {
+   "ch": 12,
+   "name": "REMOTE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": -0.6
+  },
+  {
+   "ch": 13,
+   "name": "PLAYOUT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": -0.3
+  },
+  {
+   "ch": 14,
+   "name": "CUE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.4
+  },
+  {
+   "ch": 15,
+   "name": "NETWORK",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.2,
+   "y": -0.85
+  },
+  {
+   "ch": 16,
+   "name": "TRAFFIC",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.2,
+   "y": 0.9
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    5.4,
+    5.4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.7,
+     2.7
+    ],
+    [
+     2.7,
+     2.7
+    ]
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     2.7,
+     -2.7
+    ],
+    [
+     2.7,
+     2.7
+    ]
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     2.68,
+     -0.6
+    ],
+    [
+     2.68,
+     1.6
+    ]
+   ],
+   "h": 1.2,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 0.9
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -1.6,
+     0.4
+    ],
+    [
+     1.6,
+     0.4
+    ],
+    [
+     1.2,
+     2.0
+    ],
+    [
+     -1.2,
+     2.0
+    ]
+   ],
+   "fill": "#c89a5b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.3
+   ],
+   "size": [
+    1.8,
+    0.5
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.2,
+    -0.4
+   ],
+   "size": [
+    0.6,
+    1.2
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.4,
+     0.55
+    ],
+    [
+     0.4,
+     0.55
+    ]
+   ],
+   "h": 0.35,
+   "fill": "#14202c",
+   "stroke": "@edge",
+   "y": 0.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.75,
+    1.5
+   ],
+   "r": 0.05,
+   "fill": "#1b1d22",
+   "y": 1.1
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1.62
+   ],
+   "r": 0.05,
+   "fill": "#1b1d22",
+   "y": 1.1
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.75,
+    1.5
+   ],
+   "r": 0.05,
+   "fill": "#1b1d22",
+   "y": 1.1
+  },
+  {
+   "t": "box",
+   "at": [
+    -0.75,
+    2.3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    2.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0.75,
+    2.3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    2.6
+   ],
+   "s": "ON AIR",
+   "size": 0.3,
+   "fill": "#d94a3a",
+   "y": 2.2
+  }
+ ]
+}

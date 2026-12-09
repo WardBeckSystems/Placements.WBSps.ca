@@ -1,0 +1,441 @@
+{
+ "key": "infrasound",
+ "name": "INFRASOUND",
+ "rack": "places",
+ "col": "SCIENCE",
+ "what": "a volcano monitoring network: infrasound stations round the crater rim and a small array on the flank, the listener at the array's centre facing the crater",
+ "half": [
+  3000,
+  3000
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "RIM N",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.867
+  },
+  {
+   "ch": 2,
+   "name": "RIM NE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.259,
+   "y": 0.759
+  },
+  {
+   "ch": 3,
+   "name": "RIM E",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.367,
+   "y": 0.5
+  },
+  {
+   "ch": 4,
+   "name": "RIM SE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.259,
+   "y": 0.241
+  },
+  {
+   "ch": 5,
+   "name": "RIM S",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.083,
+   "y": 0.133
+  },
+  {
+   "ch": 6,
+   "name": "RIM SW",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.259,
+   "y": 0.241
+  },
+  {
+   "ch": 7,
+   "name": "RIM W",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.367,
+   "y": 0.5
+  },
+  {
+   "ch": 8,
+   "name": "RIM NW",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.259,
+   "y": 0.759
+  },
+  {
+   "ch": 9,
+   "name": "ARRAY C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.0
+  },
+  {
+   "ch": 10,
+   "name": "ARRAY N",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.073
+  },
+  {
+   "ch": 11,
+   "name": "ARRAY SW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.063,
+   "y": -0.037
+  },
+  {
+   "ch": 12,
+   "name": "ARRAY SE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.063,
+   "y": -0.037
+  },
+  {
+   "ch": 13,
+   "name": "VENT",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.5
+  },
+  {
+   "ch": 14,
+   "name": "LAVA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.317
+  },
+  {
+   "ch": 15,
+   "name": "LAHAR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.333,
+   "y": -0.05
+  },
+  {
+   "ch": 16,
+   "name": "VILLAGE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.533,
+   "y": -0.6
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    9000,
+    9000
+   ],
+   "fill": "#6e6a5e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 2800,
+   "fill": "#7a7462",
+   "stroke": "#8a8270",
+   "w": 0.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 2100,
+   "fill": "#6a6558",
+   "stroke": "#8a8270",
+   "w": 0.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 1500,
+   "fill": "#5e5850",
+   "stroke": "#8a8270",
+   "w": 0.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 900,
+   "fill": "#4f4943",
+   "stroke": "#8a8270",
+   "w": 0.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 350,
+   "fill": "#2a2522",
+   "stroke": "#8a8270"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1500
+   ],
+   "r": 120,
+   "fill": "#c8443a"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     1150
+    ],
+    [
+     -300,
+     800
+    ],
+    [
+     -900,
+     0
+    ],
+    [
+     -1400,
+     -900
+    ],
+    [
+     -1800,
+     -2000
+    ]
+   ],
+   "width": 60,
+   "fill": "#8a7a5a"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     250,
+     1300
+    ],
+    [
+     700,
+     900
+    ],
+    [
+     1100,
+     500
+    ]
+   ],
+   "width": 90,
+   "fill": "#3a2a24"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.0,
+    2600.0
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    777.8174593052022,
+    2277.817459305202
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1100.0,
+    1500.0
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    777.8174593052023,
+    722.1825406947978
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -250,
+    400
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -777.8174593052022,
+    722.1825406947976
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -1100.0,
+    1499.9999999999998
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -777.8174593052024,
+    2277.817459305202
+   ],
+   "r": 50,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    220
+   ],
+   "r": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -190,
+    -110
+   ],
+   "r": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    190,
+    -110
+   ],
+   "r": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -250
+   ],
+   "size": [
+    40,
+    30
+   ],
+   "h": 4,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -420
+   ],
+   "s": "OBSERVATORY",
+   "size": 120
+  },
+  {
+   "t": "box",
+   "at": [
+    -1600,
+    -1800
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "h": 8,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -1600,
+    -2050
+   ],
+   "s": "VILLAGE",
+   "size": 150
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    2020
+   ],
+   "s": "CRATER",
+   "size": 150,
+   "fill": "#f4f4f4"
+  }
+ ]
+}

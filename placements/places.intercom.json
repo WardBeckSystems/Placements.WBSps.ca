@@ -1,0 +1,425 @@
+{
+ "key": "intercom",
+ "name": "INTERCOM",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a TV production control room on an IP intercom matrix: director, crew, floor manager and cameras on headsets, program feed under them, the listener in the director's chair facing the monitor wall",
+ "half": [
+  6,
+  5
+ ],
+ "room": [
+  0.04,
+  0.12
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "DIRECTOR",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.08
+  },
+  {
+   "ch": 2,
+   "name": "TD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": 0.08
+  },
+  {
+   "ch": 3,
+   "name": "ASST DIR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": 0.08
+  },
+  {
+   "ch": 4,
+   "name": "PRODUCER",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.25,
+   "y": -0.3
+  },
+  {
+   "ch": 5,
+   "name": "FLOOR MG",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0,
+   "y": 0.95
+  },
+  {
+   "ch": 6,
+   "name": "CAM 1",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.75,
+   "y": 0.6
+  },
+  {
+   "ch": 7,
+   "name": "CAM 2",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.85
+  },
+  {
+   "ch": 8,
+   "name": "CAM 3",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": 0.85
+  },
+  {
+   "ch": 9,
+   "name": "CAM 4",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.75,
+   "y": 0.6
+  },
+  {
+   "ch": 10,
+   "name": "PGM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.6
+  },
+  {
+   "ch": 11,
+   "name": "GFX",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": 0.1
+  },
+  {
+   "ch": 12,
+   "name": "REPLAY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.85,
+   "y": -0.2
+  },
+  {
+   "ch": 13,
+   "name": "AUDIO",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": -0.15
+  },
+  {
+   "ch": 14,
+   "name": "LIGHTING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.65,
+   "y": 0.15
+  },
+  {
+   "ch": 15,
+   "name": "IFB",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": -0.6
+  },
+  {
+   "ch": 16,
+   "name": "MATRIX",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.85
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    12.4,
+    10.4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -5.5,
+     4.6
+    ],
+    [
+     5.5,
+     4.6
+    ]
+   ],
+   "h": 2.8,
+   "fill": "#14202c",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -3.6,
+    4.58
+   ],
+   "size": [
+    1.4,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1.8,
+    4.58
+   ],
+   "size": [
+    1.4,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    1.8,
+    4.58
+   ],
+   "size": [
+    1.4,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    3.6,
+    4.58
+   ],
+   "size": [
+    1.4,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    4.58
+   ],
+   "size": [
+    1.8,
+    0.04
+   ],
+   "fill": "#2b6cb0",
+   "y": 0.9
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    4.5
+   ],
+   "s": "PGM",
+   "size": 0.3,
+   "fill": "#d94a3a",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.2
+   ],
+   "size": [
+    9,
+    1.0
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -1.6
+   ],
+   "size": [
+    7,
+    0.9
+   ],
+   "h": 0.95,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -2.1
+   ],
+   "size": [
+    7,
+    0.4
+   ],
+   "h": 0.3,
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4.2,
+    0
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.1,
+    0.4
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    2.1,
+    0.4
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3.9,
+    0.4
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -4.5
+   ],
+   "size": [
+    3,
+    0.8
+   ],
+   "h": 2.1,
+   "fill": "#30333a",
+   "top": "#3a3d42",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -4.1
+   ],
+   "s": "MATRIX",
+   "size": 0.3,
+   "fill": "@legend",
+   "y": 2.2
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.2,
+     -5.2
+    ],
+    [
+     6.2,
+     5.2
+    ]
+   ],
+   "h": 2.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.18,
+     -1.5
+    ],
+    [
+     6.18,
+     1.5
+    ]
+   ],
+   "h": 1.2,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 1.0
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "key": "speechlab",
+ "name": "SPEECH LAB",
+ "rack": "places",
+ "col": "MEDICAL",
+ "what": "a speech-pathology booth with its window to the control room, the listener the client in the chair facing the therapist",
+ "half": [
+  2,
+  2
+ ],
+ "room": [
+  0.01,
+  0.03
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HEADSET",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.06,
+   "y": 0.03
+  },
+  {
+   "ch": 2,
+   "name": "NASAL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.04,
+   "y": 0.09
+  },
+  {
+   "ch": 3,
+   "name": "ORAL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.05,
+   "y": 0.11
+  },
+  {
+   "ch": 4,
+   "name": "THROAT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.04
+  },
+  {
+   "ch": 5,
+   "name": "REF 20CM",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.2
+  },
+  {
+   "ch": 6,
+   "name": "THERAPY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.625
+  },
+  {
+   "ch": 7,
+   "name": "TALKBACK",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.3,
+   "y": 0.7
+  },
+  {
+   "ch": 8,
+   "name": "CONTROL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.925
+  },
+  {
+   "ch": 9,
+   "name": "SPKR L",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.7,
+   "y": 0.5
+  },
+  {
+   "ch": 10,
+   "name": "SPKR R",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.7,
+   "y": 0.5
+  },
+  {
+   "ch": 11,
+   "name": "PARENT",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": -0.3
+  },
+  {
+   "ch": 12,
+   "name": "CAMERA",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.8,
+   "y": -0.4
+  },
+  {
+   "ch": 13,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.225,
+   "y": 0.35
+  },
+  {
+   "ch": 14,
+   "name": "TABLET",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.225,
+   "y": 0.3
+  },
+  {
+   "ch": 15,
+   "name": "BOOTH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": -0.65
+  },
+  {
+   "ch": 16,
+   "name": "MASKING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.6,
+   "y": -0.7
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    4.6,
+    4.6
+   ],
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    4.6,
+    4.6
+   ],
+   "step": 0.3,
+   "stroke": "rgba(0,0,0,0.25)",
+   "w": 0.4
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.3,
+     2.3
+    ],
+    [
+     -0.8,
+     2.3
+    ]
+   ],
+   "h": 2.2,
+   "fill": "#6b7078",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.8,
+     2.3
+    ],
+    [
+     0.8,
+     2.3
+    ]
+   ],
+   "h": 2.2,
+   "fill": "@glass",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     0.8,
+     2.3
+    ],
+    [
+     2.3,
+     2.3
+    ]
+   ],
+   "h": 2.2,
+   "fill": "#6b7078",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.3,
+     -2.3
+    ],
+    [
+     -2.3,
+     2.3
+    ]
+   ],
+   "h": 2.2,
+   "fill": "#6b7078",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     2.3,
+     -2.3
+    ],
+    [
+     2.3,
+     2.3
+    ]
+   ],
+   "h": 2.2,
+   "fill": "#6b7078",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    3.3
+   ],
+   "size": [
+    4.6,
+    2
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    3.0
+   ],
+   "size": [
+    2.4,
+    0.8
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    3.0
+   ],
+   "s": "CONTROL",
+   "size": 0.25,
+   "y": 0.85
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.7
+   ],
+   "size": [
+    1.4,
+    0.8
+   ],
+   "h": 0.72,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.1
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.35
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.2,
+    -0.6
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.4,
+    1.0
+   ],
+   "size": [
+    0.3,
+    0.3
+   ],
+   "h": 1.2,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.4,
+    1.0
+   ],
+   "size": [
+    0.3,
+    0.3
+   ],
+   "h": 1.2,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -0.8
+   ],
+   "size": [
+    0.15,
+    0.15
+   ],
+   "h": 1.6,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -0.45,
+    0.6
+   ],
+   "size": [
+    0.3,
+    0.22
+   ],
+   "h": 0.03,
+   "fill": "#2a2f36",
+   "y": 0.72
+  }
+ ]
+}

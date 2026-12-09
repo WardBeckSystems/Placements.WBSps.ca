@@ -1,0 +1,393 @@
+{
+ "key": "skateboard",
+ "name": "SKATEBOARD",
+ "rack": "sports",
+ "col": "STREET",
+ "what": "a street course and a park bowl side by side on a plaza, the listener on the deck between them facing the far end",
+ "half": [
+  32,
+  28
+ ],
+ "near": 10,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "START",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.469,
+   "y": -0.643
+  },
+  {
+   "ch": 2,
+   "name": "STAIRS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.625,
+   "y": 0.143
+  },
+  {
+   "ch": 3,
+   "name": "RAIL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.375,
+   "y": -0.107
+  },
+  {
+   "ch": 4,
+   "name": "LEDGE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": 0.214
+  },
+  {
+   "ch": 5,
+   "name": "BANK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.812,
+   "y": 0.0
+  },
+  {
+   "ch": 6,
+   "name": "HUBBA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.188,
+   "y": -0.357
+  },
+  {
+   "ch": 7,
+   "name": "QP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.469,
+   "y": 0.643
+  },
+  {
+   "ch": 8,
+   "name": "BOWL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.375,
+   "y": 0.071
+  },
+  {
+   "ch": 9,
+   "name": "DEEP END",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.375,
+   "y": 0.357
+  },
+  {
+   "ch": 10,
+   "name": "POCKET",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.656,
+   "y": -0.357
+  },
+  {
+   "ch": 11,
+   "name": "COPING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.062,
+   "y": 0.5
+  },
+  {
+   "ch": 12,
+   "name": "JUDGES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.062,
+   "y": -0.857
+  },
+  {
+   "ch": 13,
+   "name": "DJ",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.875,
+   "y": 0.357
+  },
+  {
+   "ch": 14,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.156,
+   "y": -0.821
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.875,
+   "y": 0.286
+  },
+  {
+   "ch": 16,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.875,
+   "y": -0.071
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    64,
+    54
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -15,
+    0
+   ],
+   "size": [
+    28,
+    46
+   ],
+   "fill": "#9a9ca0"
+  },
+  {
+   "t": "box",
+   "at": [
+    -15,
+    -20
+   ],
+   "size": [
+    20,
+    3
+   ],
+   "h": 2.5,
+   "fill": "@board",
+   "top": "#b3b5b8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -15,
+    20
+   ],
+   "size": [
+    20,
+    3
+   ],
+   "h": 3,
+   "fill": "@board",
+   "top": "#b3b5b8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -20,
+    4
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "h": 1.6,
+   "fill": "@board",
+   "top": "#b3b5b8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -23,
+     1
+    ],
+    [
+     -17,
+     7
+    ]
+   ],
+   "stroke": "#d8d8d8",
+   "w": 2,
+   "y": 1.0
+  },
+  {
+   "t": "box",
+   "at": [
+    -8,
+    6
+   ],
+   "size": [
+    2,
+    10
+   ],
+   "h": 0.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -12,
+     -8
+    ],
+    [
+     -12,
+     2
+    ]
+   ],
+   "stroke": "#d8d8d8",
+   "w": 2,
+   "y": 0.8
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -27,
+     -10
+    ],
+    [
+     -27,
+     10
+    ]
+   ],
+   "h": 2.2,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    -10
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 1.2,
+   "fill": "@board",
+   "top": "#b3b5b8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    15,
+    0
+   ],
+   "size": [
+    28,
+    46
+   ],
+   "fill": "#9a9ca0"
+  },
+  {
+   "t": "circle",
+   "at": [
+    12,
+    6
+   ],
+   "r": 10,
+   "rz": 12,
+   "fill": "#7e8186"
+  },
+  {
+   "t": "circle",
+   "at": [
+    21,
+    -10
+   ],
+   "r": 6,
+   "fill": "#7e8186"
+  },
+  {
+   "t": "circle",
+   "at": [
+    12,
+    6
+   ],
+   "r": 10,
+   "rz": 12,
+   "stroke": "#d8d8d8",
+   "w": 1.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    21,
+    -10
+   ],
+   "r": 6,
+   "stroke": "#d8d8d8",
+   "w": 1.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    12,
+    9
+   ],
+   "r": 4,
+   "fill": "#6a6d72"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    3,
+    12
+   ],
+   "h": 0.4,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -24
+   ],
+   "size": [
+    10,
+    1.5
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    28,
+    10
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "key": "curling",
+ "name": "CURLING",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "four curling sheets side by side in an ice hall, the listener at mid-sheet between sheets B and C facing the far houses",
+ "half": [
+  12,
+  25
+ ],
+ "room": [
+  0.15,
+  0.45
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HOUSE B",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.21,
+   "y": 0.7
+  },
+  {
+   "ch": 2,
+   "name": "HOUSE C",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.21,
+   "y": 0.7
+  },
+  {
+   "ch": 3,
+   "name": "SWEEP B",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.21,
+   "y": 0.52
+  },
+  {
+   "ch": 4,
+   "name": "SWEEP C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.21,
+   "y": 0.52
+  },
+  {
+   "ch": 5,
+   "name": "HACK B",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.21,
+   "y": -0.84
+  },
+  {
+   "ch": 6,
+   "name": "HACK C",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.21,
+   "y": -0.84
+  },
+  {
+   "ch": 7,
+   "name": "STONE B",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.21,
+   "y": 0.0
+  },
+  {
+   "ch": 8,
+   "name": "STONE C",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.21,
+   "y": 0.0
+  },
+  {
+   "ch": 9,
+   "name": "HOUSE A",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.62,
+   "y": 0.7
+  },
+  {
+   "ch": 10,
+   "name": "HOUSE D",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.62,
+   "y": 0.7
+  },
+  {
+   "ch": 11,
+   "name": "SKIP A",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.62,
+   "y": -0.7
+  },
+  {
+   "ch": 12,
+   "name": "SKIP D",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.62,
+   "y": -0.7
+  },
+  {
+   "ch": 13,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.96,
+   "y": 0.0
+  },
+  {
+   "ch": 14,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.96,
+   "y": 0.0
+  },
+  {
+   "ch": 15,
+   "name": "CROWD F",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.97
+  },
+  {
+   "ch": 16,
+   "name": "CROWD N",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.97
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    24,
+    52
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -7.5,
+    0
+   ],
+   "size": [
+    4.75,
+    45.72
+   ],
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    -17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    -17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -7.5,
+    -17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -2.5,
+    0
+   ],
+   "size": [
+    4.75,
+    45.72
+   ],
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    -17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    -17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2.5,
+    -17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "rect",
+   "at": [
+    2.5,
+    0
+   ],
+   "size": [
+    4.75,
+    45.72
+   ],
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    -17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    -17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2.5,
+    -17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "rect",
+   "at": [
+    7.5,
+    0
+   ],
+   "size": [
+    4.75,
+    45.72
+   ],
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    -17.37
+   ],
+   "r": 1.83,
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    -17.37
+   ],
+   "r": 1.22,
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "circle",
+   "at": [
+    7.5,
+    -17.37
+   ],
+   "r": 0.61,
+   "fill": "#c8362e"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -9.9,
+     11
+    ],
+    [
+     9.9,
+     11
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -9.9,
+     -11
+    ],
+    [
+     9.9,
+     -11
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 1.2
+  },
+  {
+   "t": "text",
+   "at": [
+    -7.5,
+    22.3
+   ],
+   "s": "A",
+   "size": 1.2,
+   "fill": "@legend"
+  },
+  {
+   "t": "text",
+   "at": [
+    -2.5,
+    22.3
+   ],
+   "s": "B",
+   "size": 1.2,
+   "fill": "@legend"
+  },
+  {
+   "t": "text",
+   "at": [
+    2.5,
+    22.3
+   ],
+   "s": "C",
+   "size": 1.2,
+   "fill": "@legend"
+  },
+  {
+   "t": "text",
+   "at": [
+    7.5,
+    22.3
+   ],
+   "s": "D",
+   "size": 1.2,
+   "fill": "@legend"
+  },
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.04,
+   "to": 1.2,
+   "tiers": 3,
+   "rise": 0.8
+  }
+ ]
+}

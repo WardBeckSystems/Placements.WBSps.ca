@@ -1,0 +1,448 @@
+{
+ "key": "sailing",
+ "name": "SAILING",
+ "rack": "sports",
+ "col": "WATER",
+ "what": "the race area in the bay, start line, windward and leeward marks, the listener on the committee boat at the start line's starboard end facing upwind",
+ "half": [
+  1200,
+  1700
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "BOAT 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.053
+  },
+  {
+   "ch": 2,
+   "name": "BOAT 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.15,
+   "y": 0.024
+  },
+  {
+   "ch": 3,
+   "name": "BOAT 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.083,
+   "y": 0.047
+  },
+  {
+   "ch": 4,
+   "name": "BOAT 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.025,
+   "y": 0.071
+  },
+  {
+   "ch": 5,
+   "name": "BOAT 5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.175,
+   "y": 0.412
+  },
+  {
+   "ch": 6,
+   "name": "BOAT 6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.075,
+   "y": 0.559
+  },
+  {
+   "ch": 7,
+   "name": "PIN",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.25,
+   "y": 0.0
+  },
+  {
+   "ch": 8,
+   "name": "WINDWARD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.125,
+   "y": 0.941
+  },
+  {
+   "ch": 9,
+   "name": "OFFSET",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.067,
+   "y": 0.882
+  },
+  {
+   "ch": 10,
+   "name": "GATE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.183,
+   "y": 0.147
+  },
+  {
+   "ch": 11,
+   "name": "GATE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.067,
+   "y": 0.147
+  },
+  {
+   "ch": 12,
+   "name": "START BT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.018
+  },
+  {
+   "ch": 13,
+   "name": "UMPIRE",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.417,
+   "y": 0.471
+  },
+  {
+   "ch": 14,
+   "name": "CHASE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.25,
+   "y": 0.706
+  },
+  {
+   "ch": 15,
+   "name": "COACH",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.417,
+   "y": 0.294
+  },
+  {
+   "ch": 16,
+   "name": "SHORE",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.5
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    600
+   ],
+   "size": [
+    3200,
+    3600
+   ],
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -1600,
+     -1200
+    ],
+    [
+     1600,
+     -1200
+    ],
+    [
+     1600,
+     -900
+    ],
+    [
+     800,
+     -700
+    ],
+    [
+     0,
+     -800
+    ],
+    [
+     -900,
+     -650
+    ],
+    [
+     -1600,
+     -800
+    ]
+   ],
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -1600,
+     -1200
+    ],
+    [
+     1600,
+     -1200
+    ],
+    [
+     1600,
+     -980
+    ],
+    [
+     800,
+     -820
+    ],
+    [
+     0,
+     -930
+    ],
+    [
+     -900,
+     -770
+    ],
+    [
+     -1600,
+     -920
+    ]
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -300,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "stroke": "#f2c230",
+   "w": 2
+  },
+  {
+   "t": "circle",
+   "at": [
+    -300,
+    0
+   ],
+   "r": 12,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    14,
+    30
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -150,
+    1600
+   ],
+   "r": 14,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -80,
+    1520
+   ],
+   "r": 12,
+   "fill": "#f2c230"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -220,
+    250
+   ],
+   "r": 12,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -80,
+    250
+   ],
+   "r": 12,
+   "fill": "#e06a2b"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -150,
+     0
+    ],
+    [
+     -150,
+     1600
+    ]
+   ],
+   "stroke": "rgba(255,255,255,0.35)",
+   "w": 1
+  },
+  {
+   "t": "text",
+   "at": [
+    -150,
+    1680
+   ],
+   "s": "WINDWARD",
+   "size": 60
+  },
+  {
+   "t": "text",
+   "at": [
+    -150,
+    180
+   ],
+   "s": "LEEWARD GATE",
+   "size": 50
+  },
+  {
+   "t": "text",
+   "at": [
+    -300,
+    -80
+   ],
+   "s": "PIN",
+   "size": 40
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -246,
+     74
+    ],
+    [
+     -234,
+     74
+    ],
+    [
+     -240,
+     106
+    ]
+   ],
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -186,
+     24
+    ],
+    [
+     -174,
+     24
+    ],
+    [
+     -180,
+     56
+    ]
+   ],
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -106,
+     64
+    ],
+    [
+     -94,
+     64
+    ],
+    [
+     -100,
+     96
+    ]
+   ],
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -36,
+     104
+    ],
+    [
+     -24,
+     104
+    ],
+    [
+     -30,
+     136
+    ]
+   ],
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -216,
+     684
+    ],
+    [
+     -204,
+     684
+    ],
+    [
+     -210,
+     716
+    ]
+   ],
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -96,
+     934
+    ],
+    [
+     -84,
+     934
+    ],
+    [
+     -90,
+     966
+    ]
+   ],
+   "fill": "#f4f4f4"
+  }
+ ]
+}

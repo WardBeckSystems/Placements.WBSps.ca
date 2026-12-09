@@ -1,0 +1,452 @@
+{
+ "key": "factory",
+ "name": "FACTORY",
+ "rack": "places",
+ "col": "SCIENCE",
+ "what": "a machine floor with ultrasonic and acoustic-emission sensors on bearings, pumps and gas lines, the listener at the condition-monitoring station facing the mill",
+ "half": [
+  20,
+  15
+ ],
+ "room": [
+  0.08,
+  0.25
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "BRG 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.725,
+   "y": 0.6
+  },
+  {
+   "ch": 2,
+   "name": "BRG 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.475,
+   "y": 0.6
+  },
+  {
+   "ch": 3,
+   "name": "GEARBOX",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.6
+  },
+  {
+   "ch": 4,
+   "name": "BRG 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.075,
+   "y": 0.6
+  },
+  {
+   "ch": 5,
+   "name": "BRG 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.425,
+   "y": 0.6
+  },
+  {
+   "ch": 6,
+   "name": "PRESS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.7,
+   "y": 0.6
+  },
+  {
+   "ch": 7,
+   "name": "MOTOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": 0.467
+  },
+  {
+   "ch": 8,
+   "name": "PUMP 1",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.65,
+   "y": -0.467
+  },
+  {
+   "ch": 9,
+   "name": "PUMP 2",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": -0.467
+  },
+  {
+   "ch": 10,
+   "name": "GAS 1",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": 0.733
+  },
+  {
+   "ch": 11,
+   "name": "GAS 2",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.4,
+   "y": 0.833
+  },
+  {
+   "ch": 12,
+   "name": "TRAP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.15,
+   "y": -0.667
+  },
+  {
+   "ch": 13,
+   "name": "COMPRESS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": -0.2
+  },
+  {
+   "ch": 14,
+   "name": "CONVEYOR",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.1,
+   "y": -0.533
+  },
+  {
+   "ch": 15,
+   "name": "VALVE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": -0.7
+  },
+  {
+   "ch": 16,
+   "name": "FLOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.1
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    44,
+    34
+   ],
+   "fill": "#7c8085"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    44,
+    34
+   ],
+   "step": 4,
+   "stroke": "rgba(0,0,0,0.2)",
+   "w": 0.4
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    44,
+    2.5
+   ],
+   "fill": "#d8b23a"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    44,
+    1.8
+   ],
+   "fill": "#7c8085"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -22,
+     17
+    ],
+    [
+     22,
+     17
+    ]
+   ],
+   "h": 8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -12,
+    9
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 2.2,
+   "fill": "#3e6b8a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4,
+    9
+   ],
+   "size": [
+    4,
+    2.5
+   ],
+   "h": 1.6,
+   "fill": "#3e6b8a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    5,
+    9
+   ],
+   "size": [
+    8,
+    3
+   ],
+   "h": 2.8,
+   "fill": "#5a6e3a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    14,
+    9
+   ],
+   "size": [
+    5,
+    4
+   ],
+   "h": 3.5,
+   "fill": "#8a5a3a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -13,
+    -7
+   ],
+   "size": [
+    3,
+    1.5
+   ],
+   "h": 1.2,
+   "fill": "#2f5f8f",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -7,
+    -7
+   ],
+   "size": [
+    3,
+    1.5
+   ],
+   "h": 1.2,
+   "fill": "#2f5f8f",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    8,
+    -8
+   ],
+   "size": [
+    16,
+    1.2
+   ],
+   "h": 0.9,
+   "fill": "#3a3d42",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    15,
+    -3
+   ],
+   "size": [
+    4,
+    3
+   ],
+   "h": 2.5,
+   "fill": "#556070",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -20,
+     11
+    ],
+    [
+     -6,
+     11
+    ],
+    [
+     0,
+     12.5
+    ],
+    [
+     20,
+     12.5
+    ]
+   ],
+   "width": 0.4,
+   "fill": "#e0a030"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -20,
+     -10.5
+    ],
+    [
+     0,
+     -10.5
+    ],
+    [
+     6,
+     -9.5
+    ]
+   ],
+   "width": 0.4,
+   "fill": "#e0a030"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    3,
+    1.4
+   ],
+   "h": 1.0,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -12,
+    9
+   ],
+   "s": "MOTOR",
+   "size": 0.9,
+   "y": 2.5
+  },
+  {
+   "t": "text",
+   "at": [
+    -4,
+    9
+   ],
+   "s": "GEARBOX",
+   "size": 0.8,
+   "y": 1.8
+  },
+  {
+   "t": "text",
+   "at": [
+    5,
+    9
+   ],
+   "s": "ROLL MILL",
+   "size": 0.9,
+   "y": 3.0
+  },
+  {
+   "t": "text",
+   "at": [
+    14,
+    9
+   ],
+   "s": "PRESS",
+   "size": 0.9,
+   "y": 3.8
+  },
+  {
+   "t": "text",
+   "at": [
+    -10,
+    -7
+   ],
+   "s": "PUMPS",
+   "size": 0.9,
+   "y": 1.5
+  },
+  {
+   "t": "text",
+   "at": [
+    8,
+    -8
+   ],
+   "s": "CONVEYOR",
+   "size": 0.9,
+   "y": 1.1
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    13.6
+   ],
+   "s": "GAS LINE",
+   "size": 0.8,
+   "fill": "#e0a030"
+  }
+ ]
+}

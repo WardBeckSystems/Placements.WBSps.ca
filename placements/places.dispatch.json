@@ -1,0 +1,326 @@
+{
+ "key": "dispatch",
+ "name": "911 DISPATCH",
+ "rack": "places",
+ "col": "SAFETY",
+ "what": "a public safety answering point: rows of dispatch consoles, the listener at the supervisor's desk facing the video wall",
+ "half": [
+  12,
+  10
+ ],
+ "room": [
+  0.06,
+  0.2
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "POLICE 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": 0.42
+  },
+  {
+   "ch": 2,
+   "name": "POLICE 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.42,
+   "y": 0.42
+  },
+  {
+   "ch": 3,
+   "name": "FIRE 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0,
+   "y": 0.42
+  },
+  {
+   "ch": 4,
+   "name": "FIRE 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.18,
+   "y": 0.42
+  },
+  {
+   "ch": 5,
+   "name": "EMS 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.42,
+   "y": 0.42
+  },
+  {
+   "ch": 6,
+   "name": "EMS 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.6,
+   "y": 0.42
+  },
+  {
+   "ch": 7,
+   "name": "CALL 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": 0.02
+  },
+  {
+   "ch": 8,
+   "name": "CALL 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.42,
+   "y": 0.02
+  },
+  {
+   "ch": 9,
+   "name": "CALL 3",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.42,
+   "y": 0.02
+  },
+  {
+   "ch": 10,
+   "name": "CALL 4",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.6,
+   "y": 0.02
+  },
+  {
+   "ch": 11,
+   "name": "TAC 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": -0.48
+  },
+  {
+   "ch": 12,
+   "name": "TAC 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.6,
+   "y": -0.48
+  },
+  {
+   "ch": 13,
+   "name": "WALL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0,
+   "y": 0.9
+  },
+  {
+   "ch": 14,
+   "name": "RADIO A",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.9,
+   "y": -0.2
+  },
+  {
+   "ch": 15,
+   "name": "RADIO B",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.9,
+   "y": -0.2
+  },
+  {
+   "ch": 16,
+   "name": "RECORDER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.8
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    26,
+    22
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    26,
+    22
+   ],
+   "step": 2,
+   "stroke": "@edge",
+   "w": 0.5
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -9,
+     10
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "h": 3.2,
+   "fill": "#14202c",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    10.02
+   ],
+   "size": [
+    17,
+    0.05
+   ],
+   "y": 0.8,
+   "fill": "#2b6cb0"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    6,
+    5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    1
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.6
+   ],
+   "size": [
+    3,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    6,
+    1
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    -4
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    6,
+    -4
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    9.6
+   ],
+   "y": 2.6,
+   "s": "VIDEO WALL",
+   "size": 0.6,
+   "fill": "#7fb3e6"
+  }
+ ]
+}

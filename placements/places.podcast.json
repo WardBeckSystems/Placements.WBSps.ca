@@ -1,0 +1,321 @@
+{
+ "key": "podcast",
+ "name": "PODCAST",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a podcast table with four mics on arms, the listener in the host's seat facing the table",
+ "half": [
+  1.5,
+  1.5
+ ],
+ "room": [
+  0.05,
+  0.12
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HOST",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.13
+  },
+  {
+   "ch": 2,
+   "name": "GUEST 1",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.45,
+   "y": 0.47
+  },
+  {
+   "ch": 3,
+   "name": "GUEST 2",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.93
+  },
+  {
+   "ch": 4,
+   "name": "GUEST 3",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.45,
+   "y": 0.47
+  },
+  {
+   "ch": 5,
+   "name": "LAPTOP",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.2,
+   "y": 0.28
+  },
+  {
+   "ch": 6,
+   "name": "CUPS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.35
+  },
+  {
+   "ch": 7,
+   "name": "ROOM L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.92,
+   "y": 0.3
+  },
+  {
+   "ch": 8,
+   "name": "ROOM R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.92,
+   "y": 0.3
+  },
+  {
+   "ch": 9,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.7,
+   "y": -0.6
+  },
+  {
+   "ch": 10,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.9
+  },
+  {
+   "ch": 11,
+   "name": "PRODUCER",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.7,
+   "y": -0.5
+  },
+  {
+   "ch": 12,
+   "name": "REMOTE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.62,
+   "y": 0.75
+  },
+  {
+   "ch": 13,
+   "name": "PADS",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.62,
+   "y": 0.7
+  },
+  {
+   "ch": 14,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.25,
+   "y": 0.1
+  },
+  {
+   "ch": 15,
+   "name": "CAMERA",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.35,
+   "y": -0.25
+  },
+  {
+   "ch": 16,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0,
+   "y": 0.55
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.2
+   ],
+   "size": [
+    3.2,
+    3.6
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0.7
+   ],
+   "r": 1.0,
+   "rz": 1.0,
+   "fill": "#6a5040"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0.7
+   ],
+   "r": 0.6,
+   "fill": "#c89a5b",
+   "stroke": "@edge",
+   "y": 0.74
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0.18
+   ],
+   "r": 0.04,
+   "fill": "#1b1d22",
+   "y": 1.0
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.62,
+    0.7
+   ],
+   "r": 0.04,
+   "fill": "#1b1d22",
+   "y": 1.0
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1.32
+   ],
+   "r": 0.04,
+   "fill": "#1b1d22",
+   "y": 1.0
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.62,
+    0.7
+   ],
+   "r": 0.04,
+   "fill": "#1b1d22",
+   "y": 1.0
+  },
+  {
+   "t": "box",
+   "at": [
+    -0.95,
+    0.7
+   ],
+   "size": [
+    0.45,
+    0.45
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.65
+   ],
+   "size": [
+    0.45,
+    0.45
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0.95,
+    0.7
+   ],
+   "size": [
+    0.45,
+    0.45
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0.28,
+    0.4
+   ],
+   "size": [
+    0.3,
+    0.22
+   ],
+   "h": 0.02,
+   "fill": "#8a8f96",
+   "stroke": "@edge",
+   "y": 0.74
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.6,
+     2.0
+    ],
+    [
+     1.6,
+     2.0
+    ]
+   ],
+   "h": 2.4,
+   "fill": "#3a2f4a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    2.0
+   ],
+   "size": [
+    3.2,
+    0.01
+   ],
+   "step": 0.4,
+   "stroke": "@edge",
+   "w": 0.5
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.4,
+    -0.9
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 1.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

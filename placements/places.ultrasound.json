@@ -1,0 +1,359 @@
+{
+ "key": "ultrasound",
+ "name": "ULTRASOUND",
+ "rack": "places",
+ "col": "MEDICAL",
+ "what": "a scanner room, the probe on the patient lying on the bed, the listener the sonographer on the stool facing the bed",
+ "half": [
+  2.5,
+  2.5
+ ],
+ "room": [
+  0.03,
+  0.08
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "PROBE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.12,
+   "y": 0.32
+  },
+  {
+   "ch": 2,
+   "name": "CARDIAC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.34
+  },
+  {
+   "ch": 3,
+   "name": "DOPP L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.46,
+   "y": 0.18
+  },
+  {
+   "ch": 4,
+   "name": "DOPP R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.34,
+   "y": 0.18
+  },
+  {
+   "ch": 5,
+   "name": "PATIENT",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.48,
+   "y": 0.4
+  },
+  {
+   "ch": 6,
+   "name": "PARTNER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.72,
+   "y": 0.0
+  },
+  {
+   "ch": 7,
+   "name": "SONOGRPH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.06
+  },
+  {
+   "ch": 8,
+   "name": "DOCTOR",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.24,
+   "y": -0.72
+  },
+  {
+   "ch": 9,
+   "name": "KEYS",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.38,
+   "y": -0.02
+  },
+  {
+   "ch": 10,
+   "name": "PRINTER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.56,
+   "y": 0.36
+  },
+  {
+   "ch": 11,
+   "name": "DICTATE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.14,
+   "y": 0.04
+  },
+  {
+   "ch": 12,
+   "name": "GEL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.24,
+   "y": 0.28
+  },
+  {
+   "ch": 13,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.92
+  },
+  {
+   "ch": 14,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.72,
+   "y": -0.48
+  },
+  {
+   "ch": 15,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.88,
+   "y": 0.0
+  },
+  {
+   "ch": 16,
+   "name": "MONITOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.76,
+   "y": 0.62
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "step": 0.6,
+   "stroke": "@edge",
+   "w": 0.4
+  },
+  {
+   "t": "box",
+   "at": [
+    0.3,
+    0.95
+   ],
+   "size": [
+    2.0,
+    0.8
+   ],
+   "h": 0.7,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -0.5,
+     0.7
+    ],
+    [
+     1.0,
+     0.7
+    ],
+    [
+     1.0,
+     1.2
+    ],
+    [
+     -0.5,
+     1.2
+    ]
+   ],
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 0.82
+  },
+  {
+   "t": "circle",
+   "at": [
+    1.2,
+    0.95
+   ],
+   "r": 0.12,
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 0.84
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.3,
+    0.8
+   ],
+   "r": 0.04,
+   "fill": "#9aa0a6",
+   "stroke": "@edge",
+   "y": 0.88
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.0,
+    0.35
+   ],
+   "size": [
+    0.6,
+    0.7
+   ],
+   "h": 1.1,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.3,
+     0.6
+    ],
+    [
+     -0.7,
+     0.6
+    ]
+   ],
+   "h": 0.45,
+   "fill": "#1b2a3a",
+   "stroke": "@edge",
+   "y": 1.25
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.1
+   ],
+   "size": [
+    0.45,
+    0.45
+   ],
+   "h": 0.55,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.8,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.9,
+    1.55
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 1.4,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1.8,
+    -1.5
+   ],
+   "size": [
+    1.0,
+    0.1
+   ],
+   "fill": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -1.8,
+    -1.7
+   ],
+   "s": "DOOR",
+   "size": 0.25
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3,
+     -3
+    ],
+    [
+     -3,
+     3
+    ]
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

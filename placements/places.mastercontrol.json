@@ -1,0 +1,421 @@
+{
+ "key": "mastercontrol",
+ "name": "MASTER CTRL",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a TV master control room: the operator's desk before the monitor wall, program and confidence speakers, the listener at the operator's chair facing the wall",
+ "half": [
+  5,
+  4
+ ],
+ "room": [
+  0.04,
+  0.12
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "TALKBACK",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0,
+   "y": 0.12
+  },
+  {
+   "ch": 2,
+   "name": "PGM L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": 0.85
+  },
+  {
+   "ch": 3,
+   "name": "PGM C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.88
+  },
+  {
+   "ch": 4,
+   "name": "PGM R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.85
+  },
+  {
+   "ch": 5,
+   "name": "CONF 1",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 6,
+   "name": "CONF 2",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.55,
+   "y": 0.62
+  },
+  {
+   "ch": 7,
+   "name": "CONF 3",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.55,
+   "y": 0.62
+  },
+  {
+   "ch": 8,
+   "name": "CONF 4",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 9,
+   "name": "PREVIEW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.15,
+   "y": 0.6
+  },
+  {
+   "ch": 10,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": -0.1
+  },
+  {
+   "ch": 11,
+   "name": "INTERCOM",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.25,
+   "y": 0.08
+  },
+  {
+   "ch": 12,
+   "name": "ALARM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.8,
+   "y": 0.2
+  },
+  {
+   "ch": 13,
+   "name": "OP 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": 0.05
+  },
+  {
+   "ch": 14,
+   "name": "SUPERVSR",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0,
+   "y": -0.7
+  },
+  {
+   "ch": 15,
+   "name": "RACK FAN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": -0.4
+  },
+  {
+   "ch": 16,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": -0.7
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    10.4,
+    8.4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    10.4,
+    8.4
+   ],
+   "step": 0.6,
+   "stroke": "@edge",
+   "w": 0.4
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -4.5,
+     3.6
+    ],
+    [
+     4.5,
+     3.6
+    ]
+   ],
+   "h": 2.8,
+   "fill": "#14202c",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    3.58
+   ],
+   "size": [
+    2.4,
+    0.04
+   ],
+   "fill": "#2b6cb0",
+   "y": 1.2
+  },
+  {
+   "t": "rect",
+   "at": [
+    -2.6,
+    3.58
+   ],
+   "size": [
+    1.6,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.2
+  },
+  {
+   "t": "rect",
+   "at": [
+    2.6,
+    3.58
+   ],
+   "size": [
+    1.6,
+    0.04
+   ],
+   "fill": "#2f5f8f",
+   "y": 1.2
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    3.5
+   ],
+   "s": "PGM",
+   "size": 0.3,
+   "fill": "#d94a3a",
+   "y": 2.5
+  },
+  {
+   "t": "text",
+   "at": [
+    2.6,
+    3.5
+   ],
+   "s": "PVW",
+   "size": 0.3,
+   "fill": "#3d7a46",
+   "y": 2.5
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -3,
+     0.5
+    ],
+    [
+     3,
+     0.5
+    ],
+    [
+     3.4,
+     1.5
+    ],
+    [
+     -3.4,
+     1.5
+    ]
+   ],
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.0
+   ],
+   "size": [
+    6,
+    1.0
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.5,
+    3.3
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 0.6,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 2.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    3.3
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 0.6,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 2.6
+  },
+  {
+   "t": "box",
+   "at": [
+    1.5,
+    3.3
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 0.6,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 2.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -3.7,
+    2.5
+   ],
+   "size": [
+    0.3,
+    0.3
+   ],
+   "h": 0.4,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.2
+  },
+  {
+   "t": "box",
+   "at": [
+    3.7,
+    2.5
+   ],
+   "size": [
+    0.3,
+    0.3
+   ],
+   "h": 0.4,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.2
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.5,
+    0.2
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -3.2
+   ],
+   "size": [
+    8,
+    0.8
+   ],
+   "h": 2.1,
+   "fill": "#30333a",
+   "top": "#3a3d42",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -2.8
+   ],
+   "size": [
+    6,
+    1.0
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  }
+ ]
+}

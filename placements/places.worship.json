@@ -1,0 +1,581 @@
+{
+ "key": "worship",
+ "name": "WORSHIP",
+ "rack": "places",
+ "col": "LIVE",
+ "what": "a house of worship: pulpit, lectern, choir and organ in the chancel, the congregation in the pews down a long reverberant nave, the listener in the pews facing the altar",
+ "half": [
+  10,
+  25
+ ],
+ "room": [
+  0.25,
+  0.6
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "PULPIT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": 0.6
+  },
+  {
+   "ch": 2,
+   "name": "LECTERN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": 0.6
+  },
+  {
+   "ch": 3,
+   "name": "ALTAR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.82
+  },
+  {
+   "ch": 4,
+   "name": "CHOIR L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": 0.74
+  },
+  {
+   "ch": 5,
+   "name": "CHOIR R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.74
+  },
+  {
+   "ch": 6,
+   "name": "CHOIR SL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.45,
+   "y": 0.7
+  },
+  {
+   "ch": 7,
+   "name": "CHOIR SR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.45,
+   "y": 0.7
+  },
+  {
+   "ch": 8,
+   "name": "ORGAN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.65,
+   "y": 0.72
+  },
+  {
+   "ch": 9,
+   "name": "PEWS L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": 0.1
+  },
+  {
+   "ch": 10,
+   "name": "PEWS R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": 0.1
+  },
+  {
+   "ch": 11,
+   "name": "PEWS RL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": -0.4
+  },
+  {
+   "ch": 12,
+   "name": "PEWS RR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": -0.4
+  },
+  {
+   "ch": 13,
+   "name": "FONT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.752
+  },
+  {
+   "ch": 14,
+   "name": "BELL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.952
+  },
+  {
+   "ch": 15,
+   "name": "CANTOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.15,
+   "y": 0.55
+  },
+  {
+   "ch": 16,
+   "name": "PIANO",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": 0.5
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    46
+   ],
+   "fill": "#a89f92"
+  },
+  {
+   "t": "lanes",
+   "at": [
+    -3.3,
+    -3
+   ],
+   "size": [
+    5,
+    30
+   ],
+   "n": 20,
+   "along": "x",
+   "stroke": "#6a5040",
+   "w": 1.2
+  },
+  {
+   "t": "lanes",
+   "at": [
+    3.3,
+    -3
+   ],
+   "size": [
+    5,
+    30
+   ],
+   "n": 20,
+   "along": "x",
+   "stroke": "#6a5040",
+   "w": 1.2
+  },
+  {
+   "t": "rect",
+   "at": [
+    -3.3,
+    -3
+   ],
+   "size": [
+    5,
+    30
+   ],
+   "fill": "#7a5a40"
+  },
+  {
+   "t": "rect",
+   "at": [
+    3.3,
+    -3
+   ],
+   "size": [
+    5,
+    30
+   ],
+   "fill": "#7a5a40"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -3
+   ],
+   "size": [
+    1.6,
+    32
+   ],
+   "fill": "#8a2a2a"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    -18
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    -18
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    -13
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    -13
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    -8
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    -8
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    -3
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    -3
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    2
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    2
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    7
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    7
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    12
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    12
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 10,
+   "fill": "#b8b0a2",
+   "top": "#c8c0b2"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    18
+   ],
+   "size": [
+    12,
+    8
+   ],
+   "h": 0.6,
+   "fill": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    20.5
+   ],
+   "size": [
+    3,
+    1.2
+   ],
+   "h": 1.0,
+   "fill": "#e8e2d8",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -3.5,
+    15
+   ],
+   "size": [
+    1.2,
+    1.2
+   ],
+   "h": 1.4,
+   "fill": "#c89a5b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3.5,
+    15
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 1.2,
+   "fill": "#c89a5b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -3.5,
+    18.5
+   ],
+   "size": [
+    2.5,
+    2.5
+   ],
+   "h": 0.9,
+   "fill": "#c89a5b",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    3.5,
+    18.5
+   ],
+   "size": [
+    2.5,
+    2.5
+   ],
+   "h": 0.9,
+   "fill": "#c89a5b",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    6.5,
+    19
+   ],
+   "size": [
+    2,
+    3
+   ],
+   "h": 8,
+   "fill": "#8a6a40",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    12.5
+   ],
+   "size": [
+    1.6,
+    0.8
+   ],
+   "h": 1.1,
+   "fill": "#111111",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    -18.8
+   ],
+   "r": 0.6,
+   "fill": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6,
+     22
+    ],
+    [
+     6,
+     22
+    ]
+   ],
+   "h": 14,
+   "fill": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.5,
+     21.98
+    ],
+    [
+     1.5,
+     21.98
+    ]
+   ],
+   "h": 6,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 5
+  }
+ ]
+}

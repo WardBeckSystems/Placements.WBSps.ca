@@ -1,0 +1,104 @@
+{
+ "key": "openfield",
+ "name": "OPEN FIELD",
+ "rack": "venue",
+ "what": "the OPEN FIELD: sixteen positions (where they stand drawn by its PLACE.OPENFIELD rack)",
+ "patch": [
+  {
+   "ch": 1,
+   "name": "POS 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 2,
+   "name": "POS 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 3,
+   "name": "POS 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 4,
+   "name": "POS 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 5,
+   "name": "POS 5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 6,
+   "name": "POS 6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 7,
+   "name": "POS 7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 8,
+   "name": "POS 8",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 9,
+   "name": "POS 9",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 10,
+   "name": "POS 10",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 11,
+   "name": "POS 11",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 12,
+   "name": "POS 12",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 13,
+   "name": "POS 13",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 14,
+   "name": "POS 14",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 15,
+   "name": "POS 15",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  },
+  {
+   "ch": 16,
+   "name": "POS 16",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid"
+  }
+ ]
+}

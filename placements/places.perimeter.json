@@ -1,0 +1,513 @@
+{
+ "key": "perimeter",
+ "name": "PERIMETER",
+ "rack": "places",
+ "col": "MAPS",
+ "what": "a pipeline across a forest reserve watched by solar acoustic nodes along the line, the listener at the ranger station facing north",
+ "half": [
+  4500,
+  4500
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "NODE 1",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.822,
+   "y": -0.333
+  },
+  {
+   "ch": 2,
+   "name": "NODE 2",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.622,
+   "y": -0.2
+  },
+  {
+   "ch": 3,
+   "name": "NODE 3",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.444,
+   "y": -0.156
+  },
+  {
+   "ch": 4,
+   "name": "NODE 4",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.267,
+   "y": -0.044
+  },
+  {
+   "ch": 5,
+   "name": "NODE 5",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.089,
+   "y": 0.022
+  },
+  {
+   "ch": 6,
+   "name": "NODE 6",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.089,
+   "y": 0.044
+  },
+  {
+   "ch": 7,
+   "name": "NODE 7",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.267,
+   "y": 0.111
+  },
+  {
+   "ch": 8,
+   "name": "NODE 8",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.444,
+   "y": 0.2
+  },
+  {
+   "ch": 9,
+   "name": "NODE 9",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": 0.311
+  },
+  {
+   "ch": 10,
+   "name": "NODE 10",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.733,
+   "y": 0.422
+  },
+  {
+   "ch": 11,
+   "name": "NODE 11",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.822,
+   "y": 0.511
+  },
+  {
+   "ch": 12,
+   "name": "DRONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.222,
+   "y": 0.4
+  },
+  {
+   "ch": 13,
+   "name": "CHAINSAW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.333,
+   "y": 0.311
+  },
+  {
+   "ch": 14,
+   "name": "TRUCK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.133,
+   "y": -0.333
+  },
+  {
+   "ch": 15,
+   "name": "RANGER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.0
+  },
+  {
+   "ch": 16,
+   "name": "GATE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.578,
+   "y": -0.578
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    10000,
+    10000
+   ],
+   "fill": "#2f5a34"
+  },
+  {
+   "t": "rect",
+   "at": [
+    2000,
+    -2500
+   ],
+   "size": [
+    4000,
+    3000
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2500,
+    2500
+   ],
+   "r": 1300,
+   "fill": "#3a6a3e"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -5000,
+     3800
+    ],
+    [
+     -2000,
+     3500
+    ],
+    [
+     0,
+     4200
+    ],
+    [
+     2500,
+     3700
+    ],
+    [
+     5000,
+     4100
+    ]
+   ],
+   "h": 400,
+   "fill": "#4f6a48",
+   "stroke": "#3a5034"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -5000,
+     1500
+    ],
+    [
+     -2500,
+     2000
+    ],
+    [
+     -500,
+     2800
+    ],
+    [
+     1500,
+     2600
+    ],
+    [
+     5000,
+     3200
+    ]
+   ],
+   "width": 80,
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -3700,
+     -1500
+    ],
+    [
+     -2800,
+     -900
+    ],
+    [
+     -2000,
+     -700
+    ],
+    [
+     -1200,
+     -200
+    ],
+    [
+     -400,
+     100
+    ],
+    [
+     400,
+     200
+    ],
+    [
+     1200,
+     500
+    ],
+    [
+     2000,
+     900
+    ],
+    [
+     2700,
+     1400
+    ],
+    [
+     3300,
+     1900
+    ],
+    [
+     3700,
+     2300
+    ]
+   ],
+   "width": 30,
+   "fill": "#a89a7c"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -3700,
+     -1500
+    ],
+    [
+     -2800,
+     -900
+    ],
+    [
+     -2000,
+     -700
+    ],
+    [
+     -1200,
+     -200
+    ],
+    [
+     -400,
+     100
+    ],
+    [
+     400,
+     200
+    ],
+    [
+     1200,
+     500
+    ],
+    [
+     2000,
+     900
+    ],
+    [
+     2700,
+     1400
+    ],
+    [
+     3300,
+     1900
+    ],
+    [
+     3700,
+     2300
+    ]
+   ],
+   "stroke": "#e0a030",
+   "w": 1
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     600,
+     -1500
+    ],
+    [
+     1500,
+     -3500
+    ]
+   ],
+   "width": 20,
+   "fill": "#8a7a5a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    40,
+    30
+   ],
+   "h": 5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -200
+   ],
+   "s": "RANGER STATION",
+   "size": 150
+  },
+  {
+   "t": "circle",
+   "at": [
+    -3700,
+    -1500
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2800,
+    -900
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2000,
+    -700
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -1200,
+    -200
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -400,
+    100
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    400,
+    200
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1200,
+    500
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2000,
+    900
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    2700,
+    1400
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    3300,
+    1900
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    3700,
+    2300
+   ],
+   "r": 40,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1500,
+    1400
+   ],
+   "size": [
+    400,
+    300
+   ],
+   "fill": "#8a6a3a"
+  },
+  {
+   "t": "box",
+   "at": [
+    1000,
+    1800
+   ],
+   "size": [
+    60,
+    60
+   ],
+   "h": 15,
+   "fill": "#c0c4c8",
+   "stroke": "@edge",
+   "y": 120
+  }
+ ]
+}

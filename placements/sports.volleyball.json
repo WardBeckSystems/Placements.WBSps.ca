@@ -1,0 +1,331 @@
+{
+ "key": "volleyball",
+ "name": "VOLLEYBALL",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "an indoor court in its arena, the court running away from the listener on the first referee's stand at the net post",
+ "half": [
+  16,
+  15
+ ],
+ "room": [
+  0.15,
+  0.45
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "FAR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.34,
+   "y": 0.3
+  },
+  {
+   "ch": 2,
+   "name": "NEAR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.34,
+   "y": -0.3
+  },
+  {
+   "ch": 3,
+   "name": "NET FL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.19,
+   "y": 0.08
+  },
+  {
+   "ch": 4,
+   "name": "NET FR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.5,
+   "y": 0.08
+  },
+  {
+   "ch": 5,
+   "name": "NET NL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.19,
+   "y": -0.08
+  },
+  {
+   "ch": 6,
+   "name": "NET NR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.5,
+   "y": -0.08
+  },
+  {
+   "ch": 7,
+   "name": "SERVE F",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.34,
+   "y": 0.57
+  },
+  {
+   "ch": 8,
+   "name": "SERVE N",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.34,
+   "y": -0.57
+  },
+  {
+   "ch": 9,
+   "name": "REF 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.75,
+   "y": 0.04
+  },
+  {
+   "ch": 10,
+   "name": "BENCH A",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.16,
+   "y": 0.4
+  },
+  {
+   "ch": 11,
+   "name": "BENCH B",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.16,
+   "y": -0.4
+  },
+  {
+   "ch": 12,
+   "name": "LINE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.62,
+   "y": 0.6
+  },
+  {
+   "ch": 13,
+   "name": "LINE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.06,
+   "y": -0.6
+  },
+  {
+   "ch": 14,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.93,
+   "y": 0.27
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.5,
+   "y": 0.4
+  },
+  {
+   "ch": 16,
+   "name": "CROWD F",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": 0.91
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.08,
+   "to": 1.4,
+   "tiers": 5,
+   "rise": 0.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    5.5,
+    0
+   ],
+   "size": [
+    19,
+    30
+   ],
+   "fill": "#e08a3c"
+  },
+  {
+   "t": "rect",
+   "at": [
+    5.5,
+    0
+   ],
+   "size": [
+    9,
+    18
+   ],
+   "fill": "#2a6cb4"
+  },
+  {
+   "t": "rect",
+   "at": [
+    5.5,
+    0
+   ],
+   "size": [
+    9,
+    18
+   ],
+   "stroke": "#f4f4f4",
+   "w": 1.4
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     1.0,
+     3
+    ],
+    [
+     10.0,
+     3
+    ]
+   ],
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     1.0,
+     -3
+    ],
+    [
+     10.0,
+     -3
+    ]
+   ],
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     1.0,
+     0
+    ],
+    [
+     10.0,
+     0
+    ]
+   ],
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     0.5,
+     0
+    ],
+    [
+     10.5,
+     0
+    ]
+   ],
+   "h": 1.0,
+   "fill": "rgba(20,20,20,0.45)",
+   "stroke": "#f4f4f4",
+   "y": 1.43
+  },
+  {
+   "t": "box",
+   "at": [
+    0.40000000000000036,
+    0
+   ],
+   "size": [
+    0.15,
+    0.15
+   ],
+   "h": 2.55,
+   "fill": "@ink"
+  },
+  {
+   "t": "box",
+   "at": [
+    10.6,
+    0
+   ],
+   "size": [
+    0.15,
+    0.15
+   ],
+   "h": 2.55,
+   "fill": "@ink"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 1.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    12.0,
+    0
+   ],
+   "size": [
+    0.8,
+    0.6
+   ],
+   "h": 0.6,
+   "fill": "@board"
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.5,
+    6
+   ],
+   "size": [
+    1,
+    4
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.5,
+    -6
+   ],
+   "size": [
+    1,
+    4
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "key": "campus",
+ "name": "CAMPUS",
+ "rack": "places",
+ "col": "MAPS",
+ "what": "a campus floor plan over its subway stop: intercom call boxes, glass-break and abnormal-noise sensors, the listener at the security desk facing north",
+ "half": [
+  250,
+  250
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "CALL 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.24,
+   "y": 0.04
+  },
+  {
+   "ch": 2,
+   "name": "CALL 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.24,
+   "y": -0.04
+  },
+  {
+   "ch": 3,
+   "name": "CALL 3",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.04,
+   "y": 0.44
+  },
+  {
+   "ch": 4,
+   "name": "CALL 4",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.04,
+   "y": -0.48
+  },
+  {
+   "ch": 5,
+   "name": "CALL 5",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.92,
+   "y": 0.0
+  },
+  {
+   "ch": 6,
+   "name": "CALL 6",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.64,
+   "y": 0.24
+  },
+  {
+   "ch": 7,
+   "name": "GLASS 1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.56,
+   "y": 0.38
+  },
+  {
+   "ch": 8,
+   "name": "GLASS 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.08,
+   "y": 0.7
+  },
+  {
+   "ch": 9,
+   "name": "GLASS 3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.6,
+   "y": -0.32
+  },
+  {
+   "ch": 10,
+   "name": "NOISE 1",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": -0.22
+  },
+  {
+   "ch": 11,
+   "name": "NOISE 2",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.4,
+   "y": 0.4
+  },
+  {
+   "ch": 12,
+   "name": "NOISE 3",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.4,
+   "y": -0.4
+  },
+  {
+   "ch": 13,
+   "name": "PLATFORM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.86
+  },
+  {
+   "ch": 14,
+   "name": "LIFT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.08,
+   "y": -0.76
+  },
+  {
+   "ch": 15,
+   "name": "GARAGE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.88,
+   "y": 0.12
+  },
+  {
+   "ch": 16,
+   "name": "GATE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.98
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    600,
+    600
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -300,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "width": 10,
+   "fill": "#b8b2a4"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     -300
+    ],
+    [
+     0,
+     300
+    ]
+   ],
+   "width": 10,
+   "fill": "#b8b2a4"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -200,
+     -200
+    ],
+    [
+     200,
+     200
+    ]
+   ],
+   "width": 5,
+   "fill": "#b8b2a4"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -300,
+     -260
+    ],
+    [
+     300,
+     -260
+    ]
+   ],
+   "width": 14,
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "box",
+   "at": [
+    -140,
+    130
+   ],
+   "size": [
+    120,
+    70
+   ],
+   "h": 18,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    140,
+    140
+   ],
+   "size": [
+    100,
+    90
+   ],
+   "h": 24,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -150,
+    -110
+   ],
+   "size": [
+    90,
+    110
+   ],
+   "h": 14,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    150,
+    -120
+   ],
+   "size": [
+    110,
+    80
+   ],
+   "h": 12,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -20,
+    200
+   ],
+   "size": [
+    80,
+    50
+   ],
+   "h": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    220,
+    30
+   ],
+   "size": [
+    50,
+    60
+   ],
+   "h": 16,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -200
+   ],
+   "size": [
+    60,
+    30
+   ],
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -200
+   ],
+   "s": "SUBWAY",
+   "size": 14,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "text",
+   "at": [
+    -140,
+    130
+   ],
+   "s": "LIBRARY",
+   "size": 16,
+   "y": 20
+  },
+  {
+   "t": "text",
+   "at": [
+    140,
+    140
+   ],
+   "s": "SCIENCE",
+   "size": 16,
+   "y": 26
+  },
+  {
+   "t": "text",
+   "at": [
+    -150,
+    -110
+   ],
+   "s": "RESIDENCE",
+   "size": 14,
+   "y": 16
+  },
+  {
+   "t": "text",
+   "at": [
+    150,
+    -120
+   ],
+   "s": "ATHLETICS",
+   "size": 14,
+   "y": 14
+  },
+  {
+   "t": "text",
+   "at": [
+    -20,
+    200
+   ],
+   "s": "ADMIN",
+   "size": 14,
+   "y": 32
+  },
+  {
+   "t": "text",
+   "at": [
+    220,
+    30
+   ],
+   "s": "GARAGE",
+   "size": 12,
+   "y": 18
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    20
+   ],
+   "h": 6,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "key": "phone",
+ "name": "SMARTPHONE",
+ "rack": "places",
+ "col": "DEVICES",
+ "what": "a smartphone lying on a cafe table, its bottom, top and rear mics, the listener the phone itself facing the talker across the table",
+ "half": [
+  0.4,
+  0.4
+ ],
+ "room": [
+  0.04,
+  0.12
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "BOT MIC",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.19
+  },
+  {
+   "ch": 2,
+   "name": "TOP MIC",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0,
+   "y": 0.19
+  },
+  {
+   "ch": 3,
+   "name": "REAR MIC",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.08,
+   "y": 0.15
+  },
+  {
+   "ch": 4,
+   "name": "TALKER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0,
+   "y": 0.8
+  },
+  {
+   "ch": 5,
+   "name": "FRIEND",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.55,
+   "y": 0.6
+  },
+  {
+   "ch": 6,
+   "name": "NEIGHBOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.6,
+   "y": 0.6
+  },
+  {
+   "ch": 7,
+   "name": "CUP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.55,
+   "y": 0.3
+  },
+  {
+   "ch": 8,
+   "name": "PAGES",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.55,
+   "y": 0.12
+  },
+  {
+   "ch": 9,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.3,
+   "y": -0.3
+  },
+  {
+   "ch": 10,
+   "name": "HANDLING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": -0.3
+  },
+  {
+   "ch": 11,
+   "name": "ROOM L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.92,
+   "y": 0.2
+  },
+  {
+   "ch": 12,
+   "name": "ROOM R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.92,
+   "y": 0.2
+  },
+  {
+   "ch": 13,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.92
+  },
+  {
+   "ch": 14,
+   "name": "TRAFFIC",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.65,
+   "y": -0.65
+  },
+  {
+   "ch": 15,
+   "name": "MUSIC",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.65,
+   "y": -0.65
+  },
+  {
+   "ch": 16,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.35,
+   "y": 0.88
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.05
+   ],
+   "size": [
+    1.0,
+    0.9
+   ],
+   "fill": "#c89a5b"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -0.5,
+     -0.4
+    ],
+    [
+     0.5,
+     -0.4
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     -0.5,
+     0.5
+    ]
+   ],
+   "stroke": "@edge",
+   "w": 1,
+   "close": true
+  },
+  {
+   "t": "rect",
+   "at": [
+    -0.24,
+    0.06
+   ],
+   "size": [
+    0.15,
+    0.21
+   ],
+   "fill": "#e8e4d8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "lanes",
+   "at": [
+    -0.24,
+    0.06
+   ],
+   "size": [
+    0.15,
+    0.21
+   ],
+   "n": 8,
+   "along": "x",
+   "stroke": "#9fb4c8",
+   "w": 0.4
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.22,
+    0.12
+   ],
+   "r": 0.045,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.22,
+    0.12
+   ],
+   "r": 0.035,
+   "fill": "#4a2e1c",
+   "y": 0.09
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.075,
+    0.155
+   ],
+   "h": 0.008,
+   "fill": "#1b1d22",
+   "top": "#20303f",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.066,
+    0.142
+   ],
+   "fill": "#14202c",
+   "y": 0.0085
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    -0.074
+   ],
+   "r": 0.003,
+   "fill": "#888888",
+   "y": 0.009
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0.074
+   ],
+   "r": 0.003,
+   "fill": "#888888",
+   "y": 0.009
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.5
+   ],
+   "size": [
+    0.42,
+    0.24
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "top": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    0.48
+   ],
+   "s": "TALKER",
+   "size": 0.04,
+   "fill": "@legend",
+   "y": 0.5
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "key": "shooting",
+ "name": "SHOOTING",
+ "rack": "sports",
+ "col": "FIELDS",
+ "what": "the shotgun field (skeet over a trap bunker), the listener behind station 4 (the referee) facing out over the houses to the fall zone",
+ "half": [
+  42,
+  70
+ ],
+ "near": 10,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "STN 1",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.457,
+   "y": 0.339
+  },
+  {
+   "ch": 2,
+   "name": "STN 2",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.396,
+   "y": 0.166
+  },
+  {
+   "ch": 3,
+   "name": "STN 3",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.229,
+   "y": 0.065
+  },
+  {
+   "ch": 4,
+   "name": "STN 4",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.0,
+   "y": 0.033
+  },
+  {
+   "ch": 5,
+   "name": "STN 5",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.229,
+   "y": 0.065
+  },
+  {
+   "ch": 6,
+   "name": "STN 6",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.396,
+   "y": 0.166
+  },
+  {
+   "ch": 7,
+   "name": "STN 7",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.457,
+   "y": 0.339
+  },
+  {
+   "ch": 8,
+   "name": "HIGH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": 0.257
+  },
+  {
+   "ch": 9,
+   "name": "LOW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": 0.257
+  },
+  {
+   "ch": 10,
+   "name": "STN 8",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.303
+  },
+  {
+   "ch": 11,
+   "name": "TRAP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.514
+  },
+  {
+   "ch": 12,
+   "name": "REF",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.095,
+   "y": -0.029
+  },
+  {
+   "ch": 13,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.571,
+   "y": -0.114
+  },
+  {
+   "ch": 14,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.571,
+   "y": -0.114
+  },
+  {
+   "ch": 15,
+   "name": "FIELD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.943
+  },
+  {
+   "ch": 16,
+   "name": "SCORER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.238,
+   "y": -0.057
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    45
+   ],
+   "size": [
+    140,
+    130
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -19.2,
+     21.2
+    ],
+    [
+     -80,
+     120
+    ],
+    [
+     80,
+     120
+    ],
+    [
+     19.2,
+     21.2
+    ]
+   ],
+   "fill": "#4e8a55"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -20.92,
+     19.37
+    ],
+    [
+     -20.77,
+     24.33
+    ],
+    [
+     -19.45,
+     29.12
+    ],
+    [
+     -17.05,
+     33.46
+    ],
+    [
+     -13.7,
+     37.12
+    ],
+    [
+     -9.58,
+     39.89
+    ],
+    [
+     -4.93,
+     41.61
+    ],
+    [
+     0.0,
+     42.2
+    ],
+    [
+     4.93,
+     41.61
+    ],
+    [
+     9.58,
+     39.89
+    ],
+    [
+     13.7,
+     37.12
+    ],
+    [
+     17.05,
+     33.46
+    ],
+    [
+     19.45,
+     29.12
+    ],
+    [
+     20.77,
+     24.33
+    ],
+    [
+     20.92,
+     19.37
+    ]
+   ],
+   "fill": "#cdbf9a"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -19.2,
+     21.2
+    ],
+    [
+     -18.72,
+     16.93
+    ],
+    [
+     -17.3,
+     12.87
+    ],
+    [
+     -15.01,
+     9.23
+    ],
+    [
+     -11.97,
+     6.19
+    ],
+    [
+     -8.33,
+     3.9
+    ],
+    [
+     -4.27,
+     2.48
+    ],
+    [
+     -0.0,
+     2.0
+    ],
+    [
+     4.27,
+     2.48
+    ],
+    [
+     8.33,
+     3.9
+    ],
+    [
+     11.97,
+     6.19
+    ],
+    [
+     15.01,
+     9.23
+    ],
+    [
+     17.3,
+     12.87
+    ],
+    [
+     18.72,
+     16.93
+    ],
+    [
+     19.2,
+     21.2
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 1.2
+  },
+  {
+   "t": "circle",
+   "at": [
+    -19.2,
+    21.2
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -16.63,
+    11.6
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -9.6,
+    4.57
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.0,
+    2.0
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    9.6,
+    4.57
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    16.63,
+    11.6
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    19.2,
+    21.2
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    21.2
+   ],
+   "r": 0.9,
+   "fill": "#e8e1d0",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "box",
+   "at": [
+    -20.6,
+    21.2
+   ],
+   "size": [
+    2.6,
+    2.6
+   ],
+   "h": 3.05,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    20.6,
+    21.2
+   ],
+   "size": [
+    2.6,
+    2.6
+   ],
+   "h": 1.07,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    36.2
+   ],
+   "size": [
+    20,
+    2
+   ],
+   "h": 0.9,
+   "fill": "#7a7f86",
+   "top": "#5d6268"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -8,
+     21.2
+    ],
+    [
+     8,
+     21.2
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -8
+   ],
+   "size": [
+    36,
+    5
+   ],
+   "h": 2.5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    60
+   ],
+   "s": "FALL ZONE",
+   "size": 3
+  }
+ ]
+}

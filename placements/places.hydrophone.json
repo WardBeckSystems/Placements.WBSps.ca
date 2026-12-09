@@ -1,0 +1,459 @@
+{
+ "key": "hydrophone",
+ "name": "HYDROPHONES",
+ "rack": "places",
+ "col": "SCIENCE",
+ "what": "a cabled ocean observatory: hydrophones on the sea floor along a fault, whales and ships above, the listener at the central node facing offshore",
+ "half": [
+  20000,
+  20000
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "NODE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.0
+  },
+  {
+   "ch": 2,
+   "name": "H1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.45,
+   "y": 0.3
+  },
+  {
+   "ch": 3,
+   "name": "H2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.45,
+   "y": 0.3
+  },
+  {
+   "ch": 4,
+   "name": "H3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": -0.35
+  },
+  {
+   "ch": 5,
+   "name": "H4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.6,
+   "y": -0.25
+  },
+  {
+   "ch": 6,
+   "name": "H5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.65
+  },
+  {
+   "ch": 7,
+   "name": "H6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.85,
+   "y": 0.05
+  },
+  {
+   "ch": 8,
+   "name": "H7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": 0.075
+  },
+  {
+   "ch": 9,
+   "name": "SHIP 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": 0.79
+  },
+  {
+   "ch": 10,
+   "name": "SHIP 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.4,
+   "y": 0.78
+  },
+  {
+   "ch": 11,
+   "name": "WHALE 1",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.7,
+   "y": 0.5
+  },
+  {
+   "ch": 12,
+   "name": "WHALE 2",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.65,
+   "y": -0.6
+  },
+  {
+   "ch": 13,
+   "name": "QUAKE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.15,
+   "y": -0.05
+  },
+  {
+   "ch": 14,
+   "name": "VENT",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.45,
+   "y": -0.75
+  },
+  {
+   "ch": 15,
+   "name": "DOLPHINS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.45
+  },
+  {
+   "ch": 16,
+   "name": "RAIN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": -0.75
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    60000,
+    60000
+   ],
+   "fill": "#1d4a6b"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 14000,
+   "fill": "#21557a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -6000,
+    4000
+   ],
+   "r": 5000,
+   "fill": "#2a6288"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -30000,
+     -9000
+    ],
+    [
+     -10000,
+     -4000
+    ],
+    [
+     5000,
+     2000
+    ],
+    [
+     30000,
+     9000
+    ]
+   ],
+   "width": 600,
+   "fill": "#7a3a2a"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -30000,
+     -9000
+    ],
+    [
+     -10000,
+     -4000
+    ],
+    [
+     5000,
+     2000
+    ],
+    [
+     30000,
+     9000
+    ]
+   ],
+   "stroke": "#e0a030",
+   "w": 1.4
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -30000,
+     14000
+    ],
+    [
+     0,
+     16000
+    ],
+    [
+     30000,
+     13000
+    ]
+   ],
+   "width": 3000,
+   "fill": "rgba(255,255,255,0.10)"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -30000,
+     14000
+    ],
+    [
+     0,
+     16000
+    ],
+    [
+     30000,
+     13000
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.8
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -30000
+    ]
+   ],
+   "width": 200,
+   "fill": "#e0a030"
+  },
+  {
+   "t": "text",
+   "at": [
+    18000,
+    6000
+   ],
+   "s": "FAULT",
+   "size": 1600,
+   "fill": "#e0a030"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    17800
+   ],
+   "s": "SHIPPING LANE",
+   "size": 1500,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "text",
+   "at": [
+    2500,
+    -18000
+   ],
+   "s": "CABLE TO SHORE",
+   "size": 1200,
+   "fill": "#e0a030"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    600,
+    600
+   ],
+   "h": 150,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -9000,
+    6000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    9000,
+    6000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -12000,
+    -7000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    12000,
+    -5000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    13000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -17000,
+    1000
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    17000,
+    1500
+   ],
+   "r": 350,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -7600,
+     15650
+    ],
+    [
+     -6400,
+     15650
+    ],
+    [
+     -6200,
+     15800
+    ],
+    [
+     -6400,
+     15950
+    ],
+    [
+     -7600,
+     15950
+    ]
+   ],
+   "fill": "#c8443a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     7400,
+     15450
+    ],
+    [
+     8600,
+     15450
+    ],
+    [
+     8800,
+     15600
+    ],
+    [
+     8600,
+     15750
+    ],
+    [
+     7400,
+     15750
+    ]
+   ],
+   "fill": "#c8443a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -14000,
+    10000
+   ],
+   "r": 700,
+   "rz": 300,
+   "fill": "#5a7a90"
+  },
+  {
+   "t": "circle",
+   "at": [
+    13000,
+    -12000
+   ],
+   "r": 700,
+   "rz": 300,
+   "fill": "#5a7a90"
+  }
+ ]
+}

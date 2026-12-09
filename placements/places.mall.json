@@ -1,0 +1,731 @@
+{
+ "key": "mall",
+ "name": "MALL",
+ "rack": "places",
+ "col": "PUBLIC",
+ "what": "a shopping centre on its PA: paging zones round a two-storey atrium, food court, cinema, anchor stores at the ends, the listener at the information desk in the atrium facing the main concourse",
+ "half": [
+  75,
+  75
+ ],
+ "room": [
+  0.15,
+  0.4
+ ],
+ "hall": true,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "INFO",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.05
+  },
+  {
+   "ch": 2,
+   "name": "FOUNTAIN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.2
+  },
+  {
+   "ch": 3,
+   "name": "ESCALATR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.25,
+   "y": 0.15
+  },
+  {
+   "ch": 4,
+   "name": "LEVEL 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": 0.15
+  },
+  {
+   "ch": 5,
+   "name": "FOOD CT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": 0.4
+  },
+  {
+   "ch": 6,
+   "name": "CINEMA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.7,
+   "y": 0.4
+  },
+  {
+   "ch": 7,
+   "name": "ANCHOR N",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.9
+  },
+  {
+   "ch": 8,
+   "name": "ANCHOR E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.92,
+   "y": -0.1
+  },
+  {
+   "ch": 9,
+   "name": "ANCHOR W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.92,
+   "y": -0.1
+  },
+  {
+   "ch": 10,
+   "name": "ENTRY S",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.9
+  },
+  {
+   "ch": 11,
+   "name": "ZONE NE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.45,
+   "y": 0.6
+  },
+  {
+   "ch": 12,
+   "name": "ZONE NW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.45,
+   "y": 0.6
+  },
+  {
+   "ch": 13,
+   "name": "ZONE SE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.45,
+   "y": -0.55
+  },
+  {
+   "ch": 14,
+   "name": "ZONE SW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.45,
+   "y": -0.55
+  },
+  {
+   "ch": 15,
+   "name": "SECURITY",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.2,
+   "y": -0.3
+  },
+  {
+   "ch": 16,
+   "name": "PARKING",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.7,
+   "y": -0.65
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    170,
+    170
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    -72
+   ],
+   "size": [
+    160,
+    22
+   ],
+   "step": 5,
+   "stroke": "#e8e8e0",
+   "w": 0.4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -8,
+     -64
+    ],
+    [
+     8,
+     -64
+    ],
+    [
+     8,
+     64
+    ],
+    [
+     -8,
+     64
+    ]
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -64,
+     -8
+    ],
+    [
+     64,
+     -8
+    ],
+    [
+     64,
+     8
+    ],
+    [
+     -64,
+     8
+    ]
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 22,
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    -50
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    -38
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    -26
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    26
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    38
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    50
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    -50
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    -38
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    -26
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    26
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    38
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    50
+   ],
+   "size": [
+    10,
+    9
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -50,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -38,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -26,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    26,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    38,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    50,
+    -18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -50,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -38,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -26,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    26,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    38,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    50,
+    18
+   ],
+   "size": [
+    9,
+    10
+   ],
+   "h": 6,
+   "fill": "@board",
+   "top": "#c8c0b2",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 14,
+   "stroke": "@edge",
+   "y": 5,
+   "w": 1.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    15
+   ],
+   "r": 4,
+   "fill": "#2f6f9f",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    11
+   ],
+   "size": [
+    2,
+    8
+   ],
+   "h": 5,
+   "fill": "#8a8f96",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    3
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    70
+   ],
+   "size": [
+    36,
+    14
+   ],
+   "h": 9,
+   "fill": "#5a5f66",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    70,
+    -8
+   ],
+   "size": [
+    14,
+    36
+   ],
+   "h": 9,
+   "fill": "#5a5f66",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -70,
+    -8
+   ],
+   "size": [
+    14,
+    36
+   ],
+   "h": 9,
+   "fill": "#5a5f66",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -52,
+    30
+   ],
+   "size": [
+    22,
+    22
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    52,
+    30
+   ],
+   "size": [
+    22,
+    22
+   ],
+   "h": 8,
+   "fill": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -52,
+    30
+   ],
+   "s": "FOOD COURT",
+   "size": 3,
+   "fill": "@ink"
+  },
+  {
+   "t": "text",
+   "at": [
+    52,
+    30
+   ],
+   "s": "CINEMA",
+   "size": 3,
+   "fill": "@legend",
+   "y": 8.2
+  }
+ ]
+}

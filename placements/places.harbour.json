@@ -1,0 +1,542 @@
+{
+ "key": "harbour",
+ "name": "HARBOUR",
+ "rack": "places",
+ "col": "MAPS",
+ "what": "a port chart: coastal hydrophones, radio direction-finders, the shipping lanes and their vessels, the listener at the vessel traffic centre facing the sea",
+ "half": [
+  8000,
+  8000
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HYDRO 1",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.113
+  },
+  {
+   "ch": 2,
+   "name": "HYDRO 2",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.1,
+   "y": 0.35
+  },
+  {
+   "ch": 3,
+   "name": "HYDRO 3",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.188,
+   "y": 0.362
+  },
+  {
+   "ch": 4,
+   "name": "HYDRO 4",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.4,
+   "y": 0.138
+  },
+  {
+   "ch": 5,
+   "name": "HYDRO 5",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.688
+  },
+  {
+   "ch": 6,
+   "name": "RDF W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.525,
+   "y": -0.037
+  },
+  {
+   "ch": 7,
+   "name": "RDF HQ",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.031,
+   "y": -0.037
+  },
+  {
+   "ch": 8,
+   "name": "RDF E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.525,
+   "y": -0.013
+  },
+  {
+   "ch": 9,
+   "name": "TRAFFIC",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.05,
+   "y": -0.062
+  },
+  {
+   "ch": 10,
+   "name": "PILOT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.075,
+   "y": 0.237
+  },
+  {
+   "ch": 11,
+   "name": "TUG",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.15,
+   "y": 0.138
+  },
+  {
+   "ch": 12,
+   "name": "FERRY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.312,
+   "y": 0.675
+  },
+  {
+   "ch": 13,
+   "name": "CARGO",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.312,
+   "y": 0.688
+  },
+  {
+   "ch": 14,
+   "name": "TANKER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.188,
+   "y": 0.925
+  },
+  {
+   "ch": 15,
+   "name": "FISHING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.375,
+   "y": 0.4
+  },
+  {
+   "ch": 16,
+   "name": "ANCHOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.438,
+   "y": 0.4
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    4000
+   ],
+   "size": [
+    14000,
+    10000
+   ],
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -7000,
+     -1000
+    ],
+    [
+     -2500,
+     -300
+    ],
+    [
+     -1200,
+     600
+    ],
+    [
+     -400,
+     200
+    ],
+    [
+     600,
+     250
+    ],
+    [
+     1800,
+     -200
+    ],
+    [
+     3500,
+     600
+    ],
+    [
+     7000,
+     -200
+    ],
+    [
+     7000,
+     -6000
+    ],
+    [
+     -7000,
+     -6000
+    ]
+   ],
+   "fill": "#8a9a6a"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -500
+   ],
+   "size": [
+    2400,
+    800
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -700,
+    300
+   ],
+   "size": [
+    200,
+    700
+   ],
+   "h": 6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    350
+   ],
+   "size": [
+    200,
+    800
+   ],
+   "h": 6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    700,
+    300
+   ],
+   "size": [
+    200,
+    700
+   ],
+   "h": 6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -2600,
+     1300
+    ],
+    [
+     -1000,
+     1700
+    ],
+    [
+     200,
+     1600
+    ]
+   ],
+   "width": 60,
+   "fill": "#7c8085"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     2600,
+     1300
+    ],
+    [
+     1200,
+     1700
+    ],
+    [
+     600,
+     1650
+    ]
+   ],
+   "width": 60,
+   "fill": "#7c8085"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     400,
+     800
+    ],
+    [
+     400,
+     2500
+    ],
+    [
+     300,
+     5000
+    ],
+    [
+     200,
+     9000
+    ]
+   ],
+   "width": 500,
+   "fill": "#3c82b2"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -6000,
+     6000
+    ],
+    [
+     0,
+     5200
+    ],
+    [
+     6000,
+     6200
+    ]
+   ],
+   "width": 900,
+   "fill": "rgba(255,255,255,0.10)"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -6000,
+     7800
+    ],
+    [
+     0,
+     7000
+    ],
+    [
+     6000,
+     8000
+    ]
+   ],
+   "width": 900,
+   "fill": "rgba(255,255,255,0.10)"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -6000,
+     6900
+    ],
+    [
+     0,
+     6100
+    ],
+    [
+     6000,
+     7100
+    ]
+   ],
+   "stroke": "#d65aa0",
+   "w": 1.2
+  },
+  {
+   "t": "circle",
+   "at": [
+    150,
+    2600
+   ],
+   "r": 60,
+   "fill": "#c8443a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    650,
+    2600
+   ],
+   "r": 60,
+   "fill": "#4caf6a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    100,
+    4400
+   ],
+   "r": 60,
+   "fill": "#c8443a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    600,
+    4400
+   ],
+   "r": 60,
+   "fill": "#4caf6a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -200
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 40,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    4200,
+    5200
+   ],
+   "s": "INBOUND",
+   "size": 300,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "text",
+   "at": [
+    4200,
+    8200
+   ],
+   "s": "OUTBOUND",
+   "size": 300,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "text",
+   "at": [
+    -3500,
+    3500
+   ],
+   "s": "ANCHORAGE",
+   "size": 300,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -1200
+   ],
+   "s": "PORT",
+   "size": 300
+  },
+  {
+   "t": "circle",
+   "at": [
+    -2800,
+    900
+   ],
+   "r": 120,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -800,
+    2800
+   ],
+   "r": 120,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    1500,
+    2900
+   ],
+   "r": 120,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    3200,
+    1100
+   ],
+   "r": 120,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    5500
+   ],
+   "r": 120,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4200,
+    -300
+   ],
+   "size": [
+    100,
+    100
+   ],
+   "h": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    4200,
+    -100
+   ],
+   "size": [
+    100,
+    100
+   ],
+   "h": 30,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

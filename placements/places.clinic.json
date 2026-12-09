@@ -1,0 +1,425 @@
+{
+ "key": "clinic",
+ "name": "CLINIC",
+ "rack": "places",
+ "col": "MEDICAL",
+ "what": "an exam room, a digital stethoscope on a patient's chest at the heart and lung points, the listener the chest piece facing the patient's head",
+ "half": [
+  0.5,
+  0.5
+ ],
+ "room": [
+  0.02,
+  0.06
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "AORTIC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.06,
+   "y": 0.18
+  },
+  {
+   "ch": 2,
+   "name": "PULMONIC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.06,
+   "y": 0.18
+  },
+  {
+   "ch": 3,
+   "name": "ERB",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.07,
+   "y": 0.1
+  },
+  {
+   "ch": 4,
+   "name": "TRICUSP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.04,
+   "y": -0.04
+  },
+  {
+   "ch": 5,
+   "name": "MITRAL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.16,
+   "y": -0.08
+  },
+  {
+   "ch": 6,
+   "name": "R APEX",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.14,
+   "y": 0.32
+  },
+  {
+   "ch": 7,
+   "name": "L APEX",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.14,
+   "y": 0.32
+  },
+  {
+   "ch": 8,
+   "name": "R UPPER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.22,
+   "y": 0.14
+  },
+  {
+   "ch": 9,
+   "name": "L UPPER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.26,
+   "y": 0.2
+  },
+  {
+   "ch": 10,
+   "name": "R LOWER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.24,
+   "y": -0.14
+  },
+  {
+   "ch": 11,
+   "name": "L LOWER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.28,
+   "y": -0.18
+  },
+  {
+   "ch": 12,
+   "name": "L AXILLA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.42,
+   "y": 0.0
+  },
+  {
+   "ch": 13,
+   "name": "TRACHEA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.46
+  },
+  {
+   "ch": 14,
+   "name": "BOWEL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.52
+  },
+  {
+   "ch": 15,
+   "name": "PATIENT",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.74
+  },
+  {
+   "ch": 16,
+   "name": "DOCTOR",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": -0.76
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    2.4,
+    3.4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.7,
+    2.0
+   ],
+   "h": 0.75,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -0.2,
+     -0.3
+    ],
+    [
+     0.2,
+     -0.3
+    ],
+    [
+     0.22,
+     0.12
+    ],
+    [
+     0.18,
+     0.2
+    ],
+    [
+     -0.18,
+     0.2
+    ],
+    [
+     -0.22,
+     0.12
+    ]
+   ],
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 0.86
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -0.2,
+     -0.55
+    ],
+    [
+     0.2,
+     -0.55
+    ],
+    [
+     0.2,
+     -0.3
+    ],
+    [
+     -0.2,
+     -0.3
+    ]
+   ],
+   "fill": "#d8a982",
+   "stroke": "@edge",
+   "y": 0.84
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0.36
+   ],
+   "r": 0.1,
+   "rz": 0.12,
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 0.88
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.24
+   ],
+   "size": [
+    0.08,
+    0.08
+   ],
+   "fill": "#e2b48f",
+   "y": 0.87
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     0.18
+    ],
+    [
+     0,
+     -0.1
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 1
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -0.17,
+     0.1
+    ],
+    [
+     -0.02,
+     0.12
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0.02,
+     0.12
+    ],
+    [
+     0.17,
+     0.1
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -0.19,
+     0.04
+    ],
+    [
+     -0.02,
+     0.06
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0.02,
+     0.06
+    ],
+    [
+     0.19,
+     0.04
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -0.2,
+     -0.04
+    ],
+    [
+     -0.02,
+     -0.02
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0.02,
+     -0.02
+    ],
+    [
+     0.2,
+     -0.04
+    ]
+   ],
+   "stroke": "#b98a68",
+   "y": 0.87,
+   "w": 0.6
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.05,
+    -0.01
+   ],
+   "r": 0.055,
+   "fill": "rgba(200,68,58,0.35)",
+   "y": 0.875
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.025,
+   "fill": "#9aa0a6",
+   "stroke": "@edge",
+   "y": 0.9
+  },
+  {
+   "t": "box",
+   "at": [
+    0.75,
+    0.3
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 1.0,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0.75,
+    0.3
+   ],
+   "s": "SCOPE",
+   "size": 0.06,
+   "y": 1.05
+  },
+  {
+   "t": "box",
+   "at": [
+    -0.9,
+    -0.6
+   ],
+   "size": [
+    0.45,
+    0.45
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

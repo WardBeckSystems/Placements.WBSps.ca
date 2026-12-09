@@ -1,0 +1,537 @@
+{
+ "key": "alpine",
+ "name": "ALPINE",
+ "rack": "sports",
+ "col": "MOUNTAIN",
+ "what": "a groomed piste down the mountain through its gates into the finish area, the listener at the finish line facing up the run",
+ "half": [
+  250,
+  1200
+ ],
+ "near": 20,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.017
+  },
+  {
+   "ch": 2,
+   "name": "START",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.958
+  },
+  {
+   "ch": 3,
+   "name": "GATE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.16,
+   "y": 0.167
+  },
+  {
+   "ch": 4,
+   "name": "GATE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.317
+  },
+  {
+   "ch": 5,
+   "name": "JUMP",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.16,
+   "y": 0.467
+  },
+  {
+   "ch": 6,
+   "name": "GATE 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.16,
+   "y": 0.633
+  },
+  {
+   "ch": 7,
+   "name": "SPLIT 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.12,
+   "y": 0.8
+  },
+  {
+   "ch": 8,
+   "name": "SPLIT 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.04,
+   "y": 0.25
+  },
+  {
+   "ch": 9,
+   "name": "LEADER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": -0.05
+  },
+  {
+   "ch": 10,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.16,
+   "y": -0.013
+  },
+  {
+   "ch": 11,
+   "name": "COACHES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.16,
+   "y": -0.008
+  },
+  {
+   "ch": 12,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.22,
+   "y": -0.017
+  },
+  {
+   "ch": 13,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.22,
+   "y": -0.017
+  },
+  {
+   "ch": 14,
+   "name": "CROWD BK",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.133
+  },
+  {
+   "ch": 15,
+   "name": "HELI",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.48,
+   "y": 0.5
+  },
+  {
+   "ch": 16,
+   "name": "SNOWCAT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.4,
+   "y": 0.667
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    900,
+    2700
+   ],
+   "fill": "#eef3f6"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -450.0,
+     1300
+    ],
+    [
+     -300.0,
+     1300
+    ],
+    [
+     -150.0,
+     1300
+    ],
+    [
+     0.0,
+     1300
+    ],
+    [
+     150.0,
+     1300
+    ],
+    [
+     300.0,
+     1300
+    ],
+    [
+     450.0,
+     1300
+    ]
+   ],
+   "h": 420,
+   "fill": "#c9d4dc",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -270.0,
+     1326.0
+    ],
+    [
+     0,
+     1326.0
+    ],
+    [
+     270.0,
+     1326.0
+    ]
+   ],
+   "h": 672.0,
+   "fill": "#b7c3cc",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -450.0,
+     1287.0
+    ],
+    [
+     -300.0,
+     1287.0
+    ],
+    [
+     -150.0,
+     1287.0
+    ],
+    [
+     0.0,
+     1287.0
+    ],
+    [
+     150.0,
+     1287.0
+    ],
+    [
+     300.0,
+     1287.0
+    ],
+    [
+     450.0,
+     1287.0
+    ]
+   ],
+   "h": 147.0,
+   "fill": "#6b7078"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -300,
+     -100
+    ],
+    [
+     -260,
+     600
+    ],
+    [
+     -320,
+     1250
+    ]
+   ],
+   "h": 140,
+   "fill": "#dfe9ef",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     300,
+     -100
+    ],
+    [
+     270,
+     600
+    ],
+    [
+     330,
+     1250
+    ]
+   ],
+   "h": 140,
+   "fill": "#dfe9ef",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "box",
+   "at": [
+    -200,
+    300
+   ],
+   "size": [
+    40,
+    500
+   ],
+   "h": 18,
+   "fill": "#2f4a36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    200,
+    650
+   ],
+   "size": [
+    40,
+    600
+   ],
+   "h": 18,
+   "fill": "#2f4a36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     -40
+    ],
+    [
+     0,
+     60
+    ],
+    [
+     40,
+     200
+    ],
+    [
+     -50,
+     380
+    ],
+    [
+     40,
+     560
+    ],
+    [
+     -40,
+     760
+    ],
+    [
+     30,
+     960
+    ],
+    [
+     0,
+     1150
+    ]
+   ],
+   "width": 50,
+   "fill": "#f8fbfd",
+   "stroke": "#c9d6df"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1150
+   ],
+   "size": [
+    12,
+    8
+   ],
+   "h": 6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    40,
+    200
+   ],
+   "size": [
+    1.5,
+    0.3
+   ],
+   "h": 1.8,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -50,
+    380
+   ],
+   "size": [
+    1.5,
+    0.3
+   ],
+   "h": 1.8,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    40,
+    560
+   ],
+   "size": [
+    1.5,
+    0.3
+   ],
+   "h": 1.8,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -40,
+    760
+   ],
+   "size": [
+    1.5,
+    0.3
+   ],
+   "h": 1.8,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    30,
+    960
+   ],
+   "size": [
+    1.5,
+    0.3
+   ],
+   "h": 1.8,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -25,
+     20
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "stroke": "#c0392b",
+   "w": 3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -25,
+     20
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "h": 2,
+   "fill": "@board",
+   "stroke": "@edge",
+   "y": 4
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -30,
+     -40
+    ],
+    [
+     -30,
+     20
+    ],
+    [
+     30,
+     20
+    ],
+    [
+     30,
+     -40
+    ]
+   ],
+   "stroke": "@legend",
+   "w": 1.4
+  },
+  {
+   "t": "box",
+   "at": [
+    -55,
+    -20
+   ],
+   "size": [
+    20,
+    60
+   ],
+   "h": 6,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    55,
+    -20
+   ],
+   "size": [
+    20,
+    60
+   ],
+   "h": 6,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -30
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "h": 2.2,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

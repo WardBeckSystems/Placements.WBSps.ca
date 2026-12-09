@@ -1,0 +1,301 @@
+{
+ "key": "judo",
+ "name": "JUDO",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "a judo mat in its arena, the listener the referee at the centre of the contest area facing the far edge",
+ "half": [
+  11,
+  11
+ ],
+ "room": [
+  0.15,
+  0.45
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "BLUE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.05
+  },
+  {
+   "ch": 2,
+   "name": "WHITE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.05
+  },
+  {
+   "ch": 3,
+   "name": "GRIP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.27
+  },
+  {
+   "ch": 4,
+   "name": "THROW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.27
+  },
+  {
+   "ch": 5,
+   "name": "CORNER L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.41,
+   "y": 0.41
+  },
+  {
+   "ch": 6,
+   "name": "CORNER R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.41,
+   "y": -0.41
+  },
+  {
+   "ch": 7,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.55,
+   "y": -0.75
+  },
+  {
+   "ch": 8,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.71,
+   "y": 0.66
+  },
+  {
+   "ch": 9,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.66,
+   "y": -0.71
+  },
+  {
+   "ch": 10,
+   "name": "COACH W",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.78,
+   "y": 0.36
+  },
+  {
+   "ch": 11,
+   "name": "COACH B",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.78,
+   "y": -0.36
+  },
+  {
+   "ch": 12,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.77,
+   "y": 0.0
+  },
+  {
+   "ch": 13,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.77,
+   "y": 0.0
+  },
+  {
+   "ch": 14,
+   "name": "CROWD F",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.77
+  },
+  {
+   "ch": 15,
+   "name": "CROWD N",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.27,
+   "y": -0.78
+  },
+  {
+   "ch": 16,
+   "name": "MAT",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.18
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.1,
+   "to": 1.4,
+   "tiers": 5,
+   "rise": 0.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    20
+   ],
+   "fill": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "fill": "#2f5fa8"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "fill": "#e5c23a"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "stroke": "#d33",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -2.25,
+     -0.25
+    ],
+    [
+     -2.25,
+     0.25
+    ]
+   ],
+   "stroke": "#2f5fa8",
+   "w": 3
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     2.25,
+     -0.25
+    ],
+    [
+     2.25,
+     0.25
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 3
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    -9.5
+   ],
+   "size": [
+    6,
+    0.8
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8,
+    8
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    8,
+    -8
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    8.8,
+    4
+   ],
+   "size": [
+    0.6,
+    2
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8.8,
+    -4
+   ],
+   "size": [
+    0.6,
+    2
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  }
+ ]
+}

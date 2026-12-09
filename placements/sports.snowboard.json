@@ -1,0 +1,517 @@
+{
+ "key": "snowboard",
+ "name": "SNOWBOARD",
+ "rack": "sports",
+ "col": "MOUNTAIN",
+ "what": "a halfpipe beside the twin parallel slalom courses, the listener in the finish area facing up the slope",
+ "half": [
+  110,
+  330
+ ],
+ "near": 12,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "DROP IN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.318,
+   "y": 0.576
+  },
+  {
+   "ch": 2,
+   "name": "WALL L",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": 0.424
+  },
+  {
+   "ch": 3,
+   "name": "WALL R",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.227,
+   "y": 0.273
+  },
+  {
+   "ch": 4,
+   "name": "FLAT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.318,
+   "y": 0.333
+  },
+  {
+   "ch": 5,
+   "name": "WALL L2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": 0.152
+  },
+  {
+   "ch": 6,
+   "name": "PIPE END",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.318,
+   "y": 0.03
+  },
+  {
+   "ch": 7,
+   "name": "RED TOP",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.227,
+   "y": 0.848
+  },
+  {
+   "ch": 8,
+   "name": "BLUE TOP",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.455,
+   "y": 0.848
+  },
+  {
+   "ch": 9,
+   "name": "RED",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.227,
+   "y": 0.364
+  },
+  {
+   "ch": 10,
+   "name": "BLUE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.455,
+   "y": 0.364
+  },
+  {
+   "ch": 11,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.336,
+   "y": 0.0
+  },
+  {
+   "ch": 12,
+   "name": "JUDGES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.545,
+   "y": 0.303
+  },
+  {
+   "ch": 13,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.03
+  },
+  {
+   "ch": 14,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.455,
+   "y": -0.091
+  },
+  {
+   "ch": 15,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.455,
+   "y": -0.091
+  },
+  {
+   "ch": 16,
+   "name": "CROWD C",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.106
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    240,
+    660
+   ],
+   "fill": "#eef3f6"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -240.0,
+     480
+    ],
+    [
+     -160.0,
+     480
+    ],
+    [
+     -80.0,
+     480
+    ],
+    [
+     0.0,
+     480
+    ],
+    [
+     80.0,
+     480
+    ],
+    [
+     160.0,
+     480
+    ],
+    [
+     240.0,
+     480
+    ]
+   ],
+   "h": 200,
+   "fill": "#c9d4dc",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -144.0,
+     489.6
+    ],
+    [
+     0,
+     489.6
+    ],
+    [
+     144.0,
+     489.6
+    ]
+   ],
+   "h": 320.0,
+   "fill": "#b7c3cc",
+   "stroke": "#8d9aa4"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -240.0,
+     475.2
+    ],
+    [
+     -160.0,
+     475.2
+    ],
+    [
+     -80.0,
+     475.2
+    ],
+    [
+     0.0,
+     475.2
+    ],
+    [
+     80.0,
+     475.2
+    ],
+    [
+     160.0,
+     475.2
+    ],
+    [
+     240.0,
+     475.2
+    ]
+   ],
+   "h": 70.0,
+   "fill": "#6b7078"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -35,
+    100
+   ],
+   "size": [
+    20,
+    170
+   ],
+   "fill": "#e6eef3"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -45,
+     15
+    ],
+    [
+     -45,
+     185
+    ]
+   ],
+   "h": 6.7,
+   "fill": "#dfe9ef",
+   "stroke": "#9fb3c2"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -25,
+     15
+    ],
+    [
+     -25,
+     185
+    ]
+   ],
+   "h": 6.7,
+   "fill": "#dfe9ef",
+   "stroke": "#9fb3c2"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -52,
+    100
+   ],
+   "size": [
+    8,
+    170
+   ],
+   "fill": "#f8fbfd"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -18,
+    100
+   ],
+   "size": [
+    8,
+    170
+   ],
+   "fill": "#f8fbfd"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     300
+    ]
+   ],
+   "width": 18,
+   "fill": "#f8fbfd",
+   "stroke": "#c9d6df"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     50,
+     0
+    ],
+    [
+     50,
+     300
+    ]
+   ],
+   "width": 18,
+   "fill": "#f8fbfd",
+   "stroke": "#c9d6df"
+  },
+  {
+   "t": "box",
+   "at": [
+    20,
+    60
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    30,
+    100
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    20,
+    140
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    30,
+    180
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#c0392b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    45,
+    60
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    55,
+    100
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    45,
+    140
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    55,
+    180
+   ],
+   "size": [
+    1,
+    0.3
+   ],
+   "h": 1.6,
+   "fill": "#2a6fbf",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    37.5,
+    300
+   ],
+   "size": [
+    40,
+    6
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     15,
+     0
+    ],
+    [
+     60,
+     0
+    ]
+   ],
+   "stroke": "#c0392b",
+   "w": 3
+  },
+  {
+   "t": "box",
+   "at": [
+    -60,
+    100
+   ],
+   "size": [
+    6,
+    10
+   ],
+   "h": 4,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -30
+   ],
+   "size": [
+    140,
+    10
+   ],
+   "h": 5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

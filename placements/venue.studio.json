@@ -1,0 +1,104 @@
+{
+ "key": "studio",
+ "name": "STUDIO",
+ "rack": "venue",
+ "what": "the STUDIO: sixteen positions (where they stand drawn by its PLACE.STUDIO rack)",
+ "patch": [
+  {
+   "ch": 1,
+   "name": "POS 1",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 2,
+   "name": "POS 2",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 3,
+   "name": "POS 3",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 4,
+   "name": "POS 4",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 5,
+   "name": "POS 5",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 6,
+   "name": "POS 6",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 7,
+   "name": "POS 7",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 8,
+   "name": "POS 8",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 9,
+   "name": "POS 9",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 10,
+   "name": "POS 10",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 11,
+   "name": "POS 11",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 12,
+   "name": "POS 12",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 13,
+   "name": "POS 13",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 14,
+   "name": "POS 14",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 15,
+   "name": "POS 15",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  },
+  {
+   "ch": 16,
+   "name": "POS 16",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid"
+  }
+ ]
+}

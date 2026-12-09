@@ -1,0 +1,536 @@
+{
+ "key": "station",
+ "name": "TRAIN STN",
+ "rack": "places",
+ "col": "PUBLIC",
+ "what": "a train station's platforms under a long shed: paging zones along each platform, trains at the tracks, the concourse, the listener at the platform office facing across the tracks",
+ "half": [
+  80,
+  20
+ ],
+ "room": [
+  0.12,
+  0.35
+ ],
+ "hall": true,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "TRAIN 1",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.5,
+   "y": 0.2
+  },
+  {
+   "ch": 2,
+   "name": "TRAIN 2",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.5,
+   "y": -0.2
+  },
+  {
+   "ch": 3,
+   "name": "PLAT1 W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 4,
+   "name": "PLAT1 E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 5,
+   "name": "PLAT2 W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": 0.0
+  },
+  {
+   "ch": 6,
+   "name": "PLAT2 E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.7,
+   "y": 0.0
+  },
+  {
+   "ch": 7,
+   "name": "PLAT3 W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.75,
+   "y": -0.5
+  },
+  {
+   "ch": 8,
+   "name": "PLAT3 E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": -0.5
+  },
+  {
+   "ch": 9,
+   "name": "HELP 1",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.3,
+   "y": 0.5
+  },
+  {
+   "ch": 10,
+   "name": "HELP 2",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.3,
+   "y": -0.5
+  },
+  {
+   "ch": 11,
+   "name": "CONCOURS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.85
+  },
+  {
+   "ch": 12,
+   "name": "TICKETS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": 0.9
+  },
+  {
+   "ch": 13,
+   "name": "OFFICE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.05
+  },
+  {
+   "ch": 14,
+   "name": "CONDUCTR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.15
+  },
+  {
+   "ch": 15,
+   "name": "FREIGHT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.9,
+   "y": -0.2
+  },
+  {
+   "ch": 16,
+   "name": "WAITROOM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.88
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    170,
+    46
+   ],
+   "fill": "#8a7a68"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    10
+   ],
+   "size": [
+    170,
+    3
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    170,
+    4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -10
+   ],
+   "size": [
+    170,
+    3
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     3.7
+    ],
+    [
+     85,
+     3.7
+    ]
+   ],
+   "stroke": "#a0a4aa",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     6.3
+    ],
+    [
+     85,
+     6.3
+    ]
+   ],
+   "stroke": "#a0a4aa",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     -3.7
+    ],
+    [
+     85,
+     -3.7
+    ]
+   ],
+   "stroke": "#a0a4aa",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     -6.3
+    ],
+    [
+     85,
+     -6.3
+    ]
+   ],
+   "stroke": "#a0a4aa",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     8.8
+    ],
+    [
+     85,
+     8.8
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     1.8
+    ],
+    [
+     85,
+     1.8
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     -1.8
+    ],
+    [
+     85,
+     -1.8
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -85,
+     -8.8
+    ],
+    [
+     85,
+     -8.8
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1
+  },
+  {
+   "t": "box",
+   "at": [
+    -30,
+    5
+   ],
+   "size": [
+    80,
+    3
+   ],
+   "h": 3.5,
+   "fill": "#6a2b2b",
+   "top": "#7a3b3b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    40,
+    -5
+   ],
+   "size": [
+    60,
+    3
+   ],
+   "h": 3.5,
+   "fill": "#2b4a6a",
+   "top": "#3b5a7a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -70,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    -50,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    -30,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    -10,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    10,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    30,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    50,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "box",
+   "at": [
+    70,
+    0
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 6,
+   "fill": "#5a5f66"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    18
+   ],
+   "size": [
+    170,
+    8
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -85,
+     22
+    ],
+    [
+     85,
+     22
+    ]
+   ],
+   "h": 8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -85,
+     14
+    ],
+    [
+     85,
+     14
+    ]
+   ],
+   "h": 0.3,
+   "fill": "#5a5f66",
+   "stroke": "@edge",
+   "y": 10
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6,
+    2.4
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -20,
+    18
+   ],
+   "size": [
+    12,
+    3
+   ],
+   "h": 1.2,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    0
+   ],
+   "s": "OFFICE",
+   "size": 1,
+   "fill": "@legend",
+   "y": 2.8
+  }
+ ]
+}

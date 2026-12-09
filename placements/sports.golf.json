@@ -1,0 +1,403 @@
+{
+ "key": "golf",
+ "name": "GOLF",
+ "rack": "sports",
+ "col": "FIELDS",
+ "what": "one championship par 4, the listener behind the green facing back down the fairway to the tee 420 m away",
+ "half": [
+  60,
+  440
+ ],
+ "near": 20,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "PIN",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.032
+  },
+  {
+   "ch": 2,
+   "name": "FRINGE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.045
+  },
+  {
+   "ch": 3,
+   "name": "FRINGE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.059
+  },
+  {
+   "ch": 4,
+   "name": "BUNKER G",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.267,
+   "y": 0.068
+  },
+  {
+   "ch": 5,
+   "name": "APPROACH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.136
+  },
+  {
+   "ch": 6,
+   "name": "BUNKER F",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.233,
+   "y": 0.545
+  },
+  {
+   "ch": 7,
+   "name": "LANDING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.067,
+   "y": 0.455
+  },
+  {
+   "ch": 8,
+   "name": "FAIRWAY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.067,
+   "y": 0.75
+  },
+  {
+   "ch": 9,
+   "name": "TEE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.083,
+   "y": 0.966
+  },
+  {
+   "ch": 10,
+   "name": "WATER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.333,
+   "y": 0.386
+  },
+  {
+   "ch": 11,
+   "name": "TREES L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.833,
+   "y": 0.364
+  },
+  {
+   "ch": 12,
+   "name": "TREES R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.833,
+   "y": 0.205
+  },
+  {
+   "ch": 13,
+   "name": "CROWD GL",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.5,
+   "y": -0.014
+  },
+  {
+   "ch": 14,
+   "name": "CROWD GR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.5,
+   "y": -0.014
+  },
+  {
+   "ch": 15,
+   "name": "TOWER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.4,
+   "y": 0.014
+  },
+  {
+   "ch": 16,
+   "name": "CROWD T",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.3,
+   "y": 0.936
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    215
+   ],
+   "size": [
+    160,
+    480
+   ],
+   "fill": "#356b3d"
+  },
+  {
+   "t": "box",
+   "at": [
+    -50,
+    60
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    -55,
+    160
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    -48,
+    260
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    -52,
+    360
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    50,
+    90
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    55,
+    200
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    48,
+    300
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "box",
+   "at": [
+    52,
+    400
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 12,
+   "fill": "#2a5432"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     30
+    ],
+    [
+     4,
+     120
+    ],
+    [
+     -6,
+     220
+    ],
+    [
+     0,
+     330
+    ],
+    [
+     6,
+     410
+    ]
+   ],
+   "width": 34,
+   "fill": "#4c9a52"
+  },
+  {
+   "t": "circle",
+   "at": [
+    20,
+    170
+   ],
+   "r": 22,
+   "rz": 30,
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    18
+   ],
+   "r": 15,
+   "rz": 18,
+   "fill": "#5fb562"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -16,
+    30
+   ],
+   "r": 5,
+   "rz": 7,
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "circle",
+   "at": [
+    15,
+    8
+   ],
+   "r": 5,
+   "rz": 6,
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -14,
+    240
+   ],
+   "r": 7,
+   "rz": 12,
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    14
+   ],
+   "size": [
+    0.05,
+    0.05
+   ],
+   "h": 2.2,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0.6,
+    15.7
+   ],
+   "size": [
+    1.2,
+    0.7
+   ],
+   "fill": "#f2c230",
+   "y": 1.6
+  },
+  {
+   "t": "rect",
+   "at": [
+    5,
+    425
+   ],
+   "size": [
+    14,
+    22
+   ],
+   "fill": "#5fb562"
+  },
+  {
+   "t": "box",
+   "at": [
+    -24,
+    6
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "h": 10,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -10
+   ],
+   "size": [
+    50,
+    5
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "key": "eoc",
+ "name": "EOC",
+ "rack": "places",
+ "col": "SAFETY",
+ "what": "an emergency operations centre: rows of agency desks under the video wall, the listener at the incident commander's desk facing the wall",
+ "half": [
+  14,
+  12
+ ],
+ "room": [
+  0.06,
+  0.2
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "POLICE",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.571,
+   "y": 0.625
+  },
+  {
+   "ch": 2,
+   "name": "FIRE",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.214,
+   "y": 0.625
+  },
+  {
+   "ch": 3,
+   "name": "EMS",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.214,
+   "y": 0.625
+  },
+  {
+   "ch": 4,
+   "name": "PUB WKS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.571,
+   "y": 0.625
+  },
+  {
+   "ch": 5,
+   "name": "HYDRO",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.571,
+   "y": 0.292
+  },
+  {
+   "ch": 6,
+   "name": "HEALTH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.214,
+   "y": 0.292
+  },
+  {
+   "ch": 7,
+   "name": "TRANSIT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.214,
+   "y": 0.292
+  },
+  {
+   "ch": 8,
+   "name": "SCHOOLS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.571,
+   "y": 0.292
+  },
+  {
+   "ch": 9,
+   "name": "PLANNING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.643,
+   "y": -0.167
+  },
+  {
+   "ch": 10,
+   "name": "LIAISON",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.643,
+   "y": -0.167
+  },
+  {
+   "ch": 11,
+   "name": "WALL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.917
+  },
+  {
+   "ch": 12,
+   "name": "TG POL",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.857,
+   "y": -0.417
+  },
+  {
+   "ch": 13,
+   "name": "TG FIRE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.679,
+   "y": -0.542
+  },
+  {
+   "ch": 14,
+   "name": "TG EMS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.893,
+   "y": -0.083
+  },
+  {
+   "ch": 15,
+   "name": "TG TAC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.536,
+   "y": -0.75
+  },
+  {
+   "ch": 16,
+   "name": "MEDIA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.714,
+   "y": -0.667
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    30,
+    26
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    30,
+    26
+   ],
+   "step": 2,
+   "stroke": "@edge",
+   "w": 0.5
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -12,
+     12
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "h": 3.6,
+   "fill": "#14202c",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    12.02
+   ],
+   "size": [
+    22,
+    0.05
+   ],
+   "fill": "#2b6cb0",
+   "y": 1.0
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    11.6
+   ],
+   "s": "VIDEO WALL",
+   "size": 0.7,
+   "fill": "#7fb3e6",
+   "y": 3.0
+  },
+  {
+   "t": "box",
+   "at": [
+    -8,
+    7.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -3,
+    7.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3,
+    7.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    8,
+    7.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8,
+    3.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -3,
+    3.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3,
+    3.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    8,
+    3.5
+   ],
+   "size": [
+    4,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -9,
+    -2
+   ],
+   "size": [
+    3,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    9,
+    -2
+   ],
+   "size": [
+    3,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -1.4
+   ],
+   "size": [
+    5,
+    1.4
+   ],
+   "h": 0.78,
+   "fill": "@board",
+   "stroke": "@edge",
+   "top": "#3a4a5a"
+  },
+  {
+   "t": "box",
+   "at": [
+    -11,
+    -8
+   ],
+   "size": [
+    4,
+    3
+   ],
+   "h": 2.2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -11,
+    -8
+   ],
+   "s": "RADIO",
+   "size": 0.6,
+   "y": 2.4
+  },
+  {
+   "t": "box",
+   "at": [
+    10,
+    -8
+   ],
+   "size": [
+    5,
+    3
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    10,
+    -8
+   ],
+   "s": "MEDIA",
+   "size": 0.6,
+   "y": 1.0
+  }
+ ]
+}

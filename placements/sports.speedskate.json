@@ -1,0 +1,369 @@
+{
+ "key": "speedskate",
+ "name": "SPEEDSKATE",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "a 400 metre indoor speed skating oval, the listener at the referees' table in the infield facing the far straight",
+ "half": [
+  92,
+  42
+ ],
+ "room": [
+  0.15,
+  0.55
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "FAR STR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.71
+  },
+  {
+   "ch": 2,
+   "name": "NEAR STR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.71
+  },
+  {
+   "ch": 3,
+   "name": "FAR L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.43,
+   "y": 0.71
+  },
+  {
+   "ch": 4,
+   "name": "FAR R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.43,
+   "y": 0.71
+  },
+  {
+   "ch": 5,
+   "name": "NEAR L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.43,
+   "y": -0.71
+  },
+  {
+   "ch": 6,
+   "name": "NEAR R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.43,
+   "y": -0.71
+  },
+  {
+   "ch": 7,
+   "name": "BEND L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.87,
+   "y": 0.0
+  },
+  {
+   "ch": 8,
+   "name": "BEND R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.87,
+   "y": 0.0
+  },
+  {
+   "ch": 9,
+   "name": "START",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.61,
+   "y": -0.76
+  },
+  {
+   "ch": 10,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.81
+  },
+  {
+   "ch": 11,
+   "name": "REFEREES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.11,
+   "y": 0.0
+  },
+  {
+   "ch": 12,
+   "name": "COACHES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.11,
+   "y": 0.0
+  },
+  {
+   "ch": 13,
+   "name": "CROWD LF",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.31,
+   "y": 0.92
+  },
+  {
+   "ch": 14,
+   "name": "CROWD RF",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.31,
+   "y": 0.92
+  },
+  {
+   "ch": 15,
+   "name": "CROWD LB",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.57,
+   "y": -0.79
+  },
+  {
+   "ch": 16,
+   "name": "CROWD RB",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.57,
+   "y": -0.79
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.04,
+   "to": 1.25,
+   "tiers": 5,
+   "rise": 1.0
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    184,
+    84
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "track",
+   "at": [
+    0,
+    0
+   ],
+   "straight": 111.98,
+   "r": 22,
+   "width": 12,
+   "fill": "#dfe9ef",
+   "infield": "@floor",
+   "lanes": 3,
+   "stroke": "#3a6fb5"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     22.0,
+     15.0
+    ],
+    [
+     24.07,
+     14.73
+    ],
+    [
+     26.0,
+     13.93
+    ],
+    [
+     27.66,
+     12.66
+    ],
+    [
+     28.93,
+     11.0
+    ],
+    [
+     29.73,
+     9.07
+    ],
+    [
+     30.0,
+     7.0
+    ],
+    [
+     30.0,
+     -7.0
+    ],
+    [
+     29.73,
+     -9.07
+    ],
+    [
+     28.93,
+     -11.0
+    ],
+    [
+     27.66,
+     -12.66
+    ],
+    [
+     26.0,
+     -13.93
+    ],
+    [
+     24.07,
+     -14.73
+    ],
+    [
+     22.0,
+     -15.0
+    ],
+    [
+     -22.0,
+     -15.0
+    ],
+    [
+     -24.07,
+     -14.73
+    ],
+    [
+     -26.0,
+     -13.93
+    ],
+    [
+     -27.66,
+     -12.66
+    ],
+    [
+     -28.93,
+     -11.0
+    ],
+    [
+     -29.73,
+     -9.07
+    ],
+    [
+     -30.0,
+     -7.0
+    ],
+    [
+     -30.0,
+     7.0
+    ],
+    [
+     -29.73,
+     9.07
+    ],
+    [
+     -28.93,
+     11.0
+    ],
+    [
+     -27.66,
+     12.66
+    ],
+    [
+     -26.0,
+     13.93
+    ],
+    [
+     -24.07,
+     14.73
+    ],
+    [
+     -22.0,
+     15.0
+    ]
+   ],
+   "fill": "#dfe9ef"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     -34
+    ],
+    [
+     0,
+     -26
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -56,
+     26
+    ],
+    [
+     -56,
+     34
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     56,
+     -34
+    ],
+    [
+     56,
+     -26
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 1.5
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -3
+   ],
+   "size": [
+    8,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    6
+   ],
+   "s": "INFIELD",
+   "size": 4,
+   "fill": "@legend"
+  }
+ ]
+}

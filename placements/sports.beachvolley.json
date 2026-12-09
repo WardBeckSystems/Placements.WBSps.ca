@@ -1,0 +1,290 @@
+{
+ "key": "beachvolley",
+ "name": "BEACH VOLLEY",
+ "rack": "sports",
+ "col": "STREET",
+ "what": "a sand court of imported sand in its pop-up stadium, the court running away from the listener at the net (the first referee's stand)",
+ "half": [
+  12,
+  14
+ ],
+ "near": 10,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "A1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.167,
+   "y": -0.286
+  },
+  {
+   "ch": 2,
+   "name": "A2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.167,
+   "y": -0.357
+  },
+  {
+   "ch": 3,
+   "name": "B1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.167,
+   "y": 0.357
+  },
+  {
+   "ch": 4,
+   "name": "B2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.167,
+   "y": 0.286
+  },
+  {
+   "ch": 5,
+   "name": "REF 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.5,
+   "y": 0.0
+  },
+  {
+   "ch": 6,
+   "name": "REF 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.467,
+   "y": 0.071
+  },
+  {
+   "ch": 7,
+   "name": "LINE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.375,
+   "y": -0.607
+  },
+  {
+   "ch": 8,
+   "name": "LINE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.375,
+   "y": 0.607
+  },
+  {
+   "ch": 9,
+   "name": "NET",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.057
+  },
+  {
+   "ch": 10,
+   "name": "SCORER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.583,
+   "y": -0.071
+  },
+  {
+   "ch": 11,
+   "name": "DJ",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.75,
+   "y": -0.429
+  },
+  {
+   "ch": 12,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.917,
+   "y": 0.214
+  },
+  {
+   "ch": 13,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.917,
+   "y": 0.214
+  },
+  {
+   "ch": 14,
+   "name": "CROWD FR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.929
+  },
+  {
+   "ch": 15,
+   "name": "CROWD BK",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.929
+  },
+  {
+   "ch": 16,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.75,
+   "y": 0.571
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.05,
+   "to": 1.4,
+   "tiers": 6,
+   "rise": 0.9
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    24,
+    28
+   ],
+   "fill": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    18,
+    26
+   ],
+   "fill": "#d9c48f"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    8,
+    16
+   ],
+   "stroke": "#2a6fbf",
+   "w": 1.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -5,
+    0
+   ],
+   "size": [
+    0.15,
+    0.15
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    5,
+    0
+   ],
+   "size": [
+    0.15,
+    0.15
+   ],
+   "h": 2.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -4.5,
+     0
+    ],
+    [
+     4.5,
+     0
+    ]
+   ],
+   "h": 1.0,
+   "fill": "rgba(240,240,240,0.35)",
+   "stroke": "#f4f4f4",
+   "y": 1.43
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    0
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 1.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    7,
+    0
+   ],
+   "size": [
+    2.4,
+    0.8
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    7.5,
+    -4
+   ],
+   "size": [
+    1,
+    3
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    7.5,
+    4
+   ],
+   "size": [
+    1,
+    3
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

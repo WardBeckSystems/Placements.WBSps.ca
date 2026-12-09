@@ -1,0 +1,434 @@
+{
+ "key": "roadcycling",
+ "name": "ROAD CYCLING",
+ "rack": "sports",
+ "col": "STREET",
+ "what": "closed roads through the country and a climb to a town finish, the listener at the commentary box on the finish line facing the riders coming in",
+ "half": [
+  1000,
+  1000
+ ],
+ "near": 20,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.02,
+   "y": 0.0
+  },
+  {
+   "ch": 2,
+   "name": "1 KM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.02,
+   "y": 0.95
+  },
+  {
+   "ch": 3,
+   "name": "BREAK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.26,
+   "y": 0.915
+  },
+  {
+   "ch": 4,
+   "name": "PELOTON",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.64,
+   "y": 0.7
+  },
+  {
+   "ch": 5,
+   "name": "CHASE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.84,
+   "y": 0.44
+  },
+  {
+   "ch": 6,
+   "name": "MOTO 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.715,
+   "y": 0.055
+  },
+  {
+   "ch": 7,
+   "name": "MOTO 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.8,
+   "y": -0.42
+  },
+  {
+   "ch": 8,
+   "name": "TEAM CAR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.385,
+   "y": -0.8
+  },
+  {
+   "ch": 9,
+   "name": "HELI",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": 0.35
+  },
+  {
+   "ch": 10,
+   "name": "CLIMB",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.8,
+   "y": 0.25
+  },
+  {
+   "ch": 11,
+   "name": "SUMMIT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.44,
+   "y": 0.715
+  },
+  {
+   "ch": 12,
+   "name": "FEED",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.715,
+   "y": -0.33
+  },
+  {
+   "ch": 13,
+   "name": "TT RAMP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.165,
+   "y": -0.5
+  },
+  {
+   "ch": 14,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": -0.04,
+   "y": -0.03
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.04,
+   "y": 0.06
+  },
+  {
+   "ch": 16,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.044,
+   "y": -0.06
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    3000,
+    3000
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2400,
+     2600
+    ],
+    [
+     -1200,
+     2700
+    ],
+    [
+     0,
+     2550
+    ],
+    [
+     1200,
+     2700
+    ],
+    [
+     2400,
+     2600
+    ]
+   ],
+   "h": 600,
+   "fill": "#5f7d55",
+   "stroke": "#4a6343"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2400,
+     2500
+    ],
+    [
+     0,
+     2450
+    ],
+    [
+     2400,
+     2500
+    ]
+   ],
+   "h": 250,
+   "fill": "#4f6e47"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     20,
+     -400
+    ],
+    [
+     20,
+     950
+    ],
+    [
+     495,
+     880
+    ],
+    [
+     840,
+     450
+    ],
+    [
+     715,
+     55
+    ],
+    [
+     825,
+     -440
+    ],
+    [
+     385,
+     -825
+    ],
+    [
+     -220,
+     -715
+    ],
+    [
+     -715,
+     -330
+    ],
+    [
+     -825,
+     275
+    ],
+    [
+     -440,
+     715
+    ],
+    [
+     -165,
+     1155
+    ]
+   ],
+   "width": 14,
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     20,
+     -400
+    ],
+    [
+     -165,
+     -500
+    ],
+    [
+     -220,
+     -715
+    ]
+   ],
+   "width": 14,
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -120,
+    0
+   ],
+   "size": [
+    200,
+    500
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    180,
+    300
+   ],
+   "size": [
+    240,
+    400
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "box",
+   "at": [
+    -120,
+    100
+   ],
+   "size": [
+    80,
+    60
+   ],
+   "h": 20,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -120,
+    -120
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "h": 16,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    180,
+    300
+   ],
+   "size": [
+    100,
+    120
+   ],
+   "h": 22,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     12,
+     0
+    ],
+    [
+     28,
+     0
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     10,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ],
+   "h": 1.5,
+   "fill": "@board",
+   "stroke": "@edge",
+   "y": 5
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     10,
+     950
+    ],
+    [
+     30,
+     950
+    ]
+   ],
+   "h": 1.5,
+   "fill": "#c0392b",
+   "y": 5
+  },
+  {
+   "t": "box",
+   "at": [
+    -4,
+    -4
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    40,
+    -20
+   ],
+   "size": [
+    8,
+    120
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -715,
+    -330
+   ],
+   "size": [
+    20,
+    20
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "key": "stadiumpa",
+ "name": "STADIUM PA",
+ "rack": "places",
+ "col": "LIVE",
+ "what": "a stadium's announcer booth over halfway: the PA announcer, the field, referee mic and crowd, the listener in the booth facing the pitch",
+ "half": [
+  70,
+  90
+ ],
+ "near": 15,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "ANNCR",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.04
+  },
+  {
+   "ch": 2,
+   "name": "SPOTTER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.08,
+   "y": 0.03
+  },
+  {
+   "ch": 3,
+   "name": "REF",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.1,
+   "y": 0.5
+  },
+  {
+   "ch": 4,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.75,
+   "y": 0.3
+  },
+  {
+   "ch": 5,
+   "name": "CROWD C",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.97
+  },
+  {
+   "ch": 6,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.75,
+   "y": 0.3
+  },
+  {
+   "ch": 7,
+   "name": "CROWD FL",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.6,
+   "y": 0.75
+  },
+  {
+   "ch": 8,
+   "name": "CROWD FR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.6,
+   "y": 0.75
+  },
+  {
+   "ch": 9,
+   "name": "PA L",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.4,
+   "y": 0.1
+  },
+  {
+   "ch": 10,
+   "name": "PA R",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.4,
+   "y": 0.1
+  },
+  {
+   "ch": 11,
+   "name": "PA FAR",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.85
+  },
+  {
+   "ch": 12,
+   "name": "GOAL L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 13,
+   "name": "GOAL R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 14,
+   "name": "BENCH H",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.1,
+   "y": 0.15
+  },
+  {
+   "ch": 15,
+   "name": "BENCH A",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.1,
+   "y": 0.15
+  },
+  {
+   "ch": 16,
+   "name": "DJ",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.12,
+   "y": 0.03
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    45
+   ],
+   "size": [
+    160,
+    104
+   ],
+   "fill": "#2f6a3b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    45
+   ],
+   "size": [
+    105,
+    68
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -48.75,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -33.75,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -18.75,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -3.75,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    11.25,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    26.25,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "rect",
+   "at": [
+    41.25,
+    45
+   ],
+   "size": [
+    7.5,
+    68
+   ],
+   "fill": "#448550"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -52.5,
+     11
+    ],
+    [
+     52.5,
+     11
+    ],
+    [
+     52.5,
+     79
+    ],
+    [
+     -52.5,
+     79
+    ]
+   ],
+   "stroke": "#f2f2ee",
+   "w": 1.5,
+   "close": true
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     79
+    ]
+   ],
+   "stroke": "#f2f2ee",
+   "w": 1.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    45
+   ],
+   "r": 9.15,
+   "stroke": "#f2f2ee",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -52.5,
+     24.85
+    ],
+    [
+     -36,
+     24.85
+    ],
+    [
+     -36,
+     65.15
+    ],
+    [
+     -52.5,
+     65.15
+    ]
+   ],
+   "stroke": "#f2f2ee",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     52.5,
+     24.85
+    ],
+    [
+     36,
+     24.85
+    ],
+    [
+     36,
+     65.15
+    ],
+    [
+     52.5,
+     65.15
+    ]
+   ],
+   "stroke": "#f2f2ee",
+   "w": 1.5
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -52.5,
+     41.34
+    ],
+    [
+     -52.5,
+     48.66
+    ]
+   ],
+   "h": 2.44,
+   "fill": "#f2f2ee"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     52.5,
+     41.34
+    ],
+    [
+     52.5,
+     48.66
+    ]
+   ],
+   "h": 2.44,
+   "fill": "#f2f2ee"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -70,
+     -12
+    ],
+    [
+     70,
+     -12
+    ],
+    [
+     62,
+     4
+    ],
+    [
+     -62,
+     4
+    ]
+   ],
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -62,
+     4
+    ],
+    [
+     62,
+     4
+    ]
+   ],
+   "h": 2,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -62,
+     86
+    ],
+    [
+     62,
+     86
+    ],
+    [
+     70,
+     102
+    ],
+    [
+     -70,
+     102
+    ]
+   ],
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -70,
+     102
+    ],
+    [
+     70,
+     102
+    ]
+   ],
+   "h": 22,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -66,
+     6
+    ],
+    [
+     -60,
+     6
+    ],
+    [
+     -60,
+     84
+    ],
+    [
+     -66,
+     84
+    ]
+   ],
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     60,
+     6
+    ],
+    [
+     66,
+     6
+    ],
+    [
+     66,
+     84
+    ],
+    [
+     60,
+     84
+    ]
+   ],
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -80,
+     2
+    ],
+    [
+     -80,
+     90
+    ]
+   ],
+   "h": 18,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     80,
+     2
+    ],
+    [
+     80,
+     90
+    ]
+   ],
+   "h": 18,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -1
+   ],
+   "size": [
+    12,
+    5
+   ],
+   "h": 3,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge",
+   "y": 10
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6,
+     1.5
+    ],
+    [
+     6,
+     1.5
+    ]
+   ],
+   "h": 2,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 11
+  },
+  {
+   "t": "box",
+   "at": [
+    -5,
+    8
+   ],
+   "size": [
+    10,
+    2
+   ],
+   "h": 1.2,
+   "fill": "#2b3f6a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    5,
+    8
+   ],
+   "size": [
+    10,
+    2
+   ],
+   "h": 1.2,
+   "fill": "#6a2b2b",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "key": "cockpit",
+ "name": "COCKPIT",
+ "rack": "places",
+ "col": "SAFETY",
+ "what": "an airliner's flight deck, the listener on the centre line behind the pedestal facing the windscreen",
+ "half": [
+  1.2,
+  1.0
+ ],
+ "room": [
+  0.02,
+  0.05
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "CAPT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.458,
+   "y": 0.08
+  },
+  {
+   "ch": 2,
+   "name": "FO",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.458,
+   "y": 0.08
+  },
+  {
+   "ch": 3,
+   "name": "CAPT HS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.417,
+   "y": -0.15
+  },
+  {
+   "ch": 4,
+   "name": "FO HS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.417,
+   "y": -0.15
+  },
+  {
+   "ch": 5,
+   "name": "OBSERVER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.85
+  },
+  {
+   "ch": 6,
+   "name": "AREA MIC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.15
+  },
+  {
+   "ch": 7,
+   "name": "VHF 1",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": -0.208,
+   "y": 0.4
+  },
+  {
+   "ch": 8,
+   "name": "VHF 2",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.208,
+   "y": 0.4
+  },
+  {
+   "ch": 9,
+   "name": "HF",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.208,
+   "y": 0.6
+  },
+  {
+   "ch": 10,
+   "name": "ATIS",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.208,
+   "y": 0.6
+  },
+  {
+   "ch": 11,
+   "name": "WARNINGS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.85
+  },
+  {
+   "ch": 12,
+   "name": "INTERPH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": -0.6
+  },
+  {
+   "ch": 13,
+   "name": "CABIN PA",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": -0.6
+  },
+  {
+   "ch": 14,
+   "name": "ENG L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.9,
+   "y": 0.1
+  },
+  {
+   "ch": 15,
+   "name": "ENG R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.9,
+   "y": 0.1
+  },
+  {
+   "ch": 16,
+   "name": "VHF 3",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.62
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    2.6,
+    2.4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -1.3,
+     0.7
+    ],
+    [
+     1.3,
+     0.7
+    ],
+    [
+     0.9,
+     1.25
+    ],
+    [
+     -0.9,
+     1.25
+    ]
+   ],
+   "fill": "@board",
+   "y": 0.9
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.3,
+     0.7
+    ],
+    [
+     -0.9,
+     1.25
+    ],
+    [
+     0.9,
+     1.25
+    ],
+    [
+     1.3,
+     0.7
+    ]
+   ],
+   "h": 0.6,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 1.0
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.85
+   ],
+   "size": [
+    2.2,
+    0.3
+   ],
+   "h": 0.9,
+   "fill": "#2a2f36",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    0.86
+   ],
+   "s": "PANEL",
+   "size": 0.08,
+   "fill": "#7fb3e6",
+   "y": 1.0
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.3
+   ],
+   "size": [
+    0.42,
+    0.8
+   ],
+   "h": 0.75,
+   "fill": "#2a2f36",
+   "stroke": "@edge",
+   "top": "#3a4048"
+  },
+  {
+   "t": "box",
+   "at": [
+    -0.55,
+    -0.05
+   ],
+   "size": [
+    0.55,
+    0.55
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.82,
+     -0.32
+    ],
+    [
+     -0.28,
+     -0.32
+    ]
+   ],
+   "h": 1.1,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0.55,
+    -0.05
+   ],
+   "size": [
+    0.55,
+    0.55
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     0.28,
+     -0.32
+    ],
+    [
+     0.82,
+     -0.32
+    ]
+   ],
+   "h": 1.1,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.85
+   ],
+   "size": [
+    0.5,
+    0.45
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    1.15
+   ],
+   "size": [
+    0.6,
+    0.2
+   ],
+   "fill": "#2a2f36",
+   "y": 1.9
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    1.15
+   ],
+   "s": "OVERHEAD",
+   "size": 0.06,
+   "fill": "#7fb3e6",
+   "y": 1.95
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.15,
+    0.2
+   ],
+   "size": [
+    0.12,
+    0.5
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.15,
+    0.2
+   ],
+   "size": [
+    0.12,
+    0.5
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  }
+ ]
+}

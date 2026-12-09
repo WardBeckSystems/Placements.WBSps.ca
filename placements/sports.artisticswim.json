@@ -1,0 +1,305 @@
+{
+ "key": "artisticswim",
+ "name": "ARTISTIC",
+ "rack": "sports",
+ "col": "WATER",
+ "what": "the artistic swimming pool in its natatorium, the judges' panels on the deck, the listener at the head judge's seat facing across the pool",
+ "half": [
+  22,
+  30
+ ],
+ "room": [
+  0.2,
+  0.55
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "SWIM 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.182,
+   "y": 0.467
+  },
+  {
+   "ch": 2,
+   "name": "SWIM 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.182,
+   "y": 0.467
+  },
+  {
+   "ch": 3,
+   "name": "SWIM 3",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.182,
+   "y": 0.667
+  },
+  {
+   "ch": 4,
+   "name": "SWIM 4",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.182,
+   "y": 0.667
+  },
+  {
+   "ch": 5,
+   "name": "LIFT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.333
+  },
+  {
+   "ch": 6,
+   "name": "UW SPK 1",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.455,
+   "y": 0.267
+  },
+  {
+   "ch": 7,
+   "name": "UW SPK 2",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.455,
+   "y": 0.267
+  },
+  {
+   "ch": 8,
+   "name": "UW SPK 3",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.455,
+   "y": 0.8
+  },
+  {
+   "ch": 9,
+   "name": "UW SPK 4",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.455,
+   "y": 0.8
+  },
+  {
+   "ch": 10,
+   "name": "DECK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 1.0
+  },
+  {
+   "ch": 11,
+   "name": "PANEL A",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.455,
+   "y": -0.033
+  },
+  {
+   "ch": 12,
+   "name": "PANEL B",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.455,
+   "y": -0.033
+  },
+  {
+   "ch": 13,
+   "name": "PANEL C",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.773,
+   "y": 0.533
+  },
+  {
+   "ch": 14,
+   "name": "COACH",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.727,
+   "y": 0.4
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.818,
+   "y": -0.467
+  },
+  {
+   "ch": 16,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.818,
+   "y": -0.467
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.05,
+   "to": 1.35,
+   "tiers": 5,
+   "rise": 0.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    15
+   ],
+   "size": [
+    40,
+    36
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    16
+   ],
+   "size": [
+    30,
+    25
+   ],
+   "fill": "#2a7fb0"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    16
+   ],
+   "size": [
+    30,
+    25
+   ],
+   "stroke": "@edge",
+   "w": 1.5
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    16
+   ],
+   "r": 6,
+   "fill": "#3b8fc2"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    30
+   ],
+   "size": [
+    30,
+    2
+   ],
+   "fill": "@board"
+  },
+  {
+   "t": "box",
+   "at": [
+    -10,
+    -0.5
+   ],
+   "size": [
+    10,
+    1.2
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    10,
+    -0.5
+   ],
+   "size": [
+    10,
+    1.2
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -17,
+    16
+   ],
+   "size": [
+    1.2,
+    10
+   ],
+   "h": 0.8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    16.5,
+    12
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "h": 0.4,
+   "fill": "@board"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -10,
+    8
+   ],
+   "r": 0.35,
+   "fill": "#1c4f70"
+  },
+  {
+   "t": "circle",
+   "at": [
+    10,
+    8
+   ],
+   "r": 0.35,
+   "fill": "#1c4f70"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -10,
+    24
+   ],
+   "r": 0.35,
+   "fill": "#1c4f70"
+  },
+  {
+   "t": "circle",
+   "at": [
+    10,
+    24
+   ],
+   "r": 0.35,
+   "fill": "#1c4f70"
+  }
+ ]
+}

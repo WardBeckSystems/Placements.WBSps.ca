@@ -1,0 +1,371 @@
+{
+ "key": "hearingaid",
+ "name": "HEARING AID",
+ "rack": "places",
+ "col": "MEDICAL",
+ "what": "behind-the-ear hearing aids, two mics on each side of the head, in a noisy cafe, the listener the wearer facing the friend across the table",
+ "half": [
+  3,
+  3
+ ],
+ "room": [
+  0.1,
+  0.3
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "L FRONT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.06,
+   "y": 0.035
+  },
+  {
+   "ch": 2,
+   "name": "L REAR",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.06,
+   "y": -0.035
+  },
+  {
+   "ch": 3,
+   "name": "R FRONT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.06,
+   "y": 0.035
+  },
+  {
+   "ch": 4,
+   "name": "R REAR",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.06,
+   "y": -0.035
+  },
+  {
+   "ch": 5,
+   "name": "TALKER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": 0.25
+  },
+  {
+   "ch": 6,
+   "name": "FRIEND",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.183,
+   "y": 0.15
+  },
+  {
+   "ch": 7,
+   "name": "TABLE L",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.533,
+   "y": 0.467
+  },
+  {
+   "ch": 8,
+   "name": "TABLE R",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.567,
+   "y": 0.3
+  },
+  {
+   "ch": 9,
+   "name": "ESPRESSO",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.333,
+   "y": 0.9
+  },
+  {
+   "ch": 10,
+   "name": "DISHES",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.267,
+   "y": 0.8
+  },
+  {
+   "ch": 11,
+   "name": "WAITER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": -0.233
+  },
+  {
+   "ch": 12,
+   "name": "BABBLE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": -0.4
+  },
+  {
+   "ch": 13,
+   "name": "BABBLE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.533,
+   "y": -0.533
+  },
+  {
+   "ch": 14,
+   "name": "MUSIC",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.733,
+   "y": 0.133
+  },
+  {
+   "ch": 15,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.6,
+   "y": -0.733
+  },
+  {
+   "ch": 16,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.183,
+   "y": 0.083
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    7,
+    7
+   ],
+   "fill": "#c89a5b"
+  },
+  {
+   "t": "grid",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    7,
+    7
+   ],
+   "step": 0.5,
+   "stroke": "rgba(0,0,0,0.12)",
+   "w": 0.4
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.05
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.0
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 0.74,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    1.4
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 0.74,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.7,
+    0.9
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 0.74,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.8,
+    -1.2
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 0.74,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -1.6
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "h": 0.74,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    2.9
+   ],
+   "size": [
+    4.5,
+    0.7
+   ],
+   "h": 1.05,
+   "fill": "@board",
+   "stroke": "@edge",
+   "top": "#6b4a2e"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.2,
+    2.9
+   ],
+   "size": [
+    0.7,
+    0.5
+   ],
+   "h": 0.5,
+   "fill": "#b0b4b8",
+   "stroke": "@edge",
+   "y": 1.05
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.09,
+   "rz": 0.11,
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 1.15
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.085,
+    0
+   ],
+   "r": 0.025,
+   "rz": 0.04,
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 1.15
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.085,
+    0
+   ],
+   "r": 0.025,
+   "rz": 0.04,
+   "fill": "#e2b48f",
+   "stroke": "@edge",
+   "y": 1.15
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.095,
+    -0.01
+   ],
+   "r": 0.012,
+   "rz": 0.03,
+   "fill": "#9aa0a6",
+   "y": 1.2
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.095,
+    -0.01
+   ],
+   "r": 0.012,
+   "rz": 0.03,
+   "fill": "#9aa0a6",
+   "y": 1.2
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3.5,
+     -3.4
+    ],
+    [
+     -0.6,
+     -3.4
+    ]
+   ],
+   "h": 2.4,
+   "fill": "@glass",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    2.9
+   ],
+   "s": "COUNTER",
+   "size": 0.25,
+   "y": 1.1
+  }
+ ]
+}

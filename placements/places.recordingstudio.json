@@ -1,0 +1,469 @@
+{
+ "key": "recordingstudio",
+ "name": "STUDIO",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a recording studio's live room seen through the control room glass: drum kit, amps, large-diaphragm condensers, the listener at the console facing the glass",
+ "half": [
+  6,
+  8
+ ],
+ "room": [
+  0.1,
+  0.25
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "KICK",
+   "mic": "Instrument dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.725
+  },
+  {
+   "ch": 2,
+   "name": "SNARE",
+   "mic": "Instrument dynamic",
+   "pattern": "cardioid",
+   "x": 0.067,
+   "y": 0.688
+  },
+  {
+   "ch": 3,
+   "name": "HAT",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.133,
+   "y": 0.7
+  },
+  {
+   "ch": 4,
+   "name": "TOM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.075,
+   "y": 0.769
+  },
+  {
+   "ch": 5,
+   "name": "OH L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.15,
+   "y": 0.675
+  },
+  {
+   "ch": 6,
+   "name": "OH R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.762
+  },
+  {
+   "ch": 7,
+   "name": "BASS AMP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.55,
+   "y": 0.55
+  },
+  {
+   "ch": 8,
+   "name": "GTR AMP",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "ch": 9,
+   "name": "GTR 2",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.75,
+   "y": 0.3
+  },
+  {
+   "ch": 10,
+   "name": "VOX",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.35
+  },
+  {
+   "ch": 11,
+   "name": "ACOUSTIC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.4,
+   "y": 0.3
+  },
+  {
+   "ch": 12,
+   "name": "PIANO",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.7,
+   "y": 0.25
+  },
+  {
+   "ch": 13,
+   "name": "ROOM L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.5,
+   "y": 0.85
+  },
+  {
+   "ch": 14,
+   "name": "ROOM R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.5,
+   "y": 0.85
+  },
+  {
+   "ch": 15,
+   "name": "TALKBACK",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": -0.1
+  },
+  {
+   "ch": 16,
+   "name": "HORNS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": 0.25
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    5.5
+   ],
+   "size": [
+    12,
+    9
+   ],
+   "fill": "#c89a5b"
+  },
+  {
+   "t": "lanes",
+   "at": [
+    0,
+    5.5
+   ],
+   "size": [
+    12,
+    9
+   ],
+   "n": 30,
+   "along": "z",
+   "stroke": "#b08550",
+   "w": 0.4
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -1
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6,
+     10
+    ],
+    [
+     6,
+     10
+    ]
+   ],
+   "h": 3.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -6,
+     1
+    ],
+    [
+     -6,
+     10
+    ]
+   ],
+   "h": 3.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     10
+    ]
+   ],
+   "h": 3.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "h": 0.9,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "h": 1.3,
+   "fill": "@glass",
+   "stroke": "@edge",
+   "y": 0.9
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.5
+   ],
+   "size": [
+    3.2,
+    0.9
+   ],
+   "h": 0.85,
+   "fill": "@board",
+   "top": "#30333a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.2,
+    -0.1
+   ],
+   "size": [
+    0.25,
+    0.3
+   ],
+   "h": 0.35,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 0.85
+  },
+  {
+   "t": "box",
+   "at": [
+    1.2,
+    -0.1
+   ],
+   "size": [
+    0.25,
+    0.3
+   ],
+   "h": 0.35,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 0.85
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    6.0
+   ],
+   "size": [
+    2.8,
+    2.4
+   ],
+   "h": 0.25,
+   "fill": "#555a62",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    5.9
+   ],
+   "r": 0.3,
+   "fill": "#d8d8d8",
+   "stroke": "@edge",
+   "y": 0.25
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.5,
+    5.5
+   ],
+   "r": 0.18,
+   "fill": "#d8d8d8",
+   "stroke": "@edge",
+   "y": 0.7
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.45,
+    6.3
+   ],
+   "r": 0.2,
+   "fill": "#d8d8d8",
+   "stroke": "@edge",
+   "y": 0.7
+  },
+  {
+   "t": "box",
+   "at": [
+    -3.3,
+    4.4
+   ],
+   "size": [
+    0.9,
+    0.5
+   ],
+   "h": 1.1,
+   "fill": "#1b1d22",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3.6,
+    4.0
+   ],
+   "size": [
+    0.7,
+    0.4
+   ],
+   "h": 0.6,
+   "fill": "#1b1d22",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    4.5,
+    2.4
+   ],
+   "size": [
+    0.7,
+    0.4
+   ],
+   "h": 0.6,
+   "fill": "#1b1d22",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     3.0,
+     3.4
+    ],
+    [
+     4.2,
+     3.4
+    ]
+   ],
+   "h": 1.6,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4.2,
+    2.0
+   ],
+   "size": [
+    1.5,
+    1.8
+   ],
+   "h": 1.0,
+   "fill": "#111111",
+   "top": "#1d1d1d",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    2.8
+   ],
+   "r": 0.4,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.7,
+     3.4
+    ],
+    [
+     0.7,
+     3.4
+    ]
+   ],
+   "h": 1.8,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    9.6
+   ],
+   "s": "LIVE ROOM",
+   "size": 0.6,
+   "fill": "@legend",
+   "y": 2.2
+  }
+ ]
+}

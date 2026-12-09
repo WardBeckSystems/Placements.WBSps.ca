@@ -1,0 +1,355 @@
+{
+ "key": "smarthome",
+ "name": "SMART HOME",
+ "rack": "places",
+ "col": "DEVICES",
+ "what": "a living room with a smart speaker on the coffee table: its far-field ring of mics, the TV, the family talking, the listener the speaker facing the sofa",
+ "half": [
+  3,
+  2.5
+ ],
+ "room": [
+  0.08,
+  0.2
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "SOFA L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": 0.64
+  },
+  {
+   "ch": 2,
+   "name": "SOFA C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.64
+  },
+  {
+   "ch": 3,
+   "name": "SOFA R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.64
+  },
+  {
+   "ch": 4,
+   "name": "CHAIR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.7,
+   "y": 0.2
+  },
+  {
+   "ch": 5,
+   "name": "TV L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.93,
+   "y": -0.2
+  },
+  {
+   "ch": 6,
+   "name": "TV R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.93,
+   "y": 0.2
+  },
+  {
+   "ch": 7,
+   "name": "TV SUB",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": 0
+  },
+  {
+   "ch": 8,
+   "name": "KITCHEN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": -0.8
+  },
+  {
+   "ch": 9,
+   "name": "KETTLE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.8,
+   "y": -0.55
+  },
+  {
+   "ch": 10,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.2,
+   "y": -0.95
+  },
+  {
+   "ch": 11,
+   "name": "WINDOW",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.4,
+   "y": 0.88
+  },
+  {
+   "ch": 12,
+   "name": "DOG",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": 0.3
+  },
+  {
+   "ch": 13,
+   "name": "KID",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": 0.25
+  },
+  {
+   "ch": 14,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": -0.7
+  },
+  {
+   "ch": 15,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.1,
+   "y": 0.45
+  },
+  {
+   "ch": 16,
+   "name": "CLOCK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.9,
+   "y": 0.3
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6.4,
+    5.4
+   ],
+   "fill": "#c89a5b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.4
+   ],
+   "size": [
+    3.2,
+    2.2
+   ],
+   "fill": "#7a5a6a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -3.2,
+     2.7
+    ],
+    [
+     3.2,
+     2.7
+    ]
+   ],
+   "h": 2.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     3.2,
+     -2.7
+    ],
+    [
+     3.2,
+     2.7
+    ]
+   ],
+   "h": 2.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.2,
+     2.68
+    ],
+    [
+     0.8,
+     2.68
+    ]
+   ],
+   "h": 1.4,
+   "fill": "@glass",
+   "y": 0.8
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    1.1,
+    0.6
+   ],
+   "h": 0.42,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.05,
+   "fill": "#2f3238",
+   "y": 0.42
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.03,
+   "fill": "#2b6cb0",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    1.85
+   ],
+   "size": [
+    2.2,
+    0.9
+   ],
+   "h": 0.45,
+   "fill": "#556070",
+   "top": "#6a7686",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    2.25
+   ],
+   "size": [
+    2.2,
+    0.2
+   ],
+   "h": 0.85,
+   "fill": "#556070",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.1,
+    0.5
+   ],
+   "size": [
+    0.9,
+    0.9
+   ],
+   "h": 0.45,
+   "fill": "#556070",
+   "top": "#6a7686",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    3.0,
+    0
+   ],
+   "size": [
+    0.4,
+    1.8
+   ],
+   "h": 0.5,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     3.1,
+     -0.7
+    ],
+    [
+     3.1,
+     0.7
+    ]
+   ],
+   "h": 0.8,
+   "fill": "#14202c",
+   "stroke": "@edge",
+   "y": 0.9
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.8,
+    -2.1
+   ],
+   "size": [
+    2.6,
+    0.6
+   ],
+   "h": 0.9,
+   "fill": "@seat",
+   "top": "#d8d4cc",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    1.9
+   ],
+   "s": "SOFA",
+   "size": 0.25,
+   "fill": "@legend",
+   "y": 0.9
+  }
+ ]
+}

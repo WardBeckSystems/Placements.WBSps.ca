@@ -1,0 +1,345 @@
+{
+ "key": "rowing",
+ "name": "ROWING",
+ "rack": "sports",
+ "col": "WATER",
+ "what": "the 2,000 m regatta course (canoe sprint shares it), the listener in the finish tower on the bank facing across the lanes, the start 2 km to the left",
+ "half": [
+  2100,
+  150
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "LANE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.098
+  },
+  {
+   "ch": 2,
+   "name": "LANE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.188
+  },
+  {
+   "ch": 3,
+   "name": "LANE 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.278
+  },
+  {
+   "ch": 4,
+   "name": "LANE 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.368
+  },
+  {
+   "ch": 5,
+   "name": "LANE 5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.458
+  },
+  {
+   "ch": 6,
+   "name": "LANE 6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.548
+  },
+  {
+   "ch": 7,
+   "name": "LANE 7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.638
+  },
+  {
+   "ch": 8,
+   "name": "LANE 8",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.01,
+   "y": 0.728
+  },
+  {
+   "ch": 9,
+   "name": "500 M",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.238,
+   "y": 0.333
+  },
+  {
+   "ch": 10,
+   "name": "1000 M",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.476,
+   "y": 0.333
+  },
+  {
+   "ch": 11,
+   "name": "1500 M",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.714,
+   "y": 0.333
+  },
+  {
+   "ch": 12,
+   "name": "START",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.952,
+   "y": 0.2
+  },
+  {
+   "ch": 13,
+   "name": "CROWD",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.095,
+   "y": -0.053
+  },
+  {
+   "ch": 14,
+   "name": "CYCLIST",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.286,
+   "y": -0.067
+  },
+  {
+   "ch": 15,
+   "name": "TOWER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.01,
+   "y": 0.0
+  },
+  {
+   "ch": 16,
+   "name": "FAR BANK",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.476,
+   "y": 0.853
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    -1000,
+    60
+   ],
+   "size": [
+    4400,
+    320
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1000,
+    62
+   ],
+   "size": [
+    4400,
+    124
+   ],
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1000,
+    62
+   ],
+   "size": [
+    4400,
+    108
+   ],
+   "fill": "#357cad"
+  },
+  {
+   "t": "lanes",
+   "at": [
+    -1000,
+    62
+   ],
+   "size": [
+    2200,
+    108
+   ],
+   "n": 8,
+   "along": "x",
+   "stroke": "#f2c230",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     116
+    ]
+   ],
+   "stroke": "#c0392b",
+   "w": 2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -2000,
+     8
+    ],
+    [
+     -2000,
+     116
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 1.5
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -500,
+     8
+    ],
+    [
+     -500,
+     116
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -1000,
+     8
+    ],
+    [
+     -1000,
+     116
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -1500,
+     8
+    ],
+    [
+     -1500,
+     116
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -2000,
+    4
+   ],
+   "size": [
+    20,
+    8
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -4
+   ],
+   "size": [
+    8,
+    6
+   ],
+   "h": 12,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -150,
+    -14
+   ],
+   "size": [
+    300,
+    10
+   ],
+   "h": 5,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     -2100,
+     -20
+    ],
+    [
+     200,
+     -20
+    ]
+   ],
+   "width": 8,
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "text",
+   "at": [
+    -1000,
+    -30
+   ],
+   "s": "1000 M",
+   "size": 60
+  },
+  {
+   "t": "text",
+   "at": [
+    -2000,
+    -60
+   ],
+   "s": "START",
+   "size": 60
+  }
+ ]
+}

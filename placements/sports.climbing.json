@@ -1,0 +1,328 @@
+{
+ "key": "climbing",
+ "name": "CLIMBING",
+ "rack": "sports",
+ "col": "STREET",
+ "what": "the 15 m competition walls: speed, lead and a boulder wall, the listener on the floor before them facing the walls",
+ "half": [
+  26,
+  22
+ ],
+ "near": 10,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "SPEED A",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": 0.5
+  },
+  {
+   "ch": 2,
+   "name": "SPEED B",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.058,
+   "y": 0.5
+  },
+  {
+   "ch": 3,
+   "name": "TIMING",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.154,
+   "y": 0.182
+  },
+  {
+   "ch": 4,
+   "name": "LEAD L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.154,
+   "y": 0.455
+  },
+  {
+   "ch": 5,
+   "name": "LEAD C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.385,
+   "y": 0.477
+  },
+  {
+   "ch": 6,
+   "name": "LEAD R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.615,
+   "y": 0.455
+  },
+  {
+   "ch": 7,
+   "name": "BELAY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.385,
+   "y": 0.318
+  },
+  {
+   "ch": 8,
+   "name": "BLOC 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.673,
+   "y": 0.273
+  },
+  {
+   "ch": 9,
+   "name": "BLOC 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.673,
+   "y": 0.045
+  },
+  {
+   "ch": 10,
+   "name": "BLOC 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.673,
+   "y": -0.182
+  },
+  {
+   "ch": 11,
+   "name": "JUDGES",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.115,
+   "y": -0.455
+  },
+  {
+   "ch": 12,
+   "name": "ANNOUNCE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.115,
+   "y": -0.455
+  },
+  {
+   "ch": 13,
+   "name": "DJ",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.692,
+   "y": -0.591
+  },
+  {
+   "ch": 14,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.462,
+   "y": -0.75
+  },
+  {
+   "ch": 15,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.462,
+   "y": -0.75
+  },
+  {
+   "ch": 16,
+   "name": "CROWD SD",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.769,
+   "y": 0.0
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    48,
+    40
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -4,
+    10
+   ],
+   "size": [
+    10,
+    4
+   ],
+   "fill": "#2f5f9f"
+  },
+  {
+   "t": "rect",
+   "at": [
+    10,
+    10
+   ],
+   "size": [
+    18,
+    4
+   ],
+   "fill": "#2f5f9f"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -16,
+    1
+   ],
+   "size": [
+    5,
+    16
+   ],
+   "fill": "#2f5f9f"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -9,
+     12
+    ],
+    [
+     -4,
+     12
+    ],
+    [
+     1,
+     12
+    ]
+   ],
+   "h": 15,
+   "fill": "#c8a24a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     1,
+     12
+    ],
+    [
+     10,
+     12.5
+    ],
+    [
+     19,
+     12
+    ]
+   ],
+   "h": 15,
+   "fill": "#5f86b5",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -19,
+     -7
+    ],
+    [
+     -19,
+     9
+    ]
+   ],
+   "h": 4.5,
+   "fill": "#c5653f",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -6.5,
+    11.6
+   ],
+   "size": [
+    1,
+    0.4
+   ],
+   "fill": "#c0392b"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -1.5,
+    11.6
+   ],
+   "size": [
+    1,
+    0.4
+   ],
+   "fill": "#c0392b"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4,
+    4
+   ],
+   "size": [
+    4,
+    1
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -10
+   ],
+   "size": [
+    8,
+    1
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -18,
+    -13
+   ],
+   "size": [
+    3,
+    3
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -17
+   ],
+   "size": [
+    36,
+    3
+   ],
+   "h": 1.4,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

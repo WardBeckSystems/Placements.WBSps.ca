@@ -1,0 +1,627 @@
+{
+ "key": "school",
+ "name": "SCHOOL",
+ "rack": "places",
+ "col": "PUBLIC",
+ "what": "a school on its PA: classrooms off the main hall, gym, cafeteria, library, the yard, the listener at the PA mic in the main office facing the hall",
+ "half": [
+  50,
+  40
+ ],
+ "room": [
+  0.1,
+  0.25
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "OFFICE",
+   "mic": "Desk dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.05
+  },
+  {
+   "ch": 2,
+   "name": "RM 101",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.7,
+   "y": 0.35
+  },
+  {
+   "ch": 3,
+   "name": "RM 102",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": 0.35
+  },
+  {
+   "ch": 4,
+   "name": "RM 103",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.3,
+   "y": 0.35
+  },
+  {
+   "ch": 5,
+   "name": "RM 104",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.1,
+   "y": 0.35
+  },
+  {
+   "ch": 6,
+   "name": "RM 105",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.1,
+   "y": 0.35
+  },
+  {
+   "ch": 7,
+   "name": "RM 106",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.3,
+   "y": 0.35
+  },
+  {
+   "ch": 8,
+   "name": "RM 107",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": 0.35
+  },
+  {
+   "ch": 9,
+   "name": "RM 108",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.7,
+   "y": 0.35
+  },
+  {
+   "ch": 10,
+   "name": "GYM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.4,
+   "y": 0.75
+  },
+  {
+   "ch": 11,
+   "name": "CAFE",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.4,
+   "y": 0.75
+  },
+  {
+   "ch": 12,
+   "name": "LIBRARY",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": -0.3
+  },
+  {
+   "ch": 13,
+   "name": "MUSIC RM",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.75,
+   "y": -0.3
+  },
+  {
+   "ch": 14,
+   "name": "HALL E",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.85,
+   "y": 0.15
+  },
+  {
+   "ch": 15,
+   "name": "HALL W",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.85,
+   "y": 0.15
+  },
+  {
+   "ch": 16,
+   "name": "YARD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": -0.85
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    5
+   ],
+   "size": [
+    120,
+    100
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    110,
+    6
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -42,
+     4
+    ],
+    [
+     42,
+     4
+    ],
+    [
+     42,
+     18
+    ],
+    [
+     -42,
+     18
+    ]
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    6
+   ],
+   "size": [
+    84,
+    4
+   ],
+   "fill": "#b8b0a0"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -35,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -35,
+    16
+   ],
+   "s": "101",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -25,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -25,
+    16
+   ],
+   "s": "102",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -15,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -15,
+    16
+   ],
+   "s": "103",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -5,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    -5,
+    16
+   ],
+   "s": "104",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    5,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    5,
+    16
+   ],
+   "s": "105",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    15,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    15,
+    16
+   ],
+   "s": "106",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    25,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    25,
+    16
+   ],
+   "s": "107",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    35,
+    14
+   ],
+   "size": [
+    9.6,
+    8
+   ],
+   "fill": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    35,
+    16
+   ],
+   "s": "108",
+   "size": 1.4,
+   "fill": "@ink"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -20,
+    30
+   ],
+   "size": [
+    24,
+    16
+   ],
+   "fill": "#c89a5b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -20,
+    30
+   ],
+   "r": 2,
+   "stroke": "#d94a3a"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -20,
+     22
+    ],
+    [
+     -20,
+     38
+    ]
+   ],
+   "stroke": "#d94a3a",
+   "w": 1
+  },
+  {
+   "t": "rect",
+   "at": [
+    20,
+    30
+   ],
+   "size": [
+    24,
+    16
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    14,
+    26
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    14,
+    30
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    14,
+    34
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    26,
+    26
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    26,
+    30
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    26,
+    34
+   ],
+   "size": [
+    6,
+    1.2
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    37.5,
+    -12
+   ],
+   "size": [
+    18,
+    12
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -37.5,
+    -12
+   ],
+   "size": [
+    18,
+    12
+   ],
+   "fill": "@floor",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -2
+   ],
+   "size": [
+    10,
+    6
+   ],
+   "h": 3,
+   "fill": "@board",
+   "top": "#c8c0a8",
+   "stroke": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    -28
+   ],
+   "size": [
+    60,
+    16
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    -28
+   ],
+   "r": 4,
+   "stroke": "#e8e8e0"
+  },
+  {
+   "t": "text",
+   "at": [
+    -20,
+    30
+   ],
+   "s": "GYM",
+   "size": 2.2,
+   "fill": "@ink"
+  },
+  {
+   "t": "text",
+   "at": [
+    20,
+    30
+   ],
+   "s": "CAFETERIA",
+   "size": 2,
+   "fill": "@ink"
+  },
+  {
+   "t": "text",
+   "at": [
+    37.5,
+    -12
+   ],
+   "s": "LIBRARY",
+   "size": 2,
+   "fill": "@ink"
+  },
+  {
+   "t": "text",
+   "at": [
+    -37.5,
+    -12
+   ],
+   "s": "MUSIC",
+   "size": 2,
+   "fill": "@ink"
+  }
+ ]
+}

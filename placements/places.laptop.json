@@ -1,0 +1,290 @@
+{
+ "key": "laptop",
+ "name": "LAPTOP CALL",
+ "rack": "places",
+ "col": "DEVICES",
+ "what": "a laptop on a desk in a video call: the mic array over its screen, its speakers, the keyboard, the listener the laptop facing the person typing",
+ "half": [
+  0.8,
+  0.8
+ ],
+ "room": [
+  0.05,
+  0.15
+ ],
+ "patch": [
+  {
+   "ch": 1,
+   "name": "MIC L",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.07,
+   "y": -0.14
+  },
+  {
+   "ch": 2,
+   "name": "MIC R",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0.07,
+   "y": -0.14
+  },
+  {
+   "ch": 3,
+   "name": "MIC C",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.14
+  },
+  {
+   "ch": 4,
+   "name": "SPK L",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.18,
+   "y": 0.05
+  },
+  {
+   "ch": 5,
+   "name": "SPK R",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.18,
+   "y": 0.05
+  },
+  {
+   "ch": 6,
+   "name": "KEYS",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0,
+   "y": 0.04
+  },
+  {
+   "ch": 7,
+   "name": "TRACKPAD",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.13
+  },
+  {
+   "ch": 8,
+   "name": "TALKER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0,
+   "y": 0.7
+  },
+  {
+   "ch": 9,
+   "name": "MOUSE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": 0.35
+  },
+  {
+   "ch": 10,
+   "name": "FAN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.12,
+   "y": -0.04
+  },
+  {
+   "ch": 11,
+   "name": "COFFEE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": 0.31
+  },
+  {
+   "ch": 12,
+   "name": "COWORKER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.75,
+   "y": 0.5
+  },
+  {
+   "ch": 13,
+   "name": "DOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.8,
+   "y": -0.4
+  },
+  {
+   "ch": 14,
+   "name": "HVAC",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.9
+  },
+  {
+   "ch": 15,
+   "name": "CHAIR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.25,
+   "y": 0.8
+  },
+  {
+   "ch": 16,
+   "name": "PHONE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.45,
+   "y": -0.1
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    1.6,
+    1.6
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.05
+   ],
+   "size": [
+    1.5,
+    0.75
+   ],
+   "h": 0.02,
+   "fill": "#c89a5b",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    0.32,
+    0.22
+   ],
+   "h": 0.015,
+   "fill": "#8a8f96",
+   "top": "#a7acb3",
+   "stroke": "@edge",
+   "y": 0.02
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.03
+   ],
+   "size": [
+    0.27,
+    0.1
+   ],
+   "fill": "#3a3d42",
+   "y": 0.036
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0.085
+   ],
+   "size": [
+    0.1,
+    0.06
+   ],
+   "fill": "#c3c7cc",
+   "y": 0.036
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -0.16,
+     -0.11
+    ],
+    [
+     0.16,
+     -0.11
+    ]
+   ],
+   "h": 0.21,
+   "fill": "#14202c",
+   "stroke": "@edge",
+   "y": 0.035
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    -0.112
+   ],
+   "r": 0.004,
+   "fill": "#666666",
+   "y": 0.235
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.4,
+    0.28
+   ],
+   "r": 0.04,
+   "rz": 0.06,
+   "fill": "#30333a",
+   "y": 0.02
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.4,
+    0.25
+   ],
+   "r": 0.045,
+   "fill": "@seat",
+   "stroke": "@edge",
+   "y": 0.02
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.6
+   ],
+   "size": [
+    0.5,
+    0.25
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "top": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    0.58
+   ],
+   "s": "YOU",
+   "size": 0.06,
+   "fill": "@legend",
+   "y": 0.5
+  }
+ ]
+}

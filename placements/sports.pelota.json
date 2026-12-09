@@ -1,0 +1,511 @@
+{
+ "key": "pelota",
+ "name": "PELOTA",
+ "rack": "sports",
+ "col": "HISTORIC",
+ "what": "a Basque fronton with its front, left and back walls, the listener among the judges on the open side at mid-court facing the left wall",
+ "half": [
+  30,
+  14
+ ],
+ "room": [
+  0.12,
+  0.4
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "FRONTIS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.84,
+   "y": 0.48
+  },
+  {
+   "ch": 2,
+   "name": "CORNER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.68,
+   "y": 0.69
+  },
+  {
+   "ch": 3,
+   "name": "FORE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.33,
+   "y": 0.57
+  },
+  {
+   "ch": 4,
+   "name": "FORE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.07,
+   "y": 0.43
+  },
+  {
+   "ch": 5,
+   "name": "BACK 1",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.33,
+   "y": 0.57
+  },
+  {
+   "ch": 6,
+   "name": "BACK 2",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.67,
+   "y": 0.43
+  },
+  {
+   "ch": 7,
+   "name": "REBOTE",
+   "mic": "MEMS capsule",
+   "pattern": "omni",
+   "x": -0.84,
+   "y": 0.48
+  },
+  {
+   "ch": 8,
+   "name": "SIDEWALL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.82
+  },
+  {
+   "ch": 9,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.07,
+   "y": -0.04
+  },
+  {
+   "ch": 10,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.07,
+   "y": -0.04
+  },
+  {
+   "ch": 11,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.67,
+   "y": -0.29
+  },
+  {
+   "ch": 12,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.67,
+   "y": -0.29
+  },
+  {
+   "ch": 13,
+   "name": "CROWD C",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.36
+  },
+  {
+   "ch": 14,
+   "name": "BOOKIES",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.4,
+   "y": -0.64
+  },
+  {
+   "ch": 15,
+   "name": "UPPER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.4,
+   "y": -0.64
+  },
+  {
+   "ch": 16,
+   "name": "NET",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.93,
+   "y": 0.07
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    6
+   ],
+   "size": [
+    62,
+    26
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    7
+   ],
+   "size": [
+    54,
+    10
+   ],
+   "fill": "#9aa3a8"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -27,
+     12
+    ],
+    [
+     27,
+     12
+    ]
+   ],
+   "h": 10,
+   "fill": "#6f8f7a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     27,
+     2
+    ],
+    [
+     27,
+     12
+    ]
+   ],
+   "h": 12,
+   "fill": "#5f7f6a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -27,
+     2
+    ],
+    [
+     -27,
+     12
+    ]
+   ],
+   "h": 10,
+   "fill": "#6f8f7a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     27,
+     2
+    ],
+    [
+     27,
+     12
+    ]
+   ],
+   "stroke": "#c8362e",
+   "w": 2,
+   "y": 0.9
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     23,
+     2
+    ],
+    [
+     23,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     19,
+     2
+    ],
+    [
+     19,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     15,
+     2
+    ],
+    [
+     15,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -1,
+     2
+    ],
+    [
+     -1,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -5,
+     2
+    ],
+    [
+     -5,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -9,
+     2
+    ],
+    [
+     -9,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -13,
+     2
+    ],
+    [
+     -13,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -17,
+     2
+    ],
+    [
+     -17,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -21,
+     2
+    ],
+    [
+     -21,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -25,
+     2
+    ],
+    [
+     -25,
+     12
+    ]
+   ],
+   "stroke": "#f4f4f4",
+   "w": 0.6
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -27,
+     1.8
+    ],
+    [
+     27,
+     1.8
+    ]
+   ],
+   "h": 4,
+   "fill": "rgba(240,240,240,0.18)",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -1
+   ],
+   "size": [
+    6,
+    1
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -4
+   ],
+   "size": [
+    54,
+    2.2
+   ],
+   "h": 0.6,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -6.4
+   ],
+   "size": [
+    54,
+    2.2
+   ],
+   "h": 1.2,
+   "fill": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -8.8
+   ],
+   "size": [
+    54,
+    2.2
+   ],
+   "h": 1.8,
+   "fill": "@seat"
+  },
+  {
+   "t": "text",
+   "at": [
+    25,
+    11.8
+   ],
+   "s": "FRONTIS",
+   "size": 1.2,
+   "fill": "@legend",
+   "y": 8
+  }
+ ]
+}

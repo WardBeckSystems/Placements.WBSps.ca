@@ -1,0 +1,325 @@
+{
+ "key": "taekwondo",
+ "name": "TAEKWONDO",
+ "rack": "sports",
+ "col": "INDOOR",
+ "what": "an octagon in its arena, the listener the referee at the centre facing the far judges",
+ "half": [
+  8.5,
+  8.5
+ ],
+ "room": [
+  0.15,
+  0.45
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "CHUNG",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.12,
+   "y": 0.06
+  },
+  {
+   "ch": 2,
+   "name": "HONG",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.12,
+   "y": 0.06
+  },
+  {
+   "ch": 3,
+   "name": "KICK",
+   "mic": "Instrument dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.29
+  },
+  {
+   "ch": 4,
+   "name": "EDGE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.35,
+   "y": -0.29
+  },
+  {
+   "ch": 5,
+   "name": "EDGE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.35,
+   "y": -0.29
+  },
+  {
+   "ch": 6,
+   "name": "TABLE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.73
+  },
+  {
+   "ch": 7,
+   "name": "COACH B",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.73,
+   "y": 0.05
+  },
+  {
+   "ch": 8,
+   "name": "COACH R",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.73,
+   "y": 0.05
+  },
+  {
+   "ch": 9,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.64,
+   "y": 0.71
+  },
+  {
+   "ch": 10,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.64,
+   "y": 0.71
+  },
+  {
+   "ch": 11,
+   "name": "CROWD LB",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.76,
+   "y": -0.41
+  },
+  {
+   "ch": 12,
+   "name": "CROWD RB",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.76,
+   "y": -0.41
+  },
+  {
+   "ch": 13,
+   "name": "CROWD FL",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.35,
+   "y": 0.75
+  },
+  {
+   "ch": 14,
+   "name": "CROWD FR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.35,
+   "y": 0.75
+  },
+  {
+   "ch": 15,
+   "name": "MAT",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": -0.35
+  },
+  {
+   "ch": 16,
+   "name": "PA",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.8
+  }
+ ],
+ "floor": [
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.1,
+   "to": 1.4,
+   "tiers": 5,
+   "rise": 0.8
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    14,
+    14
+   ],
+   "fill": "@edge"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "fill": "#7a8a99"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     1.66,
+     4.0
+    ],
+    [
+     4.0,
+     1.66
+    ],
+    [
+     4.0,
+     -1.66
+    ],
+    [
+     1.66,
+     -4.0
+    ],
+    [
+     -1.66,
+     -4.0
+    ],
+    [
+     -4.0,
+     -1.66
+    ],
+    [
+     -4.0,
+     1.66
+    ],
+    [
+     -1.66,
+     4.0
+    ]
+   ],
+   "fill": "#2f5fa8",
+   "stroke": "#f4f4f4"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -1,
+     -0.2
+    ],
+    [
+     -1,
+     0.2
+    ]
+   ],
+   "stroke": "#d33",
+   "w": 3
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     1,
+     -0.2
+    ],
+    [
+     1,
+     0.2
+    ]
+   ],
+   "stroke": "#2f5fa8",
+   "w": 3
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -6.6
+   ],
+   "size": [
+    4,
+    0.6
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6.4,
+    0
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    6.4,
+    0
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.5,
+    6.4
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.5,
+    6.4
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "h": 0.45,
+   "fill": "@seat"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    5
+   ],
+   "s": "TAEKWONDO",
+   "size": 0.6,
+   "fill": "@legend"
+  }
+ ]
+}

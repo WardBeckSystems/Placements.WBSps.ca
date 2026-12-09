@@ -1,0 +1,305 @@
+{
+ "key": "breaking",
+ "name": "BREAKING",
+ "rack": "sports",
+ "col": "STREET",
+ "what": "a round battle floor on a plaza stage, the listener at the edge of the floor facing the DJ, judges behind",
+ "half": [
+  14,
+  14
+ ],
+ "near": 6,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "RED",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.214,
+   "y": 0.107
+  },
+  {
+   "ch": 2,
+   "name": "BLUE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.214,
+   "y": 0.107
+  },
+  {
+   "ch": 3,
+   "name": "FLOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.0,
+   "y": 0.179
+  },
+  {
+   "ch": 4,
+   "name": "FLOOR L",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.25,
+   "y": -0.179
+  },
+  {
+   "ch": 5,
+   "name": "FLOOR R",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.25,
+   "y": -0.179
+  },
+  {
+   "ch": 6,
+   "name": "DJ",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.629
+  },
+  {
+   "ch": 7,
+   "name": "MC",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.214,
+   "y": 0.5
+  },
+  {
+   "ch": 8,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.157,
+   "y": -0.679
+  },
+  {
+   "ch": 9,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.0,
+   "y": -0.679
+  },
+  {
+   "ch": 10,
+   "name": "JUDGE 3",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.157,
+   "y": -0.679
+  },
+  {
+   "ch": 11,
+   "name": "SPKR L",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.429,
+   "y": 0.643
+  },
+  {
+   "ch": 12,
+   "name": "SPKR R",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.429,
+   "y": 0.643
+  },
+  {
+   "ch": 13,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.821,
+   "y": 0.143
+  },
+  {
+   "ch": 14,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.821,
+   "y": 0.143
+  },
+  {
+   "ch": 15,
+   "name": "CROWD BK",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.571,
+   "y": -0.75
+  },
+  {
+   "ch": 16,
+   "name": "CROWD FR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.57,
+   "y": 0.785
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    30,
+    30
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "h": 0.6,
+   "fill": "@board",
+   "top": "#2a2c30",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 5,
+   "fill": "#1b1c1f",
+   "y": 0.6
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 5,
+   "stroke": "#f4f4f4",
+   "w": 1.4,
+   "y": 0.61
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 1.2,
+   "stroke": "#888c92",
+   "y": 0.61
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -5,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "stroke": "#888c92",
+   "w": 0.6,
+   "y": 0.61
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    8.8
+   ],
+   "size": [
+    4,
+    1.5
+   ],
+   "h": 1.1,
+   "fill": "@board",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -6,
+    9
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "h": 2.2,
+   "fill": "#1b1c1f",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    6,
+    9
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "h": 2.2,
+   "fill": "#1b1c1f",
+   "stroke": "@edge",
+   "y": 0.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -9.5
+   ],
+   "size": [
+    6,
+    1
+   ],
+   "h": 0.75,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -11.5,
+    0
+   ],
+   "size": [
+    3,
+    18
+   ],
+   "h": 1.2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    11.5,
+    0
+   ],
+   "size": [
+    3,
+    18
+   ],
+   "h": 1.2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "key": "earbuds",
+ "name": "EARBUDS",
+ "rack": "places",
+ "col": "DEVICES",
+ "what": "a head wearing two earbuds on a city sidewalk: voice pickup and outward noise-cancel mics in each, the street round it, the listener the head facing up the sidewalk",
+ "half": [
+  1.5,
+  1.5
+ ],
+ "near": 2,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "L VOICE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.055,
+   "y": 0.02
+  },
+  {
+   "ch": 2,
+   "name": "L OUTER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.07,
+   "y": -0.04
+  },
+  {
+   "ch": 3,
+   "name": "R VOICE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.055,
+   "y": 0.02
+  },
+  {
+   "ch": 4,
+   "name": "R OUTER",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.07,
+   "y": -0.04
+  },
+  {
+   "ch": 5,
+   "name": "MOUTH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.08
+  },
+  {
+   "ch": 6,
+   "name": "STEPS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.25
+  },
+  {
+   "ch": 7,
+   "name": "CAR 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.8,
+   "y": 0.5
+  },
+  {
+   "ch": 8,
+   "name": "CAR 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.8,
+   "y": -0.4
+  },
+  {
+   "ch": 9,
+   "name": "BUS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.75,
+   "y": 0.1
+  },
+  {
+   "ch": 10,
+   "name": "BIKE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.55,
+   "y": 0.75
+  },
+  {
+   "ch": 11,
+   "name": "PASSER",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.35,
+   "y": 0.6
+  },
+  {
+   "ch": 12,
+   "name": "DOG",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": -0.3
+  },
+  {
+   "ch": 13,
+   "name": "CAFE",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.85,
+   "y": 0.3
+  },
+  {
+   "ch": 14,
+   "name": "WIND",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": -0.85
+  },
+  {
+   "ch": 15,
+   "name": "HORN",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.38,
+   "y": 0.88
+  },
+  {
+   "ch": 16,
+   "name": "SIREN",
+   "mic": "Line in (radio / comms)",
+   "pattern": "\u2014",
+   "x": 0.9,
+   "y": -0.36
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    -0.6,
+    0
+   ],
+   "size": [
+    3.4,
+    4
+   ],
+   "fill": "#9a9a96"
+  },
+  {
+   "t": "grid",
+   "at": [
+    -0.6,
+    0
+   ],
+   "size": [
+    3.4,
+    4
+   ],
+   "step": 0.6,
+   "stroke": "#7d7d79",
+   "w": 0.4
+  },
+  {
+   "t": "rect",
+   "at": [
+    2.3,
+    0
+   ],
+   "size": [
+    2.6,
+    4
+   ],
+   "fill": "#4a4d52"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     1.0,
+     -2
+    ],
+    [
+     1.0,
+     2
+    ]
+   ],
+   "stroke": "#d9d9d4",
+   "w": 2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     2.3,
+     -2
+    ],
+    [
+     2.3,
+     -1.2
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     2.3,
+     -0.4
+    ],
+    [
+     2.3,
+     0.4
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1.2
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     2.3,
+     1.2
+    ],
+    [
+     2.3,
+     2
+    ]
+   ],
+   "stroke": "#e0c341",
+   "w": 1.2
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.3,
+     -2
+    ],
+    [
+     -2.3,
+     2
+    ]
+   ],
+   "h": 3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.28,
+     -0.2
+    ],
+    [
+     -2.28,
+     1.4
+    ]
+   ],
+   "h": 1.8,
+   "fill": "@glass",
+   "y": 0.4
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    0.9
+   ],
+   "size": [
+    1.8,
+    4.2
+   ],
+   "h": 1.4,
+   "fill": "#7a2e2e",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0.82,
+    1.2
+   ],
+   "size": [
+    0.08,
+    0.08
+   ],
+   "h": 2.6,
+   "fill": "#3a3d42",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    0
+   ],
+   "r": 0.08,
+   "rz": 0.1,
+   "fill": "#c9a27e",
+   "y": 1.6
+  },
+  {
+   "t": "circle",
+   "at": [
+    -0.08,
+    0
+   ],
+   "r": 0.012,
+   "fill": "#f2f2f2",
+   "y": 1.62
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.08,
+    0
+   ],
+   "r": 0.012,
+   "fill": "#f2f2f2",
+   "y": 1.62
+  }
+ ]
+}

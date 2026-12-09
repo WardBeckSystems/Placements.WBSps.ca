@@ -1,0 +1,424 @@
+{
+ "key": "concert",
+ "name": "CONCERT",
+ "rack": "places",
+ "col": "LIVE",
+ "what": "a rock concert in an arena: vocal and instrument mics on stage, wedges, the PA hung either side, the crowd, the listener at the front-of-house desk facing the stage",
+ "half": [
+  12,
+  28
+ ],
+ "room": [
+  0.15,
+  0.4
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "VOX",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.0,
+   "y": 0.625
+  },
+  {
+   "ch": 2,
+   "name": "GTR 1",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.333,
+   "y": 0.661
+  },
+  {
+   "ch": 3,
+   "name": "GTR 2",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.333,
+   "y": 0.661
+  },
+  {
+   "ch": 4,
+   "name": "BASS",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.25,
+   "y": 0.75
+  },
+  {
+   "ch": 5,
+   "name": "KICK",
+   "mic": "Instrument dynamic",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.8
+  },
+  {
+   "ch": 6,
+   "name": "SNARE",
+   "mic": "Instrument dynamic",
+   "pattern": "cardioid",
+   "x": 0.067,
+   "y": 0.793
+  },
+  {
+   "ch": 7,
+   "name": "OH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.857
+  },
+  {
+   "ch": 8,
+   "name": "KEYS",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.333,
+   "y": 0.768
+  },
+  {
+   "ch": 9,
+   "name": "WEDGE L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.15,
+   "y": 0.6
+  },
+  {
+   "ch": 10,
+   "name": "WEDGE R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.15,
+   "y": 0.6
+  },
+  {
+   "ch": 11,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.7,
+   "y": 0.3
+  },
+  {
+   "ch": 12,
+   "name": "CROWD C",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": 0.3
+  },
+  {
+   "ch": 13,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.7,
+   "y": 0.3
+  },
+  {
+   "ch": 14,
+   "name": "CROWD RR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.6
+  },
+  {
+   "ch": 15,
+   "name": "PA L",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": -0.6,
+   "y": 0.621
+  },
+  {
+   "ch": 16,
+   "name": "PA R",
+   "mic": "Line in (DI)",
+   "pattern": "\u2014",
+   "x": 0.6,
+   "y": 0.621
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    6
+   ],
+   "size": [
+    30,
+    46
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    8
+   ],
+   "size": [
+    24,
+    14
+   ],
+   "fill": "#3a3a40"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    21
+   ],
+   "size": [
+    16,
+    10
+   ],
+   "h": 1.8,
+   "fill": "@board",
+   "top": "#2a2a2e",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    23
+   ],
+   "size": [
+    4.4,
+    3
+   ],
+   "h": 0.5,
+   "fill": "#30333a",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    23.2
+   ],
+   "r": 0.35,
+   "fill": "#d8d8d8",
+   "stroke": "@edge",
+   "y": 2.3
+  },
+  {
+   "t": "circle",
+   "at": [
+    0.8,
+    22.4
+   ],
+   "r": 0.22,
+   "fill": "#d8d8d8",
+   "stroke": "@edge",
+   "y": 2.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -3,
+    21.6
+   ],
+   "size": [
+    1.2,
+    0.7
+   ],
+   "h": 1.3,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "box",
+   "at": [
+    -4,
+    19.6
+   ],
+   "size": [
+    1.6,
+    0.6
+   ],
+   "h": 0.9,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "box",
+   "at": [
+    4,
+    19.6
+   ],
+   "size": [
+    1.6,
+    0.6
+   ],
+   "h": 0.9,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "box",
+   "at": [
+    4,
+    21.5
+   ],
+   "size": [
+    1.6,
+    0.7
+   ],
+   "h": 0.9,
+   "fill": "#111111",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.4,
+    16.8
+   ],
+   "size": [
+    0.9,
+    0.6
+   ],
+   "h": 0.35,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "box",
+   "at": [
+    1.4,
+    16.8
+   ],
+   "size": [
+    0.9,
+    0.6
+   ],
+   "h": 0.35,
+   "fill": "#1b1d22",
+   "stroke": "@edge",
+   "y": 1.8
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -8,
+     26
+    ],
+    [
+     8,
+     26
+    ]
+   ],
+   "h": 7,
+   "fill": "#141418",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -8.8,
+    16.5
+   ],
+   "size": [
+    1.3,
+    1.3
+   ],
+   "h": 5,
+   "fill": "#26262a",
+   "stroke": "@edge",
+   "y": 4
+  },
+  {
+   "t": "box",
+   "at": [
+    8.8,
+    16.5
+   ],
+   "size": [
+    1.3,
+    1.3
+   ],
+   "h": 5,
+   "fill": "#26262a",
+   "stroke": "@edge",
+   "y": 4
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     -9,
+     15.5
+    ],
+    [
+     9,
+     15.5
+    ]
+   ],
+   "stroke": "#9a9aa0",
+   "w": 2,
+   "y": 1.1
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    4,
+    3
+   ],
+   "h": 0.3,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0.4
+   ],
+   "size": [
+    2.4,
+    0.9
+   ],
+   "h": 0.9,
+   "fill": "#30333a",
+   "stroke": "@edge",
+   "y": 0.3
+  },
+  {
+   "t": "stands",
+   "shape": "box",
+   "from": 1.08,
+   "to": 1.32,
+   "tiers": 10,
+   "rise": 0.6
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    25.8
+   ],
+   "s": "STAGE",
+   "size": 1.2,
+   "fill": "@legend",
+   "y": 5
+  }
+ ]
+}

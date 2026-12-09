@@ -1,0 +1,562 @@
+{
+ "key": "canoeslalom",
+ "name": "SLALOM",
+ "rack": "sports",
+ "col": "WATER",
+ "what": "the pumped whitewater slalom channel and its gates, the listener at the finish pool facing up the channel to the start",
+ "half": [
+  40,
+  260
+ ],
+ "near": 10,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "START",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.942
+  },
+  {
+   "ch": 2,
+   "name": "GATE 9",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.15,
+   "y": 0.788
+  },
+  {
+   "ch": 3,
+   "name": "GATE 7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.615
+  },
+  {
+   "ch": 4,
+   "name": "GATE 5",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.175,
+   "y": 0.431
+  },
+  {
+   "ch": 5,
+   "name": "GATE 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": 0.269
+  },
+  {
+   "ch": 6,
+   "name": "GATE 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.225,
+   "y": 0.2
+  },
+  {
+   "ch": 7,
+   "name": "HOLE",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.385
+  },
+  {
+   "ch": 8,
+   "name": "FINISH",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.031
+  },
+  {
+   "ch": 9,
+   "name": "JUDGE T",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.45,
+   "y": 0.462
+  },
+  {
+   "ch": 10,
+   "name": "JUDGE 3",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.712
+  },
+  {
+   "ch": 11,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": 0.308
+  },
+  {
+   "ch": 12,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.115
+  },
+  {
+   "ch": 13,
+   "name": "CONVEYOR",
+   "mic": "Measurement condenser",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.038
+  },
+  {
+   "ch": 14,
+   "name": "CROWD R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.6,
+   "y": 0.154
+  },
+  {
+   "ch": 15,
+   "name": "CROWD L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.6,
+   "y": 0.538
+  },
+  {
+   "ch": 16,
+   "name": "PUMPS",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.942
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    125
+   ],
+   "size": [
+    110,
+    300
+   ],
+   "fill": "@floor"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    125
+   ],
+   "size": [
+    70,
+    290
+   ],
+   "fill": "#3d7a46"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     -6,
+     80
+    ],
+    [
+     5,
+     120
+    ],
+    [
+     -5,
+     160
+    ],
+    [
+     4,
+     200
+    ],
+    [
+     0,
+     235
+    ]
+   ],
+   "width": 16,
+   "fill": "@edge"
+  },
+  {
+   "t": "path",
+   "pts": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     -6,
+     80
+    ],
+    [
+     5,
+     120
+    ],
+    [
+     -5,
+     160
+    ],
+    [
+     4,
+     200
+    ],
+    [
+     0,
+     235
+    ]
+   ],
+   "width": 12,
+   "fill": "#3f86b8"
+  },
+  {
+   "t": "rect",
+   "at": [
+    6,
+    40
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -6,
+    80
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    100
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    5,
+    120
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    -5,
+    160
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "fill": "#d8ecf5"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    4
+   ],
+   "size": [
+    24,
+    10
+   ],
+   "fill": "#3f86b8"
+  },
+  {
+   "t": "rect",
+   "at": [
+    0,
+    245
+   ],
+   "size": [
+    20,
+    14
+   ],
+   "fill": "#3f86b8"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    254
+   ],
+   "size": [
+    12,
+    4
+   ],
+   "h": 2,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     1.4,
+     30
+    ],
+    [
+     2.6,
+     30
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#2e9b4d",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     8.4,
+     52
+    ],
+    [
+     9.6,
+     52
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#c0392b",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -8.6,
+     70
+    ],
+    [
+     -7.4,
+     70
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#2e9b4d",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.6,
+     92
+    ],
+    [
+     -1.4,
+     92
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#c0392b",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     6.4,
+     112
+    ],
+    [
+     7.6,
+     112
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#2e9b4d",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     2.4,
+     140
+    ],
+    [
+     3.6,
+     140
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#c0392b",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -8.6,
+     160
+    ],
+    [
+     -7.4,
+     160
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#2e9b4d",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -1.6,
+     182
+    ],
+    [
+     -0.4,
+     182
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#c0392b",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     5.4,
+     205
+    ],
+    [
+     6.6,
+     205
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#2e9b4d",
+   "y": 0.3
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     0.4,
+     222
+    ],
+    [
+     1.6,
+     222
+    ]
+   ],
+   "h": 1.1,
+   "fill": "rgba(0,0,0,0)",
+   "stroke": "#c0392b",
+   "y": 0.3
+  },
+  {
+   "t": "box",
+   "at": [
+    18,
+    120
+   ],
+   "size": [
+    5,
+    5
+   ],
+   "h": 8,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -14,
+    10
+   ],
+   "size": [
+    4,
+    20
+   ],
+   "h": 1.2,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    24,
+    40
+   ],
+   "size": [
+    8,
+    60
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -24,
+    140
+   ],
+   "size": [
+    8,
+    60
+   ],
+   "h": 2,
+   "fill": "@seat",
+   "stroke": "@edge"
+  }
+ ]
+}
