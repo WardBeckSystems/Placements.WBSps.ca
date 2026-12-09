@@ -6,21 +6,30 @@
  "patch": [
   {
    "ch": 1,
-   "name": "POS 1",
-   "mic": "Small-diaphragm condenser",
-   "pattern": "cardioid"
+   "name": "HOST 1",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "role": "Host at a podium",
+   "box": "M7886 1",
+   "to": "CONSOLE"
   },
   {
    "ch": 2,
-   "name": "POS 2",
-   "mic": "Small-diaphragm condenser",
-   "pattern": "cardioid"
+   "name": "HOST 2",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "role": "Host at a podium",
+   "box": "M7886 2",
+   "to": "CONSOLE"
   },
   {
    "ch": 3,
-   "name": "POS 3",
-   "mic": "Small-diaphragm condenser",
-   "pattern": "cardioid"
+   "name": "HOST 3",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "role": "Host at a podium",
+   "box": "M7886 3",
+   "to": "CONSOLE"
   },
   {
    "ch": 4,

@@ -85,7 +85,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0,
-   "y": 0.05
+   "y": 0.05,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Announcer"
   },
   {
    "ch": 10,

@@ -104,13 +104,16 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0.115,
-   "y": -0.455
+   "y": -0.455,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Announcer"
   },
   {
    "ch": 13,
    "name": "DJ",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.692,
    "y": -0.591
   },
@@ -137,6 +140,76 @@
    "pattern": "cardioid",
    "x": 0.769,
    "y": 0.0
+  },
+  {
+   "ch": 17,
+   "name": "HOST",
+   "role": "Host",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": -0.06,
+   "y": -0.79,
+   "to": "CONSOLE",
+   "box": "M7886 2"
+  },
+  {
+   "ch": 18,
+   "name": "COMMENT",
+   "role": "Commentator",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.79,
+   "to": "CONSOLE",
+   "box": "M7886 3"
+  },
+  {
+   "ch": 19,
+   "name": "FIELD 1",
+   "role": "Field reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.05,
+   "to": "CONSOLE",
+   "box": "M7886 4"
+  },
+  {
+   "ch": 20,
+   "name": "FIELD 2",
+   "role": "Field reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": 0.05,
+   "to": "CONSOLE",
+   "box": "M7886 5"
+  },
+  {
+   "ch": 21,
+   "name": "ATH 1",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": 0.2,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 22,
+   "name": "ATH 2",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.36,
+   "y": 0.2,
+   "to": "CONSOLE"
   }
  ],
  "floor": [
@@ -323,6 +396,31 @@
    "h": 1.4,
    "fill": "@seat",
    "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -17.98
+   ],
+   "size": [
+    2.4,
+    1.2
+   ],
+   "h": 1.1,
+   "fill": "@seat",
+   "stroke": "@edge",
+   "booth": true
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -19.18
+   ],
+   "s": "ANNOUNCER BOOTH",
+   "size": 0.5,
+   "booth": true
   }
  ]
 }

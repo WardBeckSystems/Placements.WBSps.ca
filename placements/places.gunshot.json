@@ -134,7 +134,7 @@
    "ch": 16,
    "name": "PATROL",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.133,
    "y": -0.633
   }

@@ -6,9 +6,12 @@
  "patch": [
   {
    "ch": 1,
-   "name": "POS 1",
+   "name": "LEAD VOX",
    "mic": "Large-diaphragm condenser",
-   "pattern": "cardioid"
+   "pattern": "cardioid",
+   "role": "Main vocalist",
+   "box": "M7886 1",
+   "to": "CONSOLE"
   },
   {
    "ch": 2,

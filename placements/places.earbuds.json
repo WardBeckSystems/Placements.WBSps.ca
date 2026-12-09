@@ -94,7 +94,7 @@
    "ch": 11,
    "name": "PASSER",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.35,
    "y": 0.6
   },
@@ -134,7 +134,7 @@
    "ch": 16,
    "name": "SIREN",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.9,
    "y": -0.36
   }

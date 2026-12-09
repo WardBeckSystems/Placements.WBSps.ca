@@ -81,7 +81,7 @@
    "ch": 9,
    "name": "GTR 2",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.75,
    "y": 0.3
   },
@@ -89,9 +89,12 @@
    "ch": 10,
    "name": "VOX",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
-   "y": 0.35
+   "y": 0.35,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Main vocalist"
   },
   {
    "ch": 11,
@@ -105,7 +108,7 @@
    "ch": 12,
    "name": "PIANO",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.7,
    "y": 0.25
   },
@@ -129,7 +132,7 @@
    "ch": 15,
    "name": "TALKBACK",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": -0.1
   },

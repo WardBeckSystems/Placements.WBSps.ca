@@ -7,9 +7,20 @@ first, then what the rack draws:
 |---|---|
 | `key`, `name`, `rack` | the placement, its name on the M456, its rack (`venue`, `sports`, `places`) |
 | `col`, `what` | its column in the drop-up; what it is and where the listener stands |
-| `patch` | sixteen channels: `ch`, `name` (8 letters), `mic` (the microphone type), `pattern` (its pickup), `x`, `y` (where it stands, −1 … 1 inside the pan circle) |
+| `patch` | sixteen positions: `ch`, `name` (8 letters), `mic` (the microphone type), `pattern` (its pickup), `x`, `y` (where it stands, −1 … 1 inside the pan circle); then, for sports, the talent and the athletes (below) |
+| `box` | any talent that talks (host, commentator, spotter, reporter, announcer, MC, guest, podium, pulpit, lead vocal): its own announcer turret, `M7886 1` … `8`, THEN the console (`to`) |
 | `half`, `room`, `hall`, `near`, `late`, `cam` | the mix: size, room, distance and delay |
 | `floor` | the drawing of the floor |
+
+Every sports file goes on past channel 16, in this order:
+
+| `at` | who | mic | through |
+|---|---|---|---|
+| `ANNOUNCER BOOTH` | HOST, COMMENT (commentator), SPOTTER (winter sports) | Commentary headset | its M7886 turret → CONSOLE |
+| `FIELD LEVEL` | COURT 1–2 (indoor) or FIELD 1–2: the reporters | Handheld reporter | its M7886 turret → CONSOLE |
+| `FIELD OF PLAY` | each athlete in play (HOME n / AWAY n, or ATH n), at most 30 | Radio lavalier | straight to the CONSOLE |
+
+Its floor draws the ANNOUNCER BOOTH (the shapes marked `"booth": true`).
 
 Venues (`venue.*.json`) carry the patch list only: where their positions stand is drawn by their own PLACE.<NAME>.WBSps.ca rack.
 

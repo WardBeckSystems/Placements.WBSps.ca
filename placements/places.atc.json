@@ -42,7 +42,7 @@
    "ch": 4,
    "name": "SUPERVSR",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": -0.208
   },
@@ -50,7 +50,7 @@
    "ch": 5,
    "name": "TWR VHF",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.417,
    "y": 0.083
   },
@@ -58,7 +58,7 @@
    "ch": 6,
    "name": "GND VHF",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.167,
    "y": 0.517
   },
@@ -66,7 +66,7 @@
    "ch": 7,
    "name": "CLR VHF",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.417,
    "y": 0.083
   },
@@ -82,7 +82,7 @@
    "ch": 9,
    "name": "ATIS",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.417,
    "y": -0.25
   },
@@ -130,7 +130,7 @@
    "ch": 15,
    "name": "FIRE",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.708,
    "y": -0.375
   },

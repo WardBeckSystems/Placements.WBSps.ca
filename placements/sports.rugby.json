@@ -137,6 +137,384 @@
    "pattern": "super-cardioid",
    "x": -0.368,
    "y": 0.769
+  },
+  {
+   "ch": 17,
+   "name": "HOST",
+   "role": "Host",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": -0.06,
+   "y": -0.219,
+   "to": "CONSOLE",
+   "box": "M7886 1"
+  },
+  {
+   "ch": 18,
+   "name": "COMMENT",
+   "role": "Commentator",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": 0.0,
+   "y": -0.219,
+   "to": "CONSOLE",
+   "box": "M7886 2"
+  },
+  {
+   "ch": 19,
+   "name": "FIELD 1",
+   "role": "Field reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.05,
+   "to": "CONSOLE",
+   "box": "M7886 3"
+  },
+  {
+   "ch": 20,
+   "name": "FIELD 2",
+   "role": "Field reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": 0.05,
+   "to": "CONSOLE",
+   "box": "M7886 4"
+  },
+  {
+   "ch": 21,
+   "name": "HOME 1",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.15,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 22,
+   "name": "HOME 2",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 23,
+   "name": "HOME 3",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.55,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 24,
+   "name": "HOME 4",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.75,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 25,
+   "name": "HOME 5",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.15,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 26,
+   "name": "HOME 6",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 27,
+   "name": "HOME 7",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.55,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 28,
+   "name": "HOME 8",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.75,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 29,
+   "name": "HOME 9",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.15,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 30,
+   "name": "HOME 10",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 31,
+   "name": "HOME 11",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.55,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 32,
+   "name": "HOME 12",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.75,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 33,
+   "name": "HOME 13",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.15,
+   "y": 0.85,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 34,
+   "name": "HOME 14",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.35,
+   "y": 0.85,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 35,
+   "name": "HOME 15",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.55,
+   "y": 0.85,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 36,
+   "name": "AWAY 1",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.15,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 37,
+   "name": "AWAY 2",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.35,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 38,
+   "name": "AWAY 3",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.55,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 39,
+   "name": "AWAY 4",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.75,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 40,
+   "name": "AWAY 5",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.15,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 41,
+   "name": "AWAY 6",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.35,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 42,
+   "name": "AWAY 7",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.55,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 43,
+   "name": "AWAY 8",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.75,
+   "y": 0.383,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 44,
+   "name": "AWAY 9",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.15,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 45,
+   "name": "AWAY 10",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.35,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 46,
+   "name": "AWAY 11",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.55,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 47,
+   "name": "AWAY 12",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.75,
+   "y": 0.617,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 48,
+   "name": "AWAY 13",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.15,
+   "y": 0.85,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 49,
+   "name": "AWAY 14",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.35,
+   "y": 0.85,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 50,
+   "name": "AWAY 15",
+   "role": "Athlete",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.55,
+   "y": 0.85,
+   "to": "CONSOLE"
   }
  ],
  "floor": [
@@ -424,6 +802,31 @@
    "h": 1.2,
    "fill": "@board",
    "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -17.68
+   ],
+   "size": [
+    3.4,
+    1.2
+   ],
+   "h": 1.1,
+   "fill": "@seat",
+   "stroke": "@edge",
+   "booth": true
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -18.88
+   ],
+   "s": "ANNOUNCER BOOTH",
+   "size": 0.5,
+   "booth": true
   }
  ]
 }

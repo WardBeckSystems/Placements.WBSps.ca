@@ -20,7 +20,10 @@
    "mic": "Shotgun",
    "pattern": "super-cardioid",
    "x": -0.35,
-   "y": 0.6
+   "y": 0.6,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Preacher"
   },
   {
    "ch": 2,
@@ -28,7 +31,10 @@
    "mic": "Shotgun",
    "pattern": "super-cardioid",
    "x": 0.35,
-   "y": 0.6
+   "y": 0.6,
+   "box": "M7886 2",
+   "to": "CONSOLE",
+   "role": "Reader"
   },
   {
    "ch": 3,
@@ -132,13 +138,16 @@
    "mic": "Shotgun",
    "pattern": "super-cardioid",
    "x": 0.15,
-   "y": 0.55
+   "y": 0.55,
+   "box": "M7886 3",
+   "to": "CONSOLE",
+   "role": "Cantor"
   },
   {
    "ch": 16,
    "name": "PIANO",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.6,
    "y": 0.5
   }

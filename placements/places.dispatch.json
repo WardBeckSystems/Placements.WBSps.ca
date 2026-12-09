@@ -18,7 +18,7 @@
    "ch": 1,
    "name": "POLICE 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.6,
    "y": 0.42
   },
@@ -26,7 +26,7 @@
    "ch": 2,
    "name": "POLICE 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.42,
    "y": 0.42
   },
@@ -34,7 +34,7 @@
    "ch": 3,
    "name": "FIRE 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0,
    "y": 0.42
   },
@@ -42,7 +42,7 @@
    "ch": 4,
    "name": "FIRE 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.18,
    "y": 0.42
   },
@@ -50,7 +50,7 @@
    "ch": 5,
    "name": "EMS 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.42,
    "y": 0.42
   },
@@ -58,7 +58,7 @@
    "ch": 6,
    "name": "EMS 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.6,
    "y": 0.42
   },
@@ -66,7 +66,7 @@
    "ch": 7,
    "name": "CALL 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.6,
    "y": 0.02
   },
@@ -74,7 +74,7 @@
    "ch": 8,
    "name": "CALL 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.42,
    "y": 0.02
   },
@@ -82,7 +82,7 @@
    "ch": 9,
    "name": "CALL 3",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.42,
    "y": 0.02
   },
@@ -90,7 +90,7 @@
    "ch": 10,
    "name": "CALL 4",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.6,
    "y": 0.02
   },
@@ -98,7 +98,7 @@
    "ch": 11,
    "name": "TAC 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.6,
    "y": -0.48
   },
@@ -106,7 +106,7 @@
    "ch": 12,
    "name": "TAC 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.6,
    "y": -0.48
   },
@@ -122,7 +122,7 @@
    "ch": 14,
    "name": "RADIO A",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.9,
    "y": -0.2
   },
@@ -130,7 +130,7 @@
    "ch": 15,
    "name": "RADIO B",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.9,
    "y": -0.2
   },

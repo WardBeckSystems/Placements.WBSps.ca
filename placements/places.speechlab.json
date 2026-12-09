@@ -65,7 +65,7 @@
    "ch": 7,
    "name": "TALKBACK",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.3,
    "y": 0.7
   },
@@ -81,7 +81,7 @@
    "ch": 9,
    "name": "SPKR L",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.7,
    "y": 0.5
   },
@@ -89,7 +89,7 @@
    "ch": 10,
    "name": "SPKR R",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.7,
    "y": 0.5
   },
@@ -97,7 +97,7 @@
    "ch": 11,
    "name": "PARENT",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.6,
    "y": -0.3
   },

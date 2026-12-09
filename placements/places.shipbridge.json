@@ -42,7 +42,7 @@
    "ch": 4,
    "name": "RADAR 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.231,
    "y": 0.2
   },
@@ -50,7 +50,7 @@
    "ch": 5,
    "name": "RADAR 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.231,
    "y": 0.2
   },
@@ -74,7 +74,7 @@
    "ch": 8,
    "name": "VHF 16",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.423,
    "y": 0.343
   },
@@ -82,7 +82,7 @@
    "ch": 9,
    "name": "VHF 13",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.423,
    "y": 0.343
   },
@@ -90,7 +90,7 @@
    "ch": 10,
    "name": "VHF WORK",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.138,
    "y": 0.371
   },
@@ -122,7 +122,7 @@
    "ch": 14,
    "name": "INTERCOM",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": -0.457
   },

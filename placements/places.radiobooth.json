@@ -19,7 +19,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0,
-   "y": 0.12
+   "y": 0.12,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Host"
   },
   {
    "ch": 2,
@@ -27,7 +30,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": -0.3,
-   "y": 0.6
+   "y": 0.6,
+   "box": "M7886 2",
+   "to": "CONSOLE",
+   "role": "Guest"
   },
   {
    "ch": 3,
@@ -35,7 +41,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0,
-   "y": 0.65
+   "y": 0.65,
+   "box": "M7886 3",
+   "to": "CONSOLE",
+   "role": "Guest"
   },
   {
    "ch": 4,
@@ -43,7 +52,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0.3,
-   "y": 0.6
+   "y": 0.6,
+   "box": "M7886 4",
+   "to": "CONSOLE",
+   "role": "Guest"
   },
   {
    "ch": 5,
@@ -51,7 +63,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": -0.6,
-   "y": 0.25
+   "y": 0.25,
+   "box": "M7886 5",
+   "to": "CONSOLE",
+   "role": "Co-host"
   },
   {
    "ch": 6,

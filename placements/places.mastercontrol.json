@@ -17,7 +17,7 @@
    "ch": 1,
    "name": "TALKBACK",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0,
    "y": 0.12
   },
@@ -97,7 +97,7 @@
    "ch": 11,
    "name": "INTERCOM",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.25,
    "y": 0.08
   },
@@ -121,7 +121,7 @@
    "ch": 14,
    "name": "SUPERVSR",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0,
    "y": -0.7
   },

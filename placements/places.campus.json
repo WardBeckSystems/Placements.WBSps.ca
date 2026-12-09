@@ -14,7 +14,7 @@
    "ch": 1,
    "name": "CALL 1",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.24,
    "y": 0.04
   },
@@ -22,7 +22,7 @@
    "ch": 2,
    "name": "CALL 2",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.24,
    "y": -0.04
   },
@@ -30,7 +30,7 @@
    "ch": 3,
    "name": "CALL 3",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.04,
    "y": 0.44
   },
@@ -38,7 +38,7 @@
    "ch": 4,
    "name": "CALL 4",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.04,
    "y": -0.48
   },
@@ -46,7 +46,7 @@
    "ch": 5,
    "name": "CALL 5",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.92,
    "y": 0.0
   },
@@ -54,7 +54,7 @@
    "ch": 6,
    "name": "CALL 6",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.64,
    "y": 0.24
   },

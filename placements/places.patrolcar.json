@@ -50,7 +50,7 @@
    "ch": 5,
    "name": "RADIO",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": 0.212
   },
@@ -98,7 +98,7 @@
    "ch": 11,
    "name": "SIREN",
    "mic": "Line in (radio / comms)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": 0.846
   },
@@ -106,7 +106,7 @@
    "ch": 12,
    "name": "PA",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.417,
    "y": 0.731
   },

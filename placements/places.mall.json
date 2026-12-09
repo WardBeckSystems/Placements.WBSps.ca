@@ -21,7 +21,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0.0,
-   "y": 0.05
+   "y": 0.05,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Announcer"
   },
   {
    "ch": 2,
@@ -139,7 +142,7 @@
    "ch": 16,
    "name": "PARKING",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.7,
    "y": -0.65
   }

@@ -73,7 +73,7 @@
    "ch": 8,
    "name": "PAGES",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.55,
    "y": 0.12
   },
@@ -129,7 +129,7 @@
    "ch": 15,
    "name": "MUSIC",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.65,
    "y": -0.65
   },

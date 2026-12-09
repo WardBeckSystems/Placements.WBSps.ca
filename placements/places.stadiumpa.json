@@ -16,7 +16,10 @@
    "mic": "Desk dynamic",
    "pattern": "cardioid",
    "x": 0.0,
-   "y": 0.04
+   "y": 0.04,
+   "box": "M7886 1",
+   "to": "CONSOLE",
+   "role": "Announcer"
   },
   {
    "ch": 2,
@@ -24,7 +27,10 @@
    "mic": "Shotgun",
    "pattern": "super-cardioid",
    "x": 0.08,
-   "y": 0.03
+   "y": 0.03,
+   "box": "M7886 2",
+   "to": "CONSOLE",
+   "role": "Spotter"
   },
   {
    "ch": 3,
@@ -78,7 +84,7 @@
    "ch": 9,
    "name": "PA L",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.4,
    "y": 0.1
   },
@@ -86,7 +92,7 @@
    "ch": 10,
    "name": "PA R",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.4,
    "y": 0.1
   },
@@ -94,7 +100,7 @@
    "ch": 11,
    "name": "PA FAR",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.0,
    "y": 0.85
   },
@@ -134,7 +140,7 @@
    "ch": 16,
    "name": "DJ",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.12,
    "y": 0.03
   }

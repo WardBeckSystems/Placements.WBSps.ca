@@ -25,7 +25,7 @@
    "ch": 2,
    "name": "PASSNGR",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.37,
    "y": -0.1
   },
@@ -121,7 +121,7 @@
    "ch": 14,
    "name": "SPK L",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": -0.9,
    "y": 0.15
   },
@@ -129,7 +129,7 @@
    "ch": 15,
    "name": "SPK R",
    "mic": "Line in (DI)",
-   "pattern": "\u2014",
+   "pattern": "—",
    "x": 0.9,
    "y": 0.15
   },
