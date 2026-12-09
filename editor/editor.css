@@ -1,0 +1,42 @@
+/*! Copyright (c) 2016 Tony Kuzub. All rights reserved. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Distribution and reuse, in part or in any form, is strictly frowned upon; usage and permissions: 1@like.audio */
+:root { --ink: #1d1f24; --paper: #f6f5f1; --line: #c9c6bd; --live: #d94a1a; --dim: #7b7a74; font: 13px/1.35 Helvetica, Arial, sans-serif; color: var(--ink); background: var(--paper); }
+* { box-sizing: border-box; }
+body { margin: 0; height: 100vh; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: 14px; padding: 8px 14px; background: var(--ink); color: #fff; letter-spacing: 0.08em; }
+header b { border: 1.5px solid #fff; border-radius: 3px; padding: 0 5px; }
+nav button { background: none; color: #bbb; border: 0; font: inherit; letter-spacing: inherit; cursor: pointer; padding: 4px 8px; }
+nav button.on { color: #fff; border-bottom: 2px solid var(--live); }
+#find { margin-left: auto; width: 260px; padding: 4px 8px; border: 0; border-radius: 3px; }
+#status { min-width: 160px; text-align: right; font-size: 12px; color: #ccc; }
+main { flex: 1; display: grid; grid-template-columns: 210px 1fr 680px; min-height: 0; }
+#list { overflow: auto; border-right: 1px solid var(--line); padding: 6px 0; }
+#list h4 { margin: 10px 12px 4px; font-size: 11px; color: var(--dim); letter-spacing: 0.1em; }
+#list a { display: block; padding: 3px 12px; color: inherit; text-decoration: none; cursor: pointer; }
+#list a:hover { background: #ebe9e2; }
+#list a.on { background: var(--ink); color: #fff; }
+#list a.dirty::after { content: ' •'; color: var(--live); }
+#plan { position: relative; min-width: 0; }
+#svg { width: 100%; height: 100%; display: block; background: #fff; cursor: grab; }
+#what { position: absolute; left: 10px; bottom: 8px; right: 10px; font-size: 12px; color: var(--dim); pointer-events: none; }
+.mark { cursor: move; }
+.mark circle { stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.mark text { paint-order: stroke; stroke: #fff; }
+.mark.sel circle { stroke: var(--live); stroke-width: 3; }
+#side { display: flex; flex-direction: column; border-left: 1px solid var(--line); min-height: 0; }
+.bar { display: flex; gap: 6px; padding: 8px; border-bottom: 1px solid var(--line); }
+.bar button { font: inherit; font-size: 11px; letter-spacing: 0.08em; padding: 4px 9px; border: 1px solid var(--ink); background: #fff; border-radius: 2px; cursor: pointer; }
+.bar button:hover, .bar button.on { background: var(--ink); color: #fff; }
+#faults { color: var(--live); font-size: 12px; padding: 0 8px; }
+#faults:not(:empty) { padding: 6px 8px; border-bottom: 1px solid var(--line); }
+#patch { border-collapse: collapse; width: 100%; overflow: auto; display: block; flex: 1; }
+#patch th { position: sticky; top: 0; background: var(--paper); text-align: left; font-size: 10px; letter-spacing: 0.1em; color: var(--dim); padding: 4px; }
+#patch td { padding: 1px 2px; border-bottom: 1px solid #e6e3da; }
+#patch tr.sel td { background: #fde9df; }
+#patch tr.group td { background: #ebe9e2; font-size: 10px; letter-spacing: 0.1em; color: var(--dim); padding: 4px; }
+#patch input, #patch select { font: inherit; font-size: 12px; border: 1px solid transparent; background: none; width: 100%; padding: 2px 3px; }
+#patch input:focus, #patch select:focus { border-color: var(--ink); background: #fff; outline: none; }
+#patch .n { width: 34px; text-align: right; color: var(--dim); }
+#patch .xy { width: 62px; }
+#patch td:nth-child(2) { width: 92px; } #patch td:nth-child(3) { width: 150px; } #patch td:nth-child(4) { width: 118px; } #patch td:nth-child(7) { width: 128px; }
+#patch .del { border: 0; background: none; cursor: pointer; color: var(--dim); }
+#json { flex: 1; font: 12px/1.4 'Courier New', monospace; border: 0; padding: 8px; resize: none; }

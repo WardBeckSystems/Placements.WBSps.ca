@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2016 Tony Kuzub. All rights reserved. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Distribution and reuse, in part or in any form, is strictly frowned upon; usage and permissions: 1@like.audio -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placements · Ward-Beck Systems</title>
+<link rel="stylesheet" href="editor/editor.css">
+</head>
+<body>
+<header>
+  <b>WBS</b> PLACEMENTS
+  <nav id="racks"></nav>
+  <input id="find" type="search" placeholder="find a placement or a channel">
+  <span id="status"></span>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section id="plan"><svg id="svg"></svg><div id="what"></div></section>
+  <section id="side">
+    <div class="bar">
+      <button id="add" title="Add a channel after the last">+ CHANNEL</button>
+      <button id="raw" title="Edit the file as JSON">JSON</button>
+      <button id="dl" title="Download this file">DOWNLOAD</button>
+      <button id="commit" title="Commit this file to GitHub (your token)">COMMIT</button>
+    </div>
+    <div id="faults"></div>
+    <table id="patch"></table>
+    <textarea id="json" hidden spellcheck="false"></textarea>
+  </section>
+</main>
+<script type="module" src="editor/editor.js"></script>
+</body>
+</html>

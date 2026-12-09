@@ -1,5 +1,9 @@
 # Placements.WBSps.ca
 
+**Browse and edit them online: <https://wardbecksystems.github.io/Placements.WBSps.ca/>**, the floor drawn from above
+with every channel on it (drag a mark to move it), the patch list beside it, checked as you type. Edits stay in your browser
+until DOWNLOAD or COMMIT (to this repo, with your own GitHub token: Contents read/write here, kept in your browser only).
+
 Every XTM placement (the PLACEMENT drop-up) as one JSON file in `placements/`. Each file is the placement's patch list
 first, then what the rack draws:
 
