@@ -31,4 +31,6 @@ Venues (`venue.*.json`) carry the patch list only: where their positions stand i
 `index.json` keeps the drop-up's columns and order. The XTM reads these files (src/modules/venue/pick.ts); edit a
 file here to change a placement's patch list.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 © 2016 Tony Kuzub. Ward-Beck Systems is a trademark. Usage and permissions: 1@like.audio
