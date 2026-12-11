@@ -1,0 +1,172 @@
+{
+ "key": "testmeters",
+ "name": "TEST METERS",
+ "rack": "places",
+ "col": "DEVICES",
+ "what": "a test bench of meters, every channel subscribed to the arpeggiator: voices 1-8 on the front row, 1-8 again on the second, the listener at the bench",
+ "half": [
+  3,
+  3
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "ARP 1",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.7,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#1"
+  },
+  {
+   "ch": 2,
+   "name": "ARP 2",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.5,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#2"
+  },
+  {
+   "ch": 3,
+   "name": "ARP 3",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.3,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#3"
+  },
+  {
+   "ch": 4,
+   "name": "ARP 4",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.1,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#4"
+  },
+  {
+   "ch": 5,
+   "name": "ARP 5",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.1,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#5"
+  },
+  {
+   "ch": 6,
+   "name": "ARP 6",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.3,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#6"
+  },
+  {
+   "ch": 7,
+   "name": "ARP 7",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.5,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#7"
+  },
+  {
+   "ch": 8,
+   "name": "ARP 8",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.7,
+   "y": 0.55,
+   "src": "wbs-flow-bit-spitter-arp#8"
+  },
+  {
+   "ch": 9,
+   "name": "ARP 1 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.7,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#1"
+  },
+  {
+   "ch": 10,
+   "name": "ARP 2 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.5,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#2"
+  },
+  {
+   "ch": 11,
+   "name": "ARP 3 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.3,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#3"
+  },
+  {
+   "ch": 12,
+   "name": "ARP 4 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.1,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#4"
+  },
+  {
+   "ch": 13,
+   "name": "ARP 5 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.1,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#5"
+  },
+  {
+   "ch": 14,
+   "name": "ARP 6 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.3,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#6"
+  },
+  {
+   "ch": 15,
+   "name": "ARP 7 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.5,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#7"
+  },
+  {
+   "ch": 16,
+   "name": "ARP 8 B",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.7,
+   "y": 0.25,
+   "src": "wbs-flow-bit-spitter-arp#8"
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "fill": "@floor"
+  }
+ ]
+}
