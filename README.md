@@ -15,6 +15,7 @@ first, then what the rack draws:
 | `box` | any talent that talks (host, commentator, spotter, reporter, announcer, MC, guest, podium, pulpit, lead vocal): its own announcer turret, `M7886 1` … `8`, THEN the console (`to`) |
 | `half`, `room`, `hall`, `near`, `late`, `cam` | the mix: size, room, distance and delay |
 | `floor` | the drawing of the floor |
+| `intercom` | its intercom show, loaded into the MICROCOM when the place is picked: `show` (the production's name), `ports` (`"1"`…`"32"`: mnemonic, role; 1-24 key panels, 25-32 talent on IFB), `keys` (each panel's talk-listen keys, in order). Written by `tools/intercom-shows.mjs`; the sports with racks of their own have theirs in `shows/` |
 
 Every sports file goes on past channel 16, in this order:
 
