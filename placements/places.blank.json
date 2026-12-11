@@ -1,0 +1,156 @@
+{
+ "key": "blank",
+ "name": "BLANK",
+ "rack": "places",
+ "col": "VENUES",
+ "what": "a blank canvas: a big open floor with nothing on it, all sixteen channels lined up in a row in front of the listener, ready to be dragged anywhere",
+ "half": [
+  20,
+  20
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "CH 1",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.9,
+   "y": 0.4
+  },
+  {
+   "ch": 2,
+   "name": "CH 2",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.78,
+   "y": 0.4
+  },
+  {
+   "ch": 3,
+   "name": "CH 3",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.66,
+   "y": 0.4
+  },
+  {
+   "ch": 4,
+   "name": "CH 4",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.54,
+   "y": 0.4
+  },
+  {
+   "ch": 5,
+   "name": "CH 5",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.42,
+   "y": 0.4
+  },
+  {
+   "ch": 6,
+   "name": "CH 6",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.3,
+   "y": 0.4
+  },
+  {
+   "ch": 7,
+   "name": "CH 7",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.18,
+   "y": 0.4
+  },
+  {
+   "ch": 8,
+   "name": "CH 8",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.06,
+   "y": 0.4
+  },
+  {
+   "ch": 9,
+   "name": "CH 9",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.06,
+   "y": 0.4
+  },
+  {
+   "ch": 10,
+   "name": "CH 10",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.18,
+   "y": 0.4
+  },
+  {
+   "ch": 11,
+   "name": "CH 11",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.3,
+   "y": 0.4
+  },
+  {
+   "ch": 12,
+   "name": "CH 12",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.42,
+   "y": 0.4
+  },
+  {
+   "ch": 13,
+   "name": "CH 13",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.54,
+   "y": 0.4
+  },
+  {
+   "ch": 14,
+   "name": "CH 14",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.66,
+   "y": 0.4
+  },
+  {
+   "ch": 15,
+   "name": "CH 15",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.78,
+   "y": 0.4
+  },
+  {
+   "ch": 16,
+   "name": "CH 16",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.9,
+   "y": 0.4
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    48,
+    48
+   ],
+   "fill": "@floor"
+  }
+ ]
+}
