@@ -1,0 +1,678 @@
+{
+ "key": "runway",
+ "name": "RUNWAY",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a fashion runway: house music at 95-105 dB on the risers, no mics on the models, heel clicks off the catwalk edge, shutters in the photo pit; the listener in the photo pit at the foot of the runway",
+ "half": [
+  22,
+  22
+ ],
+ "room": [
+  0.25,
+  0.5
+ ],
+ "near": 0,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "EDGE L1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.12,
+   "y": -0.4
+  },
+  {
+   "ch": 2,
+   "name": "EDGE R1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.12,
+   "y": -0.4
+  },
+  {
+   "ch": 3,
+   "name": "EDGE L2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.12,
+   "y": 0
+  },
+  {
+   "ch": 4,
+   "name": "EDGE R2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.12,
+   "y": 0
+  },
+  {
+   "ch": 5,
+   "name": "EDGE L3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.12,
+   "y": 0.4
+  },
+  {
+   "ch": 6,
+   "name": "EDGE R3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.12,
+   "y": 0.4
+  },
+  {
+   "ch": 7,
+   "name": "PIT L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.2,
+   "y": -0.72
+  },
+  {
+   "ch": 8,
+   "name": "PIT R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.2,
+   "y": -0.72
+  },
+  {
+   "ch": 9,
+   "name": "FRONT L",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.42,
+   "y": -0.2
+  },
+  {
+   "ch": 10,
+   "name": "FRONT R",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.42,
+   "y": -0.2
+  },
+  {
+   "ch": 11,
+   "name": "DESIGNER",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": 0.86
+  },
+  {
+   "ch": 12,
+   "name": "STYLIST",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": 0.86
+  },
+  {
+   "ch": 13,
+   "name": "CALLER",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.92
+  },
+  {
+   "ch": 14,
+   "name": "MUSIC L",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.62,
+   "y": 0.55
+  },
+  {
+   "ch": 15,
+   "name": "MUSIC R",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0.62,
+   "y": 0.55
+  },
+  {
+   "ch": 16,
+   "name": "BACKSTG",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.78
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    45.099999999999994,
+    45.099999999999994
+   ],
+   "fill": "#14151a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -0.44
+   ],
+   "size": [
+    3.96,
+    28.6
+   ],
+   "h": 0.8,
+   "fill": "#e9e6df",
+   "top": "#f4f2ec",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -6.6,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 0.4,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -9.24,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 0.8,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -11.88,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 1.2000000000000002,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    6.6,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 0.4,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    9.24,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 0.8,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    11.88,
+    0
+   ],
+   "size": [
+    2.2,
+    24.200000000000003
+   ],
+   "h": 1.2000000000000002,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -16.5
+   ],
+   "size": [
+    11,
+    1.76
+   ],
+   "h": 0.5,
+   "fill": "#2a2d33",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -11,
+     15.399999999999999
+    ],
+    [
+     11,
+     15.399999999999999
+    ]
+   ],
+   "h": 6,
+   "fill": "#202227",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -18.919999999999998
+   ],
+   "s": "PHOTO PIT",
+   "size": 1.4
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    17.6
+   ],
+   "s": "BACKSTAGE",
+   "size": 1.4
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    6.6
+   ],
+   "s": "RUNWAY",
+   "size": 1.2,
+   "fill": "#55585e",
+   "y": 0.85
+  }
+ ],
+ "intercom": {
+  "show": "RUNWAY",
+  "ports": {
+   "1": [
+    "CALL",
+    "Show Caller"
+   ],
+   "2": [
+    "PRD",
+    "Producer"
+   ],
+   "3": [
+    "A1",
+    "Audio"
+   ],
+   "4": [
+    "LX",
+    "Lighting"
+   ],
+   "5": [
+    "DRS1",
+    "Dresser Lead 1"
+   ],
+   "6": [
+    "DRS2",
+    "Dresser Lead 2"
+   ],
+   "7": [
+    "LINE",
+    "Line-up"
+   ],
+   "8": [
+    "HAIR",
+    "Hair"
+   ],
+   "9": [
+    "MKUP",
+    "Make-up"
+   ],
+   "10": [
+    "PIT",
+    "Photo Pit"
+   ],
+   "11": [
+    "VID",
+    "Video Wall"
+   ],
+   "12": [
+    "PB",
+    "Playback"
+   ],
+   "13": [
+    "DIR",
+    "Director"
+   ],
+   "14": [
+    "CAM",
+    "Cameras"
+   ],
+   "15": [
+    "STRM",
+    "Stream"
+   ],
+   "16": [
+    "SEC",
+    "Security"
+   ],
+   "17": [
+    "FOH",
+    "Front of House"
+   ],
+   "18": [
+    "PR",
+    "Press"
+   ],
+   "19": [
+    "SP7",
+    "Spare 7"
+   ],
+   "20": [
+    "SP8",
+    "Spare 8"
+   ],
+   "21": [
+    "SP9",
+    "Spare 9"
+   ],
+   "22": [
+    "SP10",
+    "Spare 10"
+   ],
+   "23": [
+    "SP11",
+    "Spare 11"
+   ],
+   "24": [
+    "SP12",
+    "Spare 12"
+   ],
+   "25": [
+    "DSGN",
+    "Designer"
+   ],
+   "26": [
+    "STYL",
+    "Stylist"
+   ],
+   "27": [
+    "HOST",
+    "Host"
+   ],
+   "28": [
+    "TAL4",
+    "Talent 4"
+   ],
+   "29": [
+    "TAL5",
+    "Talent 5"
+   ],
+   "30": [
+    "TAL6",
+    "Talent 6"
+   ],
+   "31": [
+    "TAL7",
+    "Talent 7"
+   ],
+   "32": [
+    "TAL8",
+    "Talent 8"
+   ]
+  },
+  "keys": {
+   "CALL": [
+    "PRD",
+    "A1",
+    "LX",
+    "DRS1",
+    "DRS2",
+    "LINE",
+    "HAIR",
+    "MKUP",
+    "PIT",
+    "VID",
+    "PB",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC",
+    "DSGN",
+    "STYL",
+    "HOST",
+    "TAL4"
+   ],
+   "PRD": [
+    "CALL",
+    "A1",
+    "LX",
+    "DSGN",
+    "STYL",
+    "HOST",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "DIR",
+    "CAM"
+   ],
+   "A1": [
+    "CALL",
+    "PRD",
+    "LX",
+    "DRS1",
+    "DRS2",
+    "LINE",
+    "HAIR",
+    "MKUP",
+    "PIT",
+    "VID",
+    "PB"
+   ],
+   "LX": [
+    "CALL",
+    "PRD",
+    "A1",
+    "DSGN",
+    "STYL",
+    "HOST",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "DIR",
+    "CAM"
+   ],
+   "DRS1": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "DRS2": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "LINE": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "HAIR": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "MKUP": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "PIT": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "VID": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "PB": [
+    "CALL",
+    "A1",
+    "DIR"
+   ],
+   "DIR": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "CAM",
+    "STRM",
+    "SEC",
+    "FOH"
+   ],
+   "CAM": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "STRM",
+    "SEC",
+    "FOH"
+   ],
+   "STRM": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "SEC",
+    "FOH"
+   ],
+   "SEC": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "FOH"
+   ],
+   "FOH": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "PR": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP7": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP8": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP9": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP10": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP11": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ],
+   "SP12": [
+    "CALL",
+    "PRD",
+    "A1",
+    "LX",
+    "DIR",
+    "CAM",
+    "STRM",
+    "SEC"
+   ]
+  }
+ }
+}

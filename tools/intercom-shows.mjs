@@ -78,9 +78,19 @@ function SPORT(f) {
 
 const OPS = (lead, beside, floor, more = [], talent = []) => ({ panels: [lead, ...beside, ...fill(floor, 8, 'FL', 'Floor'), ...fill(more, 12)], ifb: fill(talent, 8, 'TAL', 'Talent') });
 
+/** a motorsport broadcast (tools/motorsports.mjs): race control, the pit lane, the spotters, team radio, the on-boards
+ *  and the helicopter relay beside the cameras; pit reporters and the drivers on IFB */
+function MOTOR() {
+  return TV(run('CAM', 'Camera', 8), [['RACE', 'Race Control'], ['PIT', 'Pit Lane Producer'], ['SPOT', 'Spotters'], ['TRAD', 'Team Radio'],
+    ['ONB', 'On-board Cameras'], ['HELI', 'Helicopter Relay'], ['TIME', 'Timing'], ['RPL', 'Replay'], ['GFX', 'Graphics'], ['A2', 'Audio Assist'],
+    ['RF', 'RF'], ['PA', 'PA Announcer']],
+  [['PBP', 'Play-by-play'], ['CLR', 'Colour'], ['PIT1', 'Pit Reporter 1'], ['PIT2', 'Pit Reporter 2'], ['HOST', 'Studio Host'],
+    ['ANL', 'Analyst'], ['TECH', 'Technical Analyst'], ['DRV', 'Driver Interview']]);
+}
+
 /** by column */
 const BY_COL = {
-  FIELDS: SPORT, INDOOR: SPORT, WATER: SPORT, STREET: SPORT, MOUNTAIN: SPORT, HISTORIC: SPORT,
+  FIELDS: SPORT, INDOOR: SPORT, WATER: SPORT, STREET: SPORT, MOUNTAIN: SPORT, HISTORIC: SPORT, MOTORSPORT: MOTOR,
   BROADCAST: () => TV(run('CAM', 'Camera', 8), TV_MORE, TV_TALENT),
   LIVE: () => LIVE(),
   VENUES: () => LIVE(),
@@ -100,8 +110,20 @@ const BY_COL = {
     run('ZN', 'Zone', 8), [['PATR', 'Patrol'], ['MNT', 'Maintenance'], ['LIAS', 'Liaison'], ['DRON', 'Drone']]),
 };
 
+/** election night: the decision desk, results data, the map wall, research, eight remotes; anchor, analysts, panel */
+BY_COL.ELECTION = () => TV(run('RMT', 'Remote', 8), [['DEC', 'Decision Desk'], ['DATA', 'Results Data'], ['MAP', 'Map Wall'], ['RSCH', 'Research'],
+  ['BOOK', 'Bookings'], ['GFX', 'Graphics'], ['PROM', 'Prompter'], ['MCR', 'Master Control'], ['TX', 'Transmission'], ['A2', 'Audio Assist'], ['FM', 'Floor Manager'], ['SOC', 'Social']],
+[['ANCH', 'Anchor'], ['AN1', 'Analyst 1'], ['AN2', 'Analyst 2'], ['PAN1', 'Panel 1'], ['PAN2', 'Panel 2'], ['RPT1', 'Reporter 1'], ['RPT2', 'Reporter 2'], ['MAPT', 'Map Talent']]);
+
 /** places with their own crew */
 const SHOW = {
+  runway: () => OPS(['CALL', 'Show Caller'], [['PRD', 'Producer'], ['A1', 'Audio'], ['LX', 'Lighting']],
+    [['DRS1', 'Dresser Lead 1'], ['DRS2', 'Dresser Lead 2'], ['LINE', 'Line-up'], ['HAIR', 'Hair'], ['MKUP', 'Make-up'], ['PIT', 'Photo Pit'], ['VID', 'Video Wall'], ['PB', 'Playback']],
+    [['DIR', 'Director'], ['CAM', 'Cameras'], ['STRM', 'Stream'], ['SEC', 'Security'], ['FOH', 'Front of House'], ['PR', 'Press']], [['DSGN', 'Designer'], ['STYL', 'Stylist'], ['HOST', 'Host']]),
+  cooking: () => TV(run('CAM', 'Camera', 8), [['STRY', 'Story Producer'], ['BM1', 'Boom 1'], ['BM2', 'Boom 2'], ['ISO', 'ISO Recording'], ['CULI', 'Culinary'], ['PNTY', 'Pantry'], ['TIME', 'Clock'], ['A2', 'Audio Assist'], ['RF', 'RF'], ['FM', 'Floor Manager'], ['MED', 'First Aid'], ['SAFE', 'Safety']],
+    [['HOST', 'Host'], ['JDG1', 'Judge 1'], ['JDG2', 'Judge 2'], ['JDG3', 'Judge 3'], ['GST', 'Guest Judge']]),
+  gameshow: () => TV(run('CAM', 'Camera', 8), [['S&P', 'Standards Judge'], ['SFX', 'SFX Sampler'], ['SCOR', 'Scoring'], ['BRD', 'Game Board'], ['WRNG', 'Warm-up'], ['AUD', 'Audience'], ['CONT', 'Contestant Coord'], ['A2', 'Audio Assist'], ['RF', 'RF'], ['FM', 'Floor Manager'], ['PA', 'PA Mix'], ['GFX', 'Graphics']],
+    [['HOST', 'Host'], ['ANN', 'Announcer'], ['MOD', 'Model'], ['CO', 'Co-host']]),
   intercom: BY_COL.BROADCAST,
   podcast: () => TV(run('CAM', 'Camera', 4).concat([['SW', 'Switcher'], ['STRM', 'Stream'], ['SCRN', 'Call Screener'], ['SOC', 'Social']]),
     [['BOOK', 'Booker'], ['EDIT', 'Editor'], ['RMT', 'Remote Guest']], [['HOST', 'Host'], ['GST1', 'Guest 1'], ['GST2', 'Guest 2'], ['GST3', 'Guest 3']]),

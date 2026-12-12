@@ -1,0 +1,840 @@
+{
+ "key": "electnat",
+ "name": "ELECTION CAN",
+ "rack": "places",
+ "col": "ELECTION",
+ "what": "federal election night in Canada: the national desk in Toronto, Parliament Hill in Ottawa, and a remote in every provincial and territorial capital where it really is (the map round the middle of the places, distance on a square root)",
+ "half": [
+  3418860.6665944657,
+  3418860.6665944657
+ ],
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "ANCHOR",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.06,
+   "y": -0.14
+  },
+  {
+   "ch": 2,
+   "name": "ANALYST1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.06,
+   "y": -0.14
+  },
+  {
+   "ch": 3,
+   "name": "OTTAWA",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.441,
+   "y": -0.287
+  },
+  {
+   "ch": 4,
+   "name": "TORONTO",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.321,
+   "y": -0.396
+  },
+  {
+   "ch": 5,
+   "name": "QUEBEC",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.544,
+   "y": -0.193
+  },
+  {
+   "ch": 6,
+   "name": "VICTORIA",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.813,
+   "y": -0.079
+  },
+  {
+   "ch": 7,
+   "name": "EDMONTON",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.668,
+   "y": 0.121
+  },
+  {
+   "ch": 8,
+   "name": "REGINA",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.554,
+   "y": -0.012
+  },
+  {
+   "ch": 9,
+   "name": "WINNIPEG",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.413,
+   "y": -0.054
+  },
+  {
+   "ch": 10,
+   "name": "FREDERIC",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.619,
+   "y": -0.208
+  },
+  {
+   "ch": 11,
+   "name": "HALIFAX",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.669,
+   "y": -0.25
+  },
+  {
+   "ch": 12,
+   "name": "CHARLOTT",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.678,
+   "y": -0.181
+  },
+  {
+   "ch": 13,
+   "name": "ST JOHNS",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.808,
+   "y": -0.11
+  },
+  {
+   "ch": 14,
+   "name": "WHITEHRS",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.846,
+   "y": 0.319
+  },
+  {
+   "ch": 15,
+   "name": "YELLOWKN",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.573,
+   "y": 0.46
+  },
+  {
+   "ch": 16,
+   "name": "IQALUIT",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.432,
+   "y": 0.542
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    7008664.366518654,
+    7008664.366518654
+   ],
+   "fill": "#3a4a3a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     1234208.701,
+     167524.173
+    ],
+    [
+     929930.101,
+     875228.331
+    ],
+    [
+     437614.165,
+     1206857.815
+    ],
+    [
+     -99146.959,
+     1456434.644
+    ],
+    [
+     -717960.74,
+     1576094.767
+    ],
+    [
+     -659840.109,
+     1805158.432
+    ],
+    [
+     -239320.247,
+     2068410.703
+    ],
+    [
+     697447.576,
+     1941912.859
+    ],
+    [
+     1022239.339,
+     1627377.677
+    ],
+    [
+     1292329.332,
+     964118.708
+    ],
+    [
+     1319680.217,
+     441033.026
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     1935075.137,
+     1333355.66
+    ],
+    [
+     2379527.024,
+     591462.895
+    ],
+    [
+     2598334.107,
+     170943.033
+    ],
+    [
+     2769277.14,
+     -369236.952
+    ],
+    [
+     2755601.697,
+     -488897.075
+    ],
+    [
+     2454741.959,
+     -495734.797
+    ],
+    [
+     2400040.188,
+     -758987.068
+    ],
+    [
+     2133369.056,
+     -1018820.479
+    ],
+    [
+     2102599.31,
+     -905998.077
+    ],
+    [
+     2054735.261,
+     -1432502.619
+    ],
+    [
+     2875261.821,
+     -1155574.905
+    ],
+    [
+     2488930.565,
+     1343612.242
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     -2765858.279,
+     -287184.296
+    ],
+    [
+     -2834235.493,
+     -256414.55
+    ],
+    [
+     -2936801.313,
+     13675.443
+    ],
+    [
+     -3029110.551,
+     386331.255
+    ],
+    [
+     -3070136.879,
+     673515.551
+    ],
+    [
+     -3083812.321,
+     909416.937
+    ],
+    [
+     -3094068.903,
+     871809.47
+    ],
+    [
+     -3179540.42,
+     -461546.19
+    ],
+    [
+     -2841073.214,
+     -656421.248
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     437614.165,
+     2752182.837
+    ],
+    [
+     1220533.258,
+     2406877.909
+    ],
+    [
+     1736781.219,
+     2003452.351
+    ],
+    [
+     1688917.169,
+     1781226.407
+    ],
+    [
+     1719686.915,
+     1613702.235
+    ],
+    [
+     1241046.422,
+     1941912.859
+    ],
+    [
+     1032495.921,
+     2191489.687
+    ],
+    [
+     653002.387,
+     2437647.655
+    ],
+    [
+     105984.681,
+     2673549.041
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     564112.01,
+     -1121386.299
+    ],
+    [
+     557274.289,
+     -1046171.364
+    ],
+    [
+     516247.961,
+     -919673.519
+    ],
+    [
+     328210.624,
+     -782919.093
+    ],
+    [
+     -341886.067,
+     -844458.585
+    ],
+    [
+     -632489.223,
+     -923092.38
+    ],
+    [
+     -745311.625,
+     -1042752.503
+    ],
+    [
+     -475221.633,
+     -1124805.159
+    ],
+    [
+     71796.074,
+     -1169250.348
+    ],
+    [
+     564112.01,
+     -1121386.299
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    [
+     731636.183,
+     -1524811.857
+    ],
+    [
+     837620.863,
+     -1432502.619
+    ],
+    [
+     909416.937,
+     -1306004.775
+    ],
+    [
+     919673.519,
+     -1196601.233
+    ],
+    [
+     1076941.11,
+     -1063265.667
+    ],
+    [
+     964118.708,
+     -1053009.085
+    ],
+    [
+     666677.83,
+     -1155574.905
+    ],
+    [
+     683772.133,
+     -1275235.029
+    ],
+    [
+     659840.109,
+     -1391476.291
+    ],
+    [
+     598300.617,
+     -1487204.39
+    ],
+    [
+     717960.74,
+     -1528230.718
+    ]
+   ],
+   "fill": "#21557a"
+  },
+  {
+   "t": "text",
+   "at": [
+    1507717.554,
+    -1152156.045
+   ],
+   "s": "PARLIAMENT HILL",
+   "size": 85471.51666486164
+  },
+  {
+   "t": "text",
+   "at": [
+    211969.361,
+    1442759.201
+   ],
+   "s": "HUDSON BAY",
+   "size": 102565.81999783397
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -478640.49332322524
+   ],
+   "size": [
+    1435921.4799696757,
+    136754.42666377863
+   ],
+   "h": 13675.442666377863,
+   "fill": "@board",
+   "stroke": "#e8c23a"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -683772.1333188931
+   ],
+   "s": "ELECTION DESK",
+   "size": 85471.51666486164
+  }
+ ],
+ "intercom": {
+  "show": "ELECTION CAN",
+  "ports": {
+   "1": [
+    "DIR",
+    "Director"
+   ],
+   "2": [
+    "PRD",
+    "Producer"
+   ],
+   "3": [
+    "TD",
+    "Technical Director"
+   ],
+   "4": [
+    "A1",
+    "Audio"
+   ],
+   "5": [
+    "RMT1",
+    "Remote 1"
+   ],
+   "6": [
+    "RMT2",
+    "Remote 2"
+   ],
+   "7": [
+    "RMT3",
+    "Remote 3"
+   ],
+   "8": [
+    "RMT4",
+    "Remote 4"
+   ],
+   "9": [
+    "RMT5",
+    "Remote 5"
+   ],
+   "10": [
+    "RMT6",
+    "Remote 6"
+   ],
+   "11": [
+    "RMT7",
+    "Remote 7"
+   ],
+   "12": [
+    "RMT8",
+    "Remote 8"
+   ],
+   "13": [
+    "DEC",
+    "Decision Desk"
+   ],
+   "14": [
+    "DATA",
+    "Results Data"
+   ],
+   "15": [
+    "MAP",
+    "Map Wall"
+   ],
+   "16": [
+    "RSCH",
+    "Research"
+   ],
+   "17": [
+    "BOOK",
+    "Bookings"
+   ],
+   "18": [
+    "GFX",
+    "Graphics"
+   ],
+   "19": [
+    "PROM",
+    "Prompter"
+   ],
+   "20": [
+    "MCR",
+    "Master Control"
+   ],
+   "21": [
+    "TX",
+    "Transmission"
+   ],
+   "22": [
+    "A2",
+    "Audio Assist"
+   ],
+   "23": [
+    "FM",
+    "Floor Manager"
+   ],
+   "24": [
+    "SOC",
+    "Social"
+   ],
+   "25": [
+    "ANCH",
+    "Anchor"
+   ],
+   "26": [
+    "AN1",
+    "Analyst 1"
+   ],
+   "27": [
+    "AN2",
+    "Analyst 2"
+   ],
+   "28": [
+    "PAN1",
+    "Panel 1"
+   ],
+   "29": [
+    "PAN2",
+    "Panel 2"
+   ],
+   "30": [
+    "RPT1",
+    "Reporter 1"
+   ],
+   "31": [
+    "RPT2",
+    "Reporter 2"
+   ],
+   "32": [
+    "MAPT",
+    "Map Talent"
+   ]
+  },
+  "keys": {
+   "DIR": [
+    "PRD",
+    "TD",
+    "A1",
+    "RMT1",
+    "RMT2",
+    "RMT3",
+    "RMT4",
+    "RMT5",
+    "RMT6",
+    "RMT7",
+    "RMT8",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH",
+    "ANCH",
+    "AN1",
+    "AN2",
+    "PAN1"
+   ],
+   "PRD": [
+    "DIR",
+    "TD",
+    "A1",
+    "ANCH",
+    "AN1",
+    "AN2",
+    "PAN1",
+    "PAN2",
+    "RPT1",
+    "RPT2",
+    "MAPT",
+    "DEC",
+    "DATA"
+   ],
+   "TD": [
+    "DIR",
+    "PRD",
+    "A1",
+    "RMT1",
+    "RMT2",
+    "RMT3",
+    "RMT4",
+    "RMT5",
+    "RMT6",
+    "RMT7",
+    "RMT8"
+   ],
+   "A1": [
+    "DIR",
+    "PRD",
+    "TD",
+    "ANCH",
+    "AN1",
+    "AN2",
+    "PAN1",
+    "PAN2",
+    "RPT1",
+    "RPT2",
+    "MAPT",
+    "DEC",
+    "DATA"
+   ],
+   "RMT1": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT2": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT3": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT4": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT5": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT6": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT7": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "RMT8": [
+    "DIR",
+    "TD",
+    "DEC"
+   ],
+   "DEC": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DATA",
+    "MAP",
+    "RSCH",
+    "BOOK"
+   ],
+   "DATA": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "MAP",
+    "RSCH",
+    "BOOK"
+   ],
+   "MAP": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "RSCH",
+    "BOOK"
+   ],
+   "RSCH": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "BOOK"
+   ],
+   "BOOK": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "GFX": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "PROM": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "MCR": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "TX": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "A2": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "FM": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ],
+   "SOC": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "DEC",
+    "DATA",
+    "MAP",
+    "RSCH"
+   ]
+  }
+ }
+}

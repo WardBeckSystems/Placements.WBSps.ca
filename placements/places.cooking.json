@@ -1,0 +1,834 @@
+{
+ "key": "cooking",
+ "name": "COOKING",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a cooking competition on a stainless-steel soundstage: range hoods, sizzle and knives, a lav on every cook into the automixer, booms roaming the aisles, judges walking with IFB; the listener at the judges' table",
+ "half": [
+  28,
+  28
+ ],
+ "room": [
+  0.35,
+  0.6
+ ],
+ "near": 0,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "COOK 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": 0.6
+  },
+  {
+   "ch": 2,
+   "name": "COOK 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.2,
+   "y": 0.6
+  },
+  {
+   "ch": 3,
+   "name": "COOK 3",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.2,
+   "y": 0.6
+  },
+  {
+   "ch": 4,
+   "name": "COOK 4",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": 0.6
+  },
+  {
+   "ch": 5,
+   "name": "COOK 5",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": 0.2
+  },
+  {
+   "ch": 6,
+   "name": "COOK 6",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.2,
+   "y": 0.2
+  },
+  {
+   "ch": 7,
+   "name": "COOK 7",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.2,
+   "y": 0.2
+  },
+  {
+   "ch": 8,
+   "name": "COOK 8",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": 0.2
+  },
+  {
+   "ch": 9,
+   "name": "BENCH 1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.4,
+   "y": 0.42
+  },
+  {
+   "ch": 10,
+   "name": "BENCH 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.4,
+   "y": 0.42
+  },
+  {
+   "ch": 11,
+   "name": "JUDGE 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.15,
+   "y": -0.45
+  },
+  {
+   "ch": 12,
+   "name": "JUDGE 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.15,
+   "y": -0.45
+  },
+  {
+   "ch": 13,
+   "name": "BOOM 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.4,
+   "y": 0
+  },
+  {
+   "ch": 14,
+   "name": "BOOM 2",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.4,
+   "y": 0
+  },
+  {
+   "ch": 15,
+   "name": "PANTRY",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.85,
+   "y": -0.3
+  },
+  {
+   "ch": 16,
+   "name": "HOST",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0,
+   "y": -0.2
+  },
+  {
+   "ch": 17,
+   "name": "COOK 9",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": 0.02,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 18,
+   "name": "COOK 10",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.2,
+   "y": 0.02,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 19,
+   "name": "COOK 11",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.2,
+   "y": 0.02,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 20,
+   "name": "COOK 12",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": 0.02,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 21,
+   "name": "COOK 13",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.6,
+   "y": -0.13,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 22,
+   "name": "COOK 14",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.2,
+   "y": -0.13,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 23,
+   "name": "COOK 15",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.2,
+   "y": -0.13,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 24,
+   "name": "COOK 16",
+   "role": "Contestant",
+   "at": "FIELD OF PLAY",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.6,
+   "y": -0.13,
+   "to": "CONSOLE"
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    57.39999999999999,
+    57.39999999999999
+   ],
+   "fill": "#2c2f34"
+  },
+  {
+   "t": "box",
+   "at": [
+    -16.8,
+    19.04
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.6000000000000005,
+    19.04
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.6000000000000005,
+    19.04
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    16.8,
+    19.04
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -16.8,
+    7.840000000000001
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.6000000000000005,
+    7.840000000000001
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    5.6000000000000005,
+    7.840000000000001
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    16.8,
+    7.840000000000001
+   ],
+   "size": [
+    8.4,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#c9ced4",
+   "top": "#dfe3e7",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -16.8,
+    22.959999999999997
+   ],
+   "size": [
+    8.4,
+    1.4000000000000001
+   ],
+   "h": 2.6,
+   "fill": "#9aa0a8",
+   "stroke": "@edge",
+   "y": 1.6
+  },
+  {
+   "t": "box",
+   "at": [
+    -5.6000000000000005,
+    22.959999999999997
+   ],
+   "size": [
+    8.4,
+    1.4000000000000001
+   ],
+   "h": 2.6,
+   "fill": "#9aa0a8",
+   "stroke": "@edge",
+   "y": 1.6
+  },
+  {
+   "t": "box",
+   "at": [
+    5.6000000000000005,
+    22.959999999999997
+   ],
+   "size": [
+    8.4,
+    1.4000000000000001
+   ],
+   "h": 2.6,
+   "fill": "#9aa0a8",
+   "stroke": "@edge",
+   "y": 1.6
+  },
+  {
+   "t": "box",
+   "at": [
+    16.8,
+    22.959999999999997
+   ],
+   "size": [
+    8.4,
+    1.4000000000000001
+   ],
+   "h": 2.6,
+   "fill": "#9aa0a8",
+   "stroke": "@edge",
+   "y": 1.6
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -15.400000000000002
+   ],
+   "size": [
+    14,
+    2.24
+   ],
+   "h": 0.9,
+   "fill": "#5a3a22",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    23.8,
+    -8.4
+   ],
+   "size": [
+    3.36,
+    11.200000000000001
+   ],
+   "h": 2.4,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -19.040000000000003
+   ],
+   "s": "JUDGES",
+   "size": 1.4
+  },
+  {
+   "t": "text",
+   "at": [
+    23.8,
+    -15.400000000000002
+   ],
+   "s": "PANTRY",
+   "size": 1.4
+  }
+ ],
+ "intercom": {
+  "show": "COOKING",
+  "ports": {
+   "1": [
+    "DIR",
+    "Director"
+   ],
+   "2": [
+    "PRD",
+    "Producer"
+   ],
+   "3": [
+    "TD",
+    "Technical Director"
+   ],
+   "4": [
+    "A1",
+    "Audio"
+   ],
+   "5": [
+    "CAM1",
+    "Camera 1"
+   ],
+   "6": [
+    "CAM2",
+    "Camera 2"
+   ],
+   "7": [
+    "CAM3",
+    "Camera 3"
+   ],
+   "8": [
+    "CAM4",
+    "Camera 4"
+   ],
+   "9": [
+    "CAM5",
+    "Camera 5"
+   ],
+   "10": [
+    "CAM6",
+    "Camera 6"
+   ],
+   "11": [
+    "CAM7",
+    "Camera 7"
+   ],
+   "12": [
+    "CAM8",
+    "Camera 8"
+   ],
+   "13": [
+    "STRY",
+    "Story Producer"
+   ],
+   "14": [
+    "BM1",
+    "Boom 1"
+   ],
+   "15": [
+    "BM2",
+    "Boom 2"
+   ],
+   "16": [
+    "ISO",
+    "ISO Recording"
+   ],
+   "17": [
+    "CULI",
+    "Culinary"
+   ],
+   "18": [
+    "PNTY",
+    "Pantry"
+   ],
+   "19": [
+    "TIME",
+    "Clock"
+   ],
+   "20": [
+    "A2",
+    "Audio Assist"
+   ],
+   "21": [
+    "RF",
+    "RF"
+   ],
+   "22": [
+    "FM",
+    "Floor Manager"
+   ],
+   "23": [
+    "MED",
+    "First Aid"
+   ],
+   "24": [
+    "SAFE",
+    "Safety"
+   ],
+   "25": [
+    "HOST",
+    "Host"
+   ],
+   "26": [
+    "JDG1",
+    "Judge 1"
+   ],
+   "27": [
+    "JDG2",
+    "Judge 2"
+   ],
+   "28": [
+    "JDG3",
+    "Judge 3"
+   ],
+   "29": [
+    "GST",
+    "Guest Judge"
+   ],
+   "30": [
+    "TAL6",
+    "Talent 6"
+   ],
+   "31": [
+    "TAL7",
+    "Talent 7"
+   ],
+   "32": [
+    "TAL8",
+    "Talent 8"
+   ]
+  },
+  "keys": {
+   "DIR": [
+    "PRD",
+    "TD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO",
+    "HOST",
+    "JDG1",
+    "JDG2",
+    "JDG3"
+   ],
+   "PRD": [
+    "DIR",
+    "TD",
+    "A1",
+    "HOST",
+    "JDG1",
+    "JDG2",
+    "JDG3",
+    "GST",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "STRY",
+    "BM1"
+   ],
+   "TD": [
+    "DIR",
+    "PRD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8"
+   ],
+   "A1": [
+    "DIR",
+    "PRD",
+    "TD",
+    "HOST",
+    "JDG1",
+    "JDG2",
+    "JDG3",
+    "GST",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "STRY",
+    "BM1"
+   ],
+   "CAM1": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM2": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM3": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM4": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM5": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM6": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM7": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "CAM8": [
+    "DIR",
+    "TD",
+    "STRY"
+   ],
+   "STRY": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "BM1",
+    "BM2",
+    "ISO",
+    "CULI"
+   ],
+   "BM1": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM2",
+    "ISO",
+    "CULI"
+   ],
+   "BM2": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "ISO",
+    "CULI"
+   ],
+   "ISO": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "CULI"
+   ],
+   "CULI": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "PNTY": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "TIME": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "A2": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "RF": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "FM": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "MED": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ],
+   "SAFE": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "STRY",
+    "BM1",
+    "BM2",
+    "ISO"
+   ]
+  }
+ }
+}

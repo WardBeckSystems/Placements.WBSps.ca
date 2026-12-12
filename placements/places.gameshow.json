@@ -1,0 +1,664 @@
+{
+ "key": "gameshow",
+ "name": "GAME SHOW",
+ "rack": "places",
+ "col": "BROADCAST",
+ "what": "a game show: the host on a handheld, three contestant podiums on goosenecks with backup lavs, an audience on bleachers, the wheel's clapper, buzzers and stings fired from the sampler, the zone mix-minus keeping the PA off the podiums; the listener at the host's mark",
+ "half": [
+  16,
+  16
+ ],
+ "room": [
+  0.2,
+  0.45
+ ],
+ "near": 0,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "HOST",
+   "mic": "Vocal dynamic",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ch": 2,
+   "name": "POD 1",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.45,
+   "y": 0.45
+  },
+  {
+   "ch": 3,
+   "name": "POD 2",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.52
+  },
+  {
+   "ch": 4,
+   "name": "POD 3",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.45,
+   "y": 0.45
+  },
+  {
+   "ch": 5,
+   "name": "LAV 1",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.52,
+   "y": 0.38
+  },
+  {
+   "ch": 6,
+   "name": "LAV 2",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": -0.07,
+   "y": 0.6
+  },
+  {
+   "ch": 7,
+   "name": "LAV 3",
+   "mic": "Radio lavalier",
+   "pattern": "omni",
+   "x": 0.52,
+   "y": 0.38
+  },
+  {
+   "ch": 8,
+   "name": "AUD L",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.5,
+   "y": -0.55
+  },
+  {
+   "ch": 9,
+   "name": "AUD C",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.65
+  },
+  {
+   "ch": 10,
+   "name": "AUD R",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.5,
+   "y": -0.55
+  },
+  {
+   "ch": 11,
+   "name": "WHEEL",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.4,
+   "y": 0.05
+  },
+  {
+   "ch": 12,
+   "name": "BUZZERS",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.75,
+   "y": 0.2
+  },
+  {
+   "ch": 13,
+   "name": "STINGS",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": -0.75,
+   "y": 0
+  },
+  {
+   "ch": 14,
+   "name": "ANNOUNCE",
+   "mic": "Large-diaphragm condenser",
+   "pattern": "cardioid",
+   "x": 0.8,
+   "y": 0.3
+  },
+  {
+   "ch": 15,
+   "name": "BOARD",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.85
+  },
+  {
+   "ch": 16,
+   "name": "JUDGE",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.8,
+   "y": -0.2
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    32.8,
+    32.8
+   ],
+   "fill": "#1b1f3a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    1.6
+   ],
+   "r": 11.2,
+   "rz": 9.6,
+   "fill": "#2a2f6a",
+   "stroke": "#e8c23a"
+  },
+  {
+   "t": "box",
+   "at": [
+    -7.2,
+    8
+   ],
+   "size": [
+    2.56,
+    1.28
+   ],
+   "h": 1.1,
+   "fill": "#c8362e",
+   "top": "#e8c23a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    9.12
+   ],
+   "size": [
+    2.56,
+    1.28
+   ],
+   "h": 1.1,
+   "fill": "#c8362e",
+   "top": "#e8c23a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    7.2,
+    8
+   ],
+   "size": [
+    2.56,
+    1.28
+   ],
+   "h": 1.1,
+   "fill": "#c8362e",
+   "top": "#e8c23a",
+   "stroke": "@edge"
+  },
+  {
+   "t": "circle",
+   "at": [
+    6.4,
+    1.92
+   ],
+   "r": 1.92,
+   "fill": "#e8862a",
+   "stroke": "#f4f4f4",
+   "y": 0.9
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -9.6,
+     14.4
+    ],
+    [
+     9.6,
+     14.4
+    ]
+   ],
+   "h": 4,
+   "fill": "#24306e",
+   "stroke": "#e8c23a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -9.6
+   ],
+   "size": [
+    20.8,
+    1.6
+   ],
+   "h": 0.4,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -11.2
+   ],
+   "size": [
+    20.8,
+    1.6
+   ],
+   "h": 0.8,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -12.8
+   ],
+   "size": [
+    20.8,
+    1.6
+   ],
+   "h": 1.2000000000000002,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    15.2
+   ],
+   "s": "GAME BOARD",
+   "size": 1,
+   "y": 4.2
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -15.2
+   ],
+   "s": "AUDIENCE",
+   "size": 1
+  }
+ ],
+ "intercom": {
+  "show": "GAME SHOW",
+  "ports": {
+   "1": [
+    "DIR",
+    "Director"
+   ],
+   "2": [
+    "PRD",
+    "Producer"
+   ],
+   "3": [
+    "TD",
+    "Technical Director"
+   ],
+   "4": [
+    "A1",
+    "Audio"
+   ],
+   "5": [
+    "CAM1",
+    "Camera 1"
+   ],
+   "6": [
+    "CAM2",
+    "Camera 2"
+   ],
+   "7": [
+    "CAM3",
+    "Camera 3"
+   ],
+   "8": [
+    "CAM4",
+    "Camera 4"
+   ],
+   "9": [
+    "CAM5",
+    "Camera 5"
+   ],
+   "10": [
+    "CAM6",
+    "Camera 6"
+   ],
+   "11": [
+    "CAM7",
+    "Camera 7"
+   ],
+   "12": [
+    "CAM8",
+    "Camera 8"
+   ],
+   "13": [
+    "S&P",
+    "Standards Judge"
+   ],
+   "14": [
+    "SFX",
+    "SFX Sampler"
+   ],
+   "15": [
+    "SCOR",
+    "Scoring"
+   ],
+   "16": [
+    "BRD",
+    "Game Board"
+   ],
+   "17": [
+    "WRNG",
+    "Warm-up"
+   ],
+   "18": [
+    "AUD",
+    "Audience"
+   ],
+   "19": [
+    "CONT",
+    "Contestant Coord"
+   ],
+   "20": [
+    "A2",
+    "Audio Assist"
+   ],
+   "21": [
+    "RF",
+    "RF"
+   ],
+   "22": [
+    "FM",
+    "Floor Manager"
+   ],
+   "23": [
+    "PA",
+    "PA Mix"
+   ],
+   "24": [
+    "GFX",
+    "Graphics"
+   ],
+   "25": [
+    "HOST",
+    "Host"
+   ],
+   "26": [
+    "ANN",
+    "Announcer"
+   ],
+   "27": [
+    "MOD",
+    "Model"
+   ],
+   "28": [
+    "CO",
+    "Co-host"
+   ],
+   "29": [
+    "TAL5",
+    "Talent 5"
+   ],
+   "30": [
+    "TAL6",
+    "Talent 6"
+   ],
+   "31": [
+    "TAL7",
+    "Talent 7"
+   ],
+   "32": [
+    "TAL8",
+    "Talent 8"
+   ]
+  },
+  "keys": {
+   "DIR": [
+    "PRD",
+    "TD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD",
+    "HOST",
+    "ANN",
+    "MOD",
+    "CO"
+   ],
+   "PRD": [
+    "DIR",
+    "TD",
+    "A1",
+    "HOST",
+    "ANN",
+    "MOD",
+    "CO",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "S&P",
+    "SFX"
+   ],
+   "TD": [
+    "DIR",
+    "PRD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8"
+   ],
+   "A1": [
+    "DIR",
+    "PRD",
+    "TD",
+    "HOST",
+    "ANN",
+    "MOD",
+    "CO",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "S&P",
+    "SFX"
+   ],
+   "CAM1": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM2": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM3": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM4": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM5": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM6": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM7": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "CAM8": [
+    "DIR",
+    "TD",
+    "S&P"
+   ],
+   "S&P": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "SFX",
+    "SCOR",
+    "BRD",
+    "WRNG"
+   ],
+   "SFX": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SCOR",
+    "BRD",
+    "WRNG"
+   ],
+   "SCOR": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "BRD",
+    "WRNG"
+   ],
+   "BRD": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "WRNG"
+   ],
+   "WRNG": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "AUD": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "CONT": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "A2": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "RF": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "FM": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "PA": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ],
+   "GFX": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "S&P",
+    "SFX",
+    "SCOR",
+    "BRD"
+   ]
+  }
+ }
+}

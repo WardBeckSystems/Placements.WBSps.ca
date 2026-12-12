@@ -1,0 +1,787 @@
+{
+ "key": "powerboat",
+ "name": "POWERBOAT",
+ "rack": "sports",
+ "col": "MOTORSPORT",
+ "what": "offshore and circuit powerboats: quad engines and hull slap, sealed shotguns on the turn buoys, hydrophones for the props, the chase boat; the listener on the start pontoon",
+ "half": [
+  800,
+  800
+ ],
+ "near": 20,
+ "late": false,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "BUOY 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": -0.35
+  },
+  {
+   "ch": 2,
+   "name": "HYDRO 1",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.43,
+   "y": -0.283
+  },
+  {
+   "ch": 3,
+   "name": "BUOY 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.745,
+   "y": -0.1
+  },
+  {
+   "ch": 4,
+   "name": "BUOY 4",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.86,
+   "y": 0.15
+  },
+  {
+   "ch": 5,
+   "name": "HYDRO 2",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": 0.745,
+   "y": 0.4
+  },
+  {
+   "ch": 6,
+   "name": "BUOY 6",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.43,
+   "y": 0.583
+  },
+  {
+   "ch": 7,
+   "name": "BUOY 7",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0,
+   "y": 0.65
+  },
+  {
+   "ch": 8,
+   "name": "HYDRO 3",
+   "mic": "Hydrophone",
+   "pattern": "omni",
+   "x": -0.43,
+   "y": 0.583
+  },
+  {
+   "ch": 9,
+   "name": "BUOY 9",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.745,
+   "y": 0.4
+  },
+  {
+   "ch": 10,
+   "name": "BUOY 10",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.86,
+   "y": 0.15
+  },
+  {
+   "ch": 11,
+   "name": "BUOY 11",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.745,
+   "y": -0.1
+  },
+  {
+   "ch": 12,
+   "name": "START",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.43,
+   "y": -0.283
+  },
+  {
+   "ch": 13,
+   "name": "PONTOON",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.32,
+   "y": -0.25
+  },
+  {
+   "ch": 14,
+   "name": "CRANES",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.32,
+   "y": -0.25
+  },
+  {
+   "ch": 15,
+   "name": "SHORE",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.15
+  },
+  {
+   "ch": 16,
+   "name": "CHASE",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.5,
+   "y": 0.8
+  },
+  {
+   "ch": 17,
+   "name": "HOST",
+   "role": "Host",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": -0.06,
+   "y": -0.85,
+   "to": "CONSOLE",
+   "box": "M7886 1"
+  },
+  {
+   "ch": 18,
+   "name": "COMMENT",
+   "role": "Commentator",
+   "at": "ANNOUNCER BOOTH",
+   "mic": "Commentary headset",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": -0.85,
+   "to": "CONSOLE",
+   "box": "M7886 2"
+  },
+  {
+   "ch": 19,
+   "name": "PIT 1",
+   "role": "Pit reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": -0.3,
+   "y": -0.55,
+   "to": "CONSOLE",
+   "box": "M7886 3"
+  },
+  {
+   "ch": 20,
+   "name": "PIT 2",
+   "role": "Pit reporter",
+   "at": "FIELD LEVEL",
+   "mic": "Handheld reporter",
+   "pattern": "omni",
+   "x": 0.3,
+   "y": -0.55,
+   "to": "CONSOLE",
+   "box": "M7886 4"
+  },
+  {
+   "ch": 21,
+   "name": "BOAT 1",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.34,
+   "y": -0.162,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 22,
+   "name": "BOAT 2",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.68,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 23,
+   "name": "BOAT 3",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.34,
+   "y": 0.462,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 24,
+   "name": "BOAT 4",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.34,
+   "y": 0.462,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 25,
+   "name": "BOAT 5",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.68,
+   "y": 0.15,
+   "to": "CONSOLE"
+  },
+  {
+   "ch": 26,
+   "name": "BOAT 6",
+   "role": "Driver, team radio",
+   "at": "FIELD OF PLAY",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.34,
+   "y": -0.162,
+   "to": "CONSOLE"
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    1639.9999999999998,
+    1639.9999999999998
+   ],
+   "fill": "#2f6f9f"
+  },
+  {
+   "t": "circle",
+   "at": [
+    576,
+    120
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    498.831,
+    280
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    288,
+    397.128
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    440
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -288,
+    397.128
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -498.831,
+    280
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -576,
+    120
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -498.831,
+    -40
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    -288,
+    -157.128
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    0,
+    -200
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    288,
+    -157.128
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "circle",
+   "at": [
+    498.831,
+    -40
+   ],
+   "r": 9.6,
+   "fill": "#e8862a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -400
+   ],
+   "size": [
+    960,
+    48
+   ],
+   "h": 10,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    120
+   ],
+   "s": "COURSE",
+   "size": 32,
+   "fill": "#f4f4f4"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -736
+   ],
+   "size": [
+    64,
+    24
+   ],
+   "h": 1.1,
+   "fill": "@seat",
+   "stroke": "@edge",
+   "booth": true
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -768
+   ],
+   "s": "ANNOUNCER BOOTH",
+   "size": 9.6,
+   "booth": true
+  }
+ ],
+ "intercom": {
+  "show": "POWERBOAT",
+  "ports": {
+   "1": [
+    "DIR",
+    "Director"
+   ],
+   "2": [
+    "PRD",
+    "Producer"
+   ],
+   "3": [
+    "TD",
+    "Technical Director"
+   ],
+   "4": [
+    "A1",
+    "Audio"
+   ],
+   "5": [
+    "CAM1",
+    "Camera 1"
+   ],
+   "6": [
+    "CAM2",
+    "Camera 2"
+   ],
+   "7": [
+    "CAM3",
+    "Camera 3"
+   ],
+   "8": [
+    "CAM4",
+    "Camera 4"
+   ],
+   "9": [
+    "CAM5",
+    "Camera 5"
+   ],
+   "10": [
+    "CAM6",
+    "Camera 6"
+   ],
+   "11": [
+    "CAM7",
+    "Camera 7"
+   ],
+   "12": [
+    "CAM8",
+    "Camera 8"
+   ],
+   "13": [
+    "RACE",
+    "Race Control"
+   ],
+   "14": [
+    "PIT",
+    "Pit Lane Producer"
+   ],
+   "15": [
+    "SPOT",
+    "Spotters"
+   ],
+   "16": [
+    "TRAD",
+    "Team Radio"
+   ],
+   "17": [
+    "ONB",
+    "On-board Cameras"
+   ],
+   "18": [
+    "HELI",
+    "Helicopter Relay"
+   ],
+   "19": [
+    "TIME",
+    "Timing"
+   ],
+   "20": [
+    "RPL",
+    "Replay"
+   ],
+   "21": [
+    "GFX",
+    "Graphics"
+   ],
+   "22": [
+    "A2",
+    "Audio Assist"
+   ],
+   "23": [
+    "RF",
+    "RF"
+   ],
+   "24": [
+    "PA",
+    "PA Announcer"
+   ],
+   "25": [
+    "PBP",
+    "Play-by-play"
+   ],
+   "26": [
+    "CLR",
+    "Colour"
+   ],
+   "27": [
+    "PIT1",
+    "Pit Reporter 1"
+   ],
+   "28": [
+    "PIT2",
+    "Pit Reporter 2"
+   ],
+   "29": [
+    "HOST",
+    "Studio Host"
+   ],
+   "30": [
+    "ANL",
+    "Analyst"
+   ],
+   "31": [
+    "TECH",
+    "Technical Analyst"
+   ],
+   "32": [
+    "DRV",
+    "Driver Interview"
+   ]
+  },
+  "keys": {
+   "DIR": [
+    "PRD",
+    "TD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD",
+    "PBP",
+    "CLR",
+    "PIT1",
+    "PIT2"
+   ],
+   "PRD": [
+    "DIR",
+    "TD",
+    "A1",
+    "PBP",
+    "CLR",
+    "PIT1",
+    "PIT2",
+    "HOST",
+    "ANL",
+    "TECH",
+    "DRV",
+    "RACE",
+    "PIT"
+   ],
+   "TD": [
+    "DIR",
+    "PRD",
+    "A1",
+    "CAM1",
+    "CAM2",
+    "CAM3",
+    "CAM4",
+    "CAM5",
+    "CAM6",
+    "CAM7",
+    "CAM8"
+   ],
+   "A1": [
+    "DIR",
+    "PRD",
+    "TD",
+    "PBP",
+    "CLR",
+    "PIT1",
+    "PIT2",
+    "HOST",
+    "ANL",
+    "TECH",
+    "DRV",
+    "RACE",
+    "PIT"
+   ],
+   "CAM1": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM2": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM3": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM4": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM5": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM6": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM7": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "CAM8": [
+    "DIR",
+    "TD",
+    "RACE"
+   ],
+   "RACE": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "PIT",
+    "SPOT",
+    "TRAD",
+    "ONB"
+   ],
+   "PIT": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "SPOT",
+    "TRAD",
+    "ONB"
+   ],
+   "SPOT": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "TRAD",
+    "ONB"
+   ],
+   "TRAD": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "ONB"
+   ],
+   "ONB": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "HELI": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "TIME": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "RPL": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "GFX": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "A2": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "RF": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ],
+   "PA": [
+    "DIR",
+    "PRD",
+    "TD",
+    "A1",
+    "RACE",
+    "PIT",
+    "SPOT",
+    "TRAD"
+   ]
+  }
+ }
+}
