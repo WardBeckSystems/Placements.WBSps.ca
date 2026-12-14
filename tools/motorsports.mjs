@@ -5,7 +5,7 @@
  * comprehensive sports list", "explain the audio for each", "add each of these accordingly"): one placement a
  * motorsport, its patch list from how it is mic'd.
  *
- * Function: writes placements/sports.<key>.json for every motorsport below and puts MOTORSPORT and their keys in
+ * Function: writes Places/<KEY>/sports.<key>.json for every motorsport below and puts MOTORSPORT and their keys in
  *           index.json. A field is a track topology (a road circuit, a street circuit, an oval, a stage, a drag strip,
  *           a water course, a stadium of dirt) drawn in metres, its sixteen marks on that track, then the talent and the
  *           competitors (FIELD OF PLAY: each car, bike or boat's team radio, rally's driver and co-driver intercom).
@@ -22,7 +22,7 @@
  *   dirt      MOTOCROSS, SUPERCROSS: parabolics following riders, the whoops and the triple, the start gate
  *
  * Reads:   nothing (the fields are here)
- * Writes:  placements/sports.<key>.json, index.json (sports.columns, sports.order)
+ * Writes:  Places/<KEY>/sports.<key>.json, index.json (sports.columns, sports.order)
  * Status:  in use; then run tools/intercom-shows.mjs (their MOTORSPORT shows) and the XTM's tools/check-places.mjs
  * Rerun:   when a motorsport is added or its patch changes
  * Needs:   node 18+
@@ -30,7 +30,7 @@
  * Related: tools/intercom-shows.mjs (the MOTORSPORT show: race control, pit lane, spotters, team radio, helicopter)
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const DRY = process.argv.includes('--dry-run');
 const r3 = (v) => Math.round(v * 1000) / 1000;
@@ -239,8 +239,9 @@ for (const [key, name, topo, half, what, look, sixteen, who, n, role] of SPORTS)
   if (!DRY) {
     // keep a show written before (intercom-shows.mjs writes it as the last field)
     let keep;
-    try { keep = JSON.parse(readFileSync(`placements/sports.${key}.json`, 'utf8')).intercom; } catch { /* new */ }
-    writeFileSync(`placements/sports.${key}.json`, JSON.stringify(keep ? { ...d, intercom: keep } : d, null, 1) + '\n');
+    try { keep = JSON.parse(readFileSync(`Places/${key.toUpperCase()}/sports.${key}.json`, 'utf8')).intercom; } catch { /* new */ }
+    mkdirSync(`Places/${key.toUpperCase()}`, { recursive: true });
+    writeFileSync(`Places/${key.toUpperCase()}/sports.${key}.json`, JSON.stringify(keep ? { ...d, intercom: keep } : d, null, 1) + '\n');
   }
 }
 const ix = JSON.parse(readFileSync('index.json', 'utf8'));

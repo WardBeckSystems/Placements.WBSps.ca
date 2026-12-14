@@ -1,7 +1,7 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
  * The placements' online browser and editor (user, 2026-12-09: "a tool in here that is an online editor and browser
- * of these"). The repo's own Pages site: every placement file (placements/*.json, in index.json's order), its floor drawn
+ * of these"). The repo's own Pages site: every placement file (Places/<KEY>/*.json, in index.json's order), its floor drawn
  * from above in metres, its patch list beside it.
  *
  *   browse   the racks across the top, the columns down the left, a search over names and channels (#<file> in the URL)
@@ -39,7 +39,7 @@ async function load() {
   const names = [...index.sports.order.map((k) => `sports.${k}.json`), ...index.places.order.map((k) => `places.${k}.json`), ...index.venues.map((k) => `venue.${k}.json`)];
   status(`loading ${names.length} …`);
   await Promise.all(names.map(async (n) => {
-    const t = await (await fetch(`placements/${n}`, { cache: 'no-store' })).text();
+    const t = await (await fetch(`Places/${n.split('.')[1].toUpperCase()}/${n}`, { cache: 'no-store' })).text();
     const draft = localStorage.getItem(draftKey(n));
     files.set(n, { d: JSON.parse(draft ?? t), orig: t });
   }));
@@ -269,7 +269,7 @@ $('#commit').onclick = async () => {
   }
   const msg = prompt('What changed?', `${cur}: edited in the placements editor`);
   if (!msg) return;
-  const api = `https://api.github.com/repos/${REPO}/contents/placements/${cur}`, h = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
+  const api = `https://api.github.com/repos/${REPO}/contents/Places/${cur.split('.')[1].toUpperCase()}/${cur}`, h = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
   status('committing …');
   try {
     const now = await fetch(`${api}?ref=main`, { headers: h, cache: 'no-store' });

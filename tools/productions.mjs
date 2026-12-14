@@ -5,7 +5,7 @@
  * game show "add these"; "add election night: city, use Toronto as the example, provincial use Ontario as a starting
  * point, then national, use Canada and all the major capitals").
  *
- * Function: writes placements/places.<key>.json and puts them in index.json:
+ * Function: writes Places/<KEY>/places.<key>.json and puts them in index.json:
  *   BROADCAST   RUNWAY (no mics on the models: catwalk-edge boundaries, the photo pit's shotguns, ISO music stems,
  *               the show caller), COOKING (a lav on every cook into an automixer, bench SFX, roaming booms, the
  *               judges), GAME SHOW (podium goosenecks with backup lavs, the audience arrays, the wheel's contact mic,
@@ -18,7 +18,7 @@
  * Hamilton and Iqaluit both fit one circle.
  *
  * Reads:   nothing (the places are here)
- * Writes:  placements/places.<key>.json, index.json (places.columns, places.order)
+ * Writes:  Places/<KEY>/places.<key>.json, index.json (places.columns, places.order)
  * Status:  in use; then tools/intercom-shows.mjs and the XTM's tools/check-places.mjs
  * Rerun:   when one of these changes
  * Needs:   node 18+
@@ -26,7 +26,7 @@
  * Related: tools/intercom-shows.mjs (ELECTION: the decision desk, results data, the map wall, eight remotes)
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const DRY = process.argv.includes('--dry-run');
 const r3 = (v) => Math.round(v * 1000) / 1000;
@@ -190,8 +190,8 @@ ix.places.order = ix.places.order.filter((k) => !keys.includes(k));
 ix.places.order.splice(ix.places.order.indexOf('obtruck') + 1, 0, ...keys);
 for (const f of files) {
   let keep;
-  try { keep = JSON.parse(readFileSync(`placements/places.${f.key}.json`, 'utf8')).intercom; } catch { /* new */ }
-  if (!DRY) writeFileSync(`placements/places.${f.key}.json`, JSON.stringify(keep ? { ...f, intercom: keep } : f, null, 1) + '\n');
+  try { keep = JSON.parse(readFileSync(`Places/${f.key.toUpperCase()}/places.${f.key}.json`, 'utf8')).intercom; } catch { /* new */ }
+  if (!DRY) mkdirSync(`Places/${f.key.toUpperCase()}`, { recursive: true }), writeFileSync(`Places/${f.key.toUpperCase()}/places.${f.key}.json`, JSON.stringify(keep ? { ...f, intercom: keep } : f, null, 1) + '\n');
 }
 if (!DRY) writeFileSync('index.json', JSON.stringify(ix, null, 1) + '\n');
 console.log(`${files.length} places${DRY ? ' (dry run)' : ''}: ${keys.join(' ')}`);

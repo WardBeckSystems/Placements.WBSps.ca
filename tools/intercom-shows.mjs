@@ -5,15 +5,15 @@
  * intercom show … the intercom simulator that is there to connect to the microcom should have shows … each show should
  * be one of these places. when a place is changed, the show should be loaded up"; a show is "names + routes").
  *
- * Function: writes `intercom` into each placements/*.json: the show for one MICROCOM production (64 ports):
+ * Function: writes `intercom` into each Places/<KEY>/*.json: the show for one MICROCOM production (64 ports):
  *   show   the production's name (the place's)
  *   ports  {"1" … "32": [mnemonic (4 letters), role]}: 1-24 the key panels (1 the lead who calls the show, 2-4 the
  *          leads beside them, 5-12 the crew out on the floor, 13-24 the rest), 25-32 the talent on IFB
  *   keys   {mnemonic: [mnemonic …]}: who each panel's keys talk and listen to, in key order
  * The XTM loads it into the MICROCOM production on screen when the place changes (COMS.WBSps.ca/web/show.ts).
  *
- * Reads:   placements/*.json (name, rack, col, key, patch)
- * Writes:  placements/*.json, its `intercom` (always the last field; the rest of the file is left as it is);
+ * Reads:   Places/<KEY>/<rack>.<key>.json (name, rack, col, key, patch)
+ * Writes:  Places/<KEY>/<rack>.<key>.json, its `intercom` (always the last field; the rest of the file is left as it is);
  *          shows/<view>.json for the sports with racks of their own (no placement file)
  * Status:  in use; edit a show by hand afterwards (a re-run writes it again from these templates: --keep to leave
  *          every file that has one)
@@ -30,7 +30,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = join(ROOT, 'placements');
+const DIR = join(ROOT, 'Places'); // a folder per placement: Places/<KEY>/<rack>.<key>.json
 const args = new Set(process.argv.slice(2));
 if (args.has('--help')) { console.log('node tools/intercom-shows.mjs [--dry-run] [--keep]'); process.exit(0); }
 
@@ -221,8 +221,9 @@ function showOf(f) {
 }
 
 let wrote = 0, kept = 0;
-for (const name of readdirSync(DIR).filter((n) => n.endsWith('.json')).sort()) {
-  const path = join(DIR, name);
+const FILES = readdirSync(DIR).filter((k) => !k.startsWith('PLACE.')).flatMap((k) => readdirSync(join(DIR, k)).filter((n) => /^(venue|sports|places)\..*\.json$/.test(n)));
+for (const name of FILES.sort()) {
+  const path = join(DIR, name.split('.')[1].toUpperCase(), name);
   let text = readFileSync(path, 'utf8');
   const d = JSON.parse(text);
   if (d.intercom && args.has('--keep')) { kept++; continue; }

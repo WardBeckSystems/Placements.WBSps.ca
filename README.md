@@ -4,7 +4,7 @@
 with every channel on it (drag a mark to move it), the patch list beside it, checked as you type. Edits stay in your browser
 until DOWNLOAD or COMMIT (to this repo, with your own GitHub token: Contents read/write here, kept in your browser only).
 
-Every XTM placement (the PLACEMENT drop-up) as one JSON file in `placements/`. Each file is the placement's patch list
+Every XTM placement (the PLACEMENT drop-up) as one JSON file in its own folder, `Places/<KEY>/`. Each file is the placement's patch list
 first, then what the rack draws:
 
 | field | what |
@@ -36,14 +36,14 @@ file here to change a placement's patch list.
 
 | File | Job |
 |---|---|
-| `placements/*.json` | Each placement in its own file (`venue.*`, `sports.*`, `places.*`): the patch list, then what the rack draws |
+| `Places/<KEY>/<rack>.<key>.json` | Each placement in its own folder (`venue.*`, `sports.*`, `places.*`): the patch list, then what the rack draws |
 | `index.json` | The columns of the drop-ups and their order |
 | `Places/PLACE.*.WBSps.ca` | The place repos (submodules): the racks of the STAGE, the venues (ARENA, STADIUM, STUDIO …), the sports with their own racks, and the SPORTS and PLACES pickers. The XTM imports them from here |
 | `shows/*.json` | The intercom shows of the sports that have racks of their own |
 | `index.html`, `editor/editor.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
 | `tools/intercom-shows.mjs` | Writes the `intercom` show into each placement |
-| `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS rack (`placements/sports.<key>.json`) and adds it to `index.json` |
-| `tools/productions.mjs` | Writes the production formats of PLACES (`placements/places.<key>.json`) and adds them to `index.json` |
+| `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS rack (`Places/<KEY>/sports.<key>.json`) and adds it to `index.json` |
+| `tools/productions.mjs` | Writes the production formats of PLACES (`Places/<KEY>/places.<key>.json`) and adds them to `index.json` |
 | `test/module-test.json` | The views, the models and the checks that `tools/module-test.mjs` of the XTM runs |
 
 Test procedure and link check: [TEST.md](TEST.md).
