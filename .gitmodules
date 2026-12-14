@@ -1,0 +1,48 @@
+[submodule "Places/PLACE.ARENA.WBSps.ca"]
+	path = Places/PLACE.ARENA.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.ARENA.WBSps.ca.git
+[submodule "Places/PLACE.BOBSLEIGH.WBSps.ca"]
+	path = Places/PLACE.BOBSLEIGH.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.BOBSLEIGH.WBSps.ca.git
+[submodule "Places/PLACE.BOXING.WBSps.ca"]
+	path = Places/PLACE.BOXING.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.BOXING.WBSps.ca.git
+[submodule "Places/PLACE.CONCERTHALL.WBSps.ca"]
+	path = Places/PLACE.CONCERTHALL.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.CONCERTHALL.WBSps.ca.git
+[submodule "Places/PLACE.GATHERING.WBSps.ca"]
+	path = Places/PLACE.GATHERING.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.GATHERING.WBSps.ca.git
+[submodule "Places/PLACE.HOCKEY.WBSps.ca"]
+	path = Places/PLACE.HOCKEY.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.HOCKEY.WBSps.ca.git
+[submodule "Places/PLACE.OPENFIELD.WBSps.ca"]
+	path = Places/PLACE.OPENFIELD.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.OPENFIELD.WBSps.ca.git
+[submodule "Places/PLACE.PINGPONG.WBSps.ca"]
+	path = Places/PLACE.PINGPONG.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.PINGPONG.WBSps.ca.git
+[submodule "Places/PLACE.PLACES.WBSps.ca"]
+	path = Places/PLACE.PLACES.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.PLACES.WBSps.ca.git
+[submodule "Places/PLACE.SPORTS.WBSps.ca"]
+	path = Places/PLACE.SPORTS.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.SPORTS.WBSps.ca.git
+[submodule "Places/PLACE.STADIUM.WBSps.ca"]
+	path = Places/PLACE.STADIUM.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.STADIUM.WBSps.ca.git
+[submodule "Places/PLACE.STAGE.WBSps.ca"]
+	path = Places/PLACE.STAGE.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca.git
+[submodule "Places/PLACE.STUDIOAUDIENCE.WBSps.ca"]
+	path = Places/PLACE.STUDIOAUDIENCE.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.STUDIOAUDIENCE.WBSps.ca.git
+[submodule "Places/PLACE.STUDIO.WBSps.ca"]
+	path = Places/PLACE.STUDIO.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.STUDIO.WBSps.ca.git
+[submodule "Places/PLACE.SWIMMING.WBSps.ca"]
+	path = Places/PLACE.SWIMMING.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.SWIMMING.WBSps.ca.git
+[submodule "Places/PLACE.TENNIS.WBSps.ca"]
+	path = Places/PLACE.TENNIS.WBSps.ca
+	url = https://github.com/WardBeckSystems/PLACE.TENNIS.WBSps.ca.git

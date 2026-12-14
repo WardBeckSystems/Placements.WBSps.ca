@@ -38,6 +38,7 @@ file here to change a placement's patch list.
 |---|---|
 | `placements/*.json` | Each placement in its own file (`venue.*`, `sports.*`, `places.*`): the patch list, then what the rack draws |
 | `index.json` | The columns of the drop-ups and their order |
+| `Places/PLACE.*.WBSps.ca` | The place repos (submodules): the racks of the STAGE, the venues (ARENA, STADIUM, STUDIO …), the sports with their own racks, and the SPORTS and PLACES pickers. The XTM imports them from here |
 | `shows/*.json` | The intercom shows of the sports that have racks of their own |
 | `index.html`, `editor/editor.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
 | `tools/intercom-shows.mjs` | Writes the `intercom` show into each placement |
