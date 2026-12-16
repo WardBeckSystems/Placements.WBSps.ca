@@ -1,6 +1,6 @@
 # Test: Placements
 
-Each XTM placement as one JSON file: its patch list, then what the rack draws.
+Each XTM placement as one JSON file: its patch list, then what the bucket draws.
 
 ## Automated test
 

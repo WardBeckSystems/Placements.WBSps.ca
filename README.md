@@ -5,17 +5,17 @@ with every channel on it (drag a mark to move it), the patch list beside it, che
 until DOWNLOAD or COMMIT (to this repo, with your own GitHub token: Contents read/write here, kept in your browser only).
 
 Every XTM placement (the PLACEMENT drop-up) as one JSON file in its own folder, `Places/<KEY>/`. Each file is the placement's patch list
-first, then what the rack draws:
+first, then what the bucket draws:
 
 | field | what |
 |---|---|
-| `key`, `name`, `rack` | the placement, its name on the M456, its rack (`venue`, `sports`, `places`) |
+| `key`, `name`, `rack` | the placement, its name on the M456, its bucket (`venue`, `sports`, `places`) |
 | `col`, `what` | its column in the drop-up; what it is and where the listener stands |
 | `patch` | sixteen positions: `ch`, `name` (8 letters), `mic` (the microphone type), `pattern` (its pickup), `x`, `y` (where it stands, −1 … 1 inside the pan circle); then, for sports, the talent and the athletes (below) |
 | `box` | any talent that talks (host, commentator, spotter, reporter, announcer, MC, guest, podium, pulpit, lead vocal): its own announcer turret, `M7886 1` … `8`, THEN the console (`to`) |
 | `half`, `room`, `hall`, `near`, `late`, `cam` | the mix: size, room, distance and delay |
 | `floor` | the drawing of the floor |
-| `intercom` | its intercom show, loaded into the MICROCOM when the place is picked: `show` (the production's name), `ports` (`"1"`…`"32"`: mnemonic, role; 1-24 key panels, 25-32 talent on IFB), `keys` (each panel's talk-listen keys, in order). Written by `tools/intercom-shows.mjs`; the sports with racks of their own have theirs in `shows/` |
+| `intercom` | its intercom show, loaded into the MICROCOM when the place is picked: `show` (the production's name), `ports` (`"1"`…`"32"`: mnemonic, role; 1-24 key panels, 25-32 talent on IFB), `keys` (each panel's talk-listen keys, in order). Written by `tools/intercom-shows.mjs`; the sports with buckets of their own have theirs in `shows/` |
 
 Every sports file goes on past channel 16, in this order:
 
@@ -27,7 +27,7 @@ Every sports file goes on past channel 16, in this order:
 
 Its floor draws the ANNOUNCER BOOTH (the shapes marked `"booth": true`).
 
-Venues (`venue.*.json`) carry the patch list only: where their positions stand is drawn by their own PLACE.<NAME>.WBSps.ca rack.
+Venues (`venue.*.json`) carry the patch list only: where their positions stand is drawn by their own PLACE.<NAME>.WBSps.ca bucket.
 
 `index.json` keeps the drop-up's columns and order. The XTM reads these files (src/modules/venue/pick.ts); edit a
 file here to change a placement's patch list.
@@ -36,13 +36,13 @@ file here to change a placement's patch list.
 
 | File | Job |
 |---|---|
-| `Places/<KEY>/<rack>.<key>.json` | Each placement in its own folder (`venue.*`, `sports.*`, `places.*`): the patch list, then what the rack draws |
+| `Places/<KEY>/<rack>.<key>.json` | Each placement in its own folder (`venue.*`, `sports.*`, `places.*`): the patch list, then what the bucket draws |
 | `index.json` | The columns of the drop-ups and their order |
-| `Places/PLACE.*.WBSps.ca` | The place repos (submodules): the racks of the STAGE, the venues (ARENA, STADIUM, STUDIO …), the sports with their own racks, and the SPORTS and PLACES pickers. The XTM imports them from here |
-| `shows/*.json` | The intercom shows of the sports that have racks of their own |
+| `Places/PLACE.*.WBSps.ca` | The place repos (submodules): the buckets of the STAGE, the venues (ARENA, STADIUM, STUDIO …), the sports with their own buckets, and the SPORTS and PLACES pickers. The XTM imports them from here |
+| `shows/*.json` | The intercom shows of the sports that have buckets of their own |
 | `index.html`, `editor/editor.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
 | `tools/intercom-shows.mjs` | Writes the `intercom` show into each placement |
-| `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS rack (`Places/<KEY>/sports.<key>.json`) and adds it to `index.json` |
+| `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS bucket (`Places/<KEY>/sports.<key>.json`) and adds it to `index.json` |
 | `tools/productions.mjs` | Writes the production formats of PLACES (`Places/<KEY>/places.<key>.json`) and adds them to `index.json` |
 | `test/module-test.json` | The views, the models and the checks that `tools/module-test.mjs` of the XTM runs |
 
