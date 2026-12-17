@@ -286,7 +286,7 @@ LOUDSPEAKERS have theirs in PLACE.STAGE.WBSps.ca, which also holds the Tap engin
 | M456B | out | `wbs-places-mix` | – | – |
 | M477 | out | `wbs-places-mix` | – | – |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `stage/1/level` is `GetStage1Level` and `SetStage1Level`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `stage/1/level` is `GetStage1Level` and `SetStage1Level`; by OSC, the address `/stage/1/level`.
 <!-- /made:io -->
 
 ## API
