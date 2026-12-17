@@ -170,7 +170,7 @@ Open the XTM at [#stage](https://xtm.wbsps.ca/#stage), [#arena](https://xtm.wbsp
 
 1. PUSH NEXT to pick a position.
 2. PICK its sound at the red screen.
-3. PUSH ON.
+3. PUSH ON until the key lights.
 4. TURN PAN, PUSH or PICK to move it.
 5. TURN LEVEL to set how loud.
 6. WATCH the lamp. Green: it has sound.
@@ -194,7 +194,7 @@ Open the XTM at [#stage](https://xtm.wbsps.ca/#stage), [#arena](https://xtm.wbsp
 1. PUSH NEXT to pick a position.
 2. PICK its sound at the red screen.
 3. PICK what stands there, one screen down.
-4. PUSH ON.
+4. PUSH ON until the key lights.
 5. TURN PAN, PUSH or PICK to move it.
 6. TURN LEVEL to set how loud.
 7. WATCH the lamp. Green: it has sound.
