@@ -17,6 +17,7 @@ The command uses [test/module-test.json](test/module-test.json). It checks these
 |---|---|
 | Links | Each link in the Markdown and HTML of this repo goes to a file that git tracks, and each `#anchor` goes to a heading. |
 | `node tools/check-places.mjs` (in the XTM) | Each placement file: a unique key, its name, column, size, room and floor; sixteen positions, then (sports) the talent and athletes, each talker on its own M7886 turret; sixteen marks inside the circle, each in its own place; each column has min. one field |
+| `npm run test:set-labels -- --dir BUILD` (in the XTM, on a build; run it by hand) | No name on the set covers another one or is cut at the edge, in each venue, sport and place, at rest and with DEMO on, at 1920 × 1100 and 1600 × 900 |
 | The XTM, headless, on PLACEMENT → SPORTS | Min. 3 modules. M456, M456B and M477 show. No part is outside its module. No script error. |
 | The XTM, headless, on PLACEMENT → PLACES | Min. 3 modules. M456, M456B and M477 show. No part is outside its module. No script error. |
 
