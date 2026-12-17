@@ -872,7 +872,7 @@
       "archive": "M495",
       "from": null,
       "core": { "repo": "WardBeckSystems/PLACE.STAGE.WBSps.ca", "path": "rust/venues/src", "crate": "wbs-venues" },
-      "engine": null,
+      "engine": { "plugin": "venues", "device": "*-zone-*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
         "PUSH MIX to play the place's mix.",
