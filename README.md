@@ -166,14 +166,15 @@ Open the XTM at [#stage](https://xtm.wbsps.ca/#stage), [#arena](https://xtm.wbsp
 3. HOLD and drag its top for the level.
 4. WATCH the column light with its sound.
 
-**M456B Position**
+**M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position and M456B Position**
 
 1. PUSH NEXT to pick a position.
 2. PICK its sound at the red screen.
 3. PUSH ON until the key lights.
-4. TURN PAN, PUSH or PICK to move it.
-5. TURN LEVEL to set how loud.
-6. WATCH the lamp. Green: it has sound.
+4. TURN PAN for left and right.
+5. TURN "PUSH" for front and back.
+6. TURN LEVEL to set how loud.
+7. WATCH the lamp. Green: it has sound.
 
 **M477 Return**
 
@@ -188,16 +189,6 @@ Open the XTM at [#stage](https://xtm.wbsps.ca/#stage), [#arena](https://xtm.wbsp
 3. HOLD and drag its top for the level.
 4. PUSH CHANNELS to show or hide them.
 5. WATCH the column light with its sound.
-
-**M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position and M456B Position**
-
-1. PUSH NEXT to pick a position.
-2. PICK its sound at the red screen.
-3. PICK what stands there, one screen down.
-4. PUSH ON until the key lights.
-5. TURN PAN, PUSH or PICK to move it.
-6. TURN LEVEL to set how loud.
-7. WATCH the lamp. Green: it has sound.
 
 **M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return and M477 Return**
 
