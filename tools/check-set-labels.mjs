@@ -61,7 +61,9 @@ function faults({ width, height, label, texts }, view) {
   });
   if (view === 'stage') return bad; // (no intercom on it)
   const long = texts.filter((text) => text.s.startsWith('ANNOUNCER ') && /\d$/.test(text.s)).length, short = texts.filter((text) => /^ANN \d$/.test(text.s)).length;
-  if (long + short !== 8 || (long && short)) bad.push(`${long} turrets say ANNOUNCER and ${short} say ANN, want 8 of one kind`);
+  // a label only for a turret inside the window (2026-12-20: labels only for what the window shows): on a long course
+  // (road cycling, biathlon, ski mountaineering …) one or two of the 8 turrets are outside it, so up to 8, never none
+  if (long + short > 8 || !(long + short) || (long && short)) bad.push(`${long} turrets say ANNOUNCER and ${short} say ANN, want 1 to 8 of one kind`);
   for (let turret = 1; turret <= 8; turret++) if (!label.includes(`ANNOUNCER ${turret}`) || !label.includes(`PANEL ${turret}`)) { bad.push(`the accessible name has no ANNOUNCER ${turret} or PANEL ${turret}`); break; }
   return bad;
 }
