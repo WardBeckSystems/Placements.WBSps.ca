@@ -3,7 +3,7 @@
 /**
  * motorsports.mjs: the SPORTS rack's MOTORSPORT column (user, 2026-12-12: "what motor sports should be in this
  * comprehensive sports list", "explain the audio for each", "add each of these accordingly"): one placement a
- * motorsport, its patch list from how it is mic'd.
+ * motorsport, its patch list from how its microphones are placed.
  *
  * Function: writes Places/<KEY>/sports.<key>.json for every motorsport below and puts MOTORSPORT and their keys in
  *           index.json. A field is a track topology (a road circuit, a street circuit, an oval, a stage, a drag strip,
@@ -23,7 +23,7 @@
  *
  * Reads:   nothing (the fields are here)
  * Writes:  Places/<KEY>/sports.<key>.json, index.json (sports.columns, sports.order)
- * Status:  in use; then run tools/intercom-shows.mjs (their MOTORSPORT shows) and the XTM's tools/check-places.mjs
+ * Status:  in use; then run tools/intercom-shows.mjs (their MOTORSPORT shows) and the XTM's (Ward-Beck XTM console) tools/check-places.mjs
  * Rerun:   when a motorsport is added or its patch changes
  * Needs:   node 18+
  * Usage:   node tools/motorsports.mjs [--dry-run]
@@ -33,35 +33,35 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const DRY = process.argv.includes('--dry-run');
-const r3 = (v) => Math.round(v * 1000) / 1000;
+const roundThousandths = (value) => Math.round(value * 1000) / 1000;
 
-// ── the microphones (the catalogue's words, check-places.mjs MICS) ──
-const MIC = {
+// ── the microphones (the catalogue's words, the microphone list of check-places.mjs) ──
+const MICROPHONE = {
   S: ['Shotgun', 'super-cardioid'], A: ['Ambience condenser', 'cardioid'], B: ['Boundary', 'half-cardioid'],
   P: ['Parabolic dish', 'narrow'], L: ['Radio lavalier', 'omni'], R: ['Line in (radio / comms)', '—'],
   D: ['Instrument dynamic', 'cardioid'], H: ['Hydrophone', 'omni'], M: ['Measurement condenser', 'omni'],
 };
 
 // ── the track: a polyline in pan units (x across, y ahead), a point a fraction along it, offset beside it ──
-function along(pts, t, off = 0, closed = false) {
-  const P = closed ? [...pts, pts[0]] : pts;
-  const seg = P.slice(1).map((p, i) => Math.hypot(p[0] - P[i][0], p[1] - P[i][1]));
-  let d = t * seg.reduce((a, b) => a + b, 0), i = 0;
-  while (i < seg.length - 1 && d > seg[i]) d -= seg[i++];
-  const [a, b] = [P[i], P[i + 1]], k = seg[i] ? d / seg[i] : 0;
-  const nx = -(b[1] - a[1]) / (seg[i] || 1), ny = (b[0] - a[0]) / (seg[i] || 1);
-  return [r3(a[0] + (b[0] - a[0]) * k + nx * off), r3(a[1] + (b[1] - a[1]) * k + ny * off)];
+function along(points, fraction, offset = 0, closed = false) {
+  const path = closed ? [...points, points[0]] : points;
+  const segments = path.slice(1).map((point, pointIndex) => Math.hypot(point[0] - path[pointIndex][0], point[1] - path[pointIndex][1]));
+  let distance = fraction * segments.reduce((total, segment) => total + segment, 0), segmentIndex = 0;
+  while (segmentIndex < segments.length - 1 && distance > segments[segmentIndex]) distance -= segments[segmentIndex++];
+  const [start, end] = [path[segmentIndex], path[segmentIndex + 1]], share = segments[segmentIndex] ? distance / segments[segmentIndex] : 0;
+  const normalAcross = -(end[1] - start[1]) / (segments[segmentIndex] || 1), normalAhead = (end[0] - start[0]) / (segments[segmentIndex] || 1);
+  return [roundThousandths(start[0] + (end[0] - start[0]) * share + normalAcross * offset), roundThousandths(start[1] + (end[1] - start[1]) * share + normalAhead * offset)];
 }
 
-/** the topologies: the drawing (metres, half H) and sixteen mark places, then eight for the competitors */
-const TOPO = {
+/** the topologies: the drawing (metres, half the height) and sixteen mark places, then eight for the competitors */
+const TOPOLOGIES = {
   circuit: {
     pts: [[-0.72, -0.42], [0.55, -0.42], [0.78, -0.22], [0.72, 0.18], [0.38, 0.32], [0.12, 0.12], [-0.12, 0.48], [-0.48, 0.68], [-0.8, 0.38], [-0.82, -0.12]],
     closed: true, ts: [0.03, 0.11, 0.19, 0.26, 0.33, 0.4, 0.48, 0.56, 0.64, 0.72, 0.8, 0.9], off: 0.07,
     fixed: [[-0.15, -0.6], [0.15, -0.6], [-0.3, 0.12], [0.05, 0.86]],
   },
   oval: {
-    ring: (i) => { const a = Math.PI * 2 * (i / 12) - Math.PI / 2; return [r3(Math.cos(a) * 0.86), r3(0.15 + Math.sin(a) * 0.5)]; },
+    ring: (markIndex) => { const angle = Math.PI * 2 * (markIndex / 12) - Math.PI / 2; return [roundThousandths(Math.cos(angle) * 0.86), roundThousandths(0.15 + Math.sin(angle) * 0.5)]; },
     fixed: [[-0.32, -0.25], [0.32, -0.25], [0, 0.15], [0.5, 0.8]],
   },
   stage: {
@@ -75,80 +75,80 @@ const TOPO = {
     fixed: [[-0.3, -0.8], [0.3, -0.8], [0.42, -0.4], [-0.45, 0.05]],
   },
 };
-TOPO.street = TOPO.circuit;
-TOPO.water = TOPO.oval;
-TOPO.dirt = TOPO.stage;
+TOPOLOGIES.street = TOPOLOGIES.circuit;
+TOPOLOGIES.water = TOPOLOGIES.oval;
+TOPOLOGIES.dirt = TOPOLOGIES.stage;
 
-function marksOf(topo) {
-  const T = TOPO[topo];
-  if (T.ring) return [...Array.from({ length: 12 }, (_, i) => T.ring(i)), ...T.fixed];
-  if (T.marks) return [...T.marks, ...T.fixed];
-  return [...T.ts.map((t) => along(T.pts, t, T.off, T.closed)), ...T.fixed];
+function marksOf(topologyName) {
+  const topology = TOPOLOGIES[topologyName];
+  if (topology.ring) return [...Array.from({ length: 12 }, (_, markIndex) => topology.ring(markIndex)), ...topology.fixed];
+  if (topology.marks) return [...topology.marks, ...topology.fixed];
+  return [...topology.ts.map((fraction) => along(topology.pts, fraction, topology.off, topology.closed)), ...topology.fixed];
 }
 /** where the competitors stand: on the track itself */
-function racersOf(topo, n) {
-  const T = TOPO[topo];
-  if (T.ring) return Array.from({ length: n }, (_, i) => { const a = Math.PI * 2 * ((i + 0.5) / n) - Math.PI / 2; return [r3(Math.cos(a) * 0.68), r3(0.15 + Math.sin(a) * 0.36)]; });
-  if (T.marks) return Array.from({ length: n }, (_, i) => [i % 2 ? 0.05 : -0.05, r3(-0.55 + Math.floor(i / 2) * 0.08)]);
-  return Array.from({ length: n }, (_, i) => along(T.pts, 0.05 + (i / n) * 0.9, 0, T.closed));
+function racersOf(topologyName, racerCount) {
+  const topology = TOPOLOGIES[topologyName];
+  if (topology.ring) return Array.from({ length: racerCount }, (_, racerIndex) => { const angle = Math.PI * 2 * ((racerIndex + 0.5) / racerCount) - Math.PI / 2; return [roundThousandths(Math.cos(angle) * 0.68), roundThousandths(0.15 + Math.sin(angle) * 0.36)]; });
+  if (topology.marks) return Array.from({ length: racerCount }, (_, racerIndex) => [racerIndex % 2 ? 0.05 : -0.05, roundThousandths(-0.55 + Math.floor(racerIndex / 2) * 0.08)]);
+  return Array.from({ length: racerCount }, (_, racerIndex) => along(topology.pts, 0.05 + (racerIndex / racerCount) * 0.9, 0, topology.closed));
 }
 
 // ── the drawing ──
-const C = {
+const COLOURS = {
   grass: '#3d7a46', asphalt: '#3b3d42', kerb: '#d8433a', sand: '#c9a66b', gravel: '#9b8f7a', forest: '#2b4a32',
   rock: '#7c7f84', snow: '#e8eef3', water: '#2f6f9f', dirt: '#8a5a34', concrete: '#b8bcc2', white: '#f4f4f4',
 };
-const S = (h) => (p) => [r3(p[0] * h[0]), r3(p[1] * h[1])];
-function floorOf(topo, h, look) {
-  const sc = S(h), F = [];
-  const ground = { circuit: C.grass, street: C.concrete, oval: C.grass, stage: C.forest, strip: C.grass, water: C.water, dirt: C.grass }[topo];
-  F.push({ t: 'rect', at: [0, 0], size: [h[0] * 2.05, h[1] * 2.05], fill: look.ground ?? ground });
-  const T = TOPO[topo];
-  if (T.pts) {
-    const pts = T.pts.map(sc), w = Math.max(h[0], h[1]) * (look.width ?? 0.05);
-    F.push({ t: 'path', pts, width: w, fill: look.road ?? (topo === 'dirt' ? C.dirt : topo === 'stage' ? C.gravel : C.asphalt), close: T.closed });
-    if (topo === 'street') F.push({ t: 'wall', pts: T.pts.map((p) => sc([p[0] * 1.08, p[1] * 1.08])), h: 1.2, fill: C.concrete, stroke: '@edge' });
-    if (topo === 'circuit') F.push({ t: 'line', pts, stroke: C.kerb, w: 1, close: T.closed, smooth: false });
+const SCALER = (half) => (point) => [roundThousandths(point[0] * half[0]), roundThousandths(point[1] * half[1])];
+function floorOf(topologyName, half, look) {
+  const scale = SCALER(half), floor = [];
+  const ground = { circuit: COLOURS.grass, street: COLOURS.concrete, oval: COLOURS.grass, stage: COLOURS.forest, strip: COLOURS.grass, water: COLOURS.water, dirt: COLOURS.grass }[topologyName];
+  floor.push({ t: 'rect', at: [0, 0], size: [half[0] * 2.05, half[1] * 2.05], fill: look.ground ?? ground });
+  const topology = TOPOLOGIES[topologyName];
+  if (topology.pts) {
+    const scaledPoints = topology.pts.map(scale), roadWidth = Math.max(half[0], half[1]) * (look.width ?? 0.05);
+    floor.push({ t: 'path', pts: scaledPoints, width: roadWidth, fill: look.road ?? (topologyName === 'dirt' ? COLOURS.dirt : topologyName === 'stage' ? COLOURS.gravel : COLOURS.asphalt), close: topology.closed });
+    if (topologyName === 'street') floor.push({ t: 'wall', pts: topology.pts.map((point) => scale([point[0] * 1.08, point[1] * 1.08])), h: 1.2, fill: COLOURS.concrete, stroke: '@edge' });
+    if (topologyName === 'circuit') floor.push({ t: 'line', pts: scaledPoints, stroke: COLOURS.kerb, w: 1, close: topology.closed, smooth: false });
     // the pit lane and the garages beside the start straight (a circuit); the service park (a stage)
-    if (T.closed) {
-      F.push({ t: 'rect', at: sc([0, -0.52]), size: [h[0] * 1.0, h[1] * 0.03], fill: C.asphalt });
-      F.push({ t: 'box', at: sc([0, -0.58]), size: [h[0] * 1.0, h[1] * 0.04], h: 4, fill: '@board', stroke: '@edge' });
-      F.push({ t: 'text', at: sc([0, -0.49]), s: 'PIT LANE', size: h[0] * 0.035, fill: C.white });
-      F.push({ t: 'box', at: sc([-0.1, -0.3]), size: [h[0] * 0.5, h[1] * 0.05], h: 8, fill: '@seat', stroke: '@edge' });
-      F.push({ t: 'line', pts: [sc([0.0, -0.46]), sc([0.0, -0.38])], stroke: C.white, w: 2 });
+    if (topology.closed) {
+      floor.push({ t: 'rect', at: scale([0, -0.52]), size: [half[0] * 1.0, half[1] * 0.03], fill: COLOURS.asphalt });
+      floor.push({ t: 'box', at: scale([0, -0.58]), size: [half[0] * 1.0, half[1] * 0.04], h: 4, fill: '@board', stroke: '@edge' });
+      floor.push({ t: 'text', at: scale([0, -0.49]), s: 'PIT LANE', size: half[0] * 0.035, fill: COLOURS.white });
+      floor.push({ t: 'box', at: scale([-0.1, -0.3]), size: [half[0] * 0.5, half[1] * 0.05], h: 8, fill: '@seat', stroke: '@edge' });
+      floor.push({ t: 'line', pts: [scale([0.0, -0.46]), scale([0.0, -0.38])], stroke: COLOURS.white, w: 2 });
     } else {
-      F.push({ t: 'rect', at: sc([0, -0.7]), size: [h[0] * 0.7, h[1] * 0.1], fill: '#55585e' });
-      F.push({ t: 'text', at: sc([0, -0.78]), s: topo === 'dirt' ? 'PADDOCK' : 'SERVICE PARK', size: h[0] * 0.035, fill: C.white });
-      F.push({ t: 'text', at: sc(T.pts[0]), s: 'START', size: h[0] * 0.035, fill: C.white });
-      F.push({ t: 'text', at: sc(T.pts.at(-1)), s: 'FINISH', size: h[0] * 0.035, fill: C.white });
+      floor.push({ t: 'rect', at: scale([0, -0.7]), size: [half[0] * 0.7, half[1] * 0.1], fill: '#55585e' });
+      floor.push({ t: 'text', at: scale([0, -0.78]), s: topologyName === 'dirt' ? 'PADDOCK' : 'SERVICE PARK', size: half[0] * 0.035, fill: COLOURS.white });
+      floor.push({ t: 'text', at: scale(topology.pts[0]), s: 'START', size: half[0] * 0.035, fill: COLOURS.white });
+      floor.push({ t: 'text', at: scale(topology.pts.at(-1)), s: 'FINISH', size: half[0] * 0.035, fill: COLOURS.white });
     }
   }
-  if (topo === 'oval' || topo === 'water') {
-    const straight = h[0] * 0.8, r = h[1] * 0.3, width = h[1] * 0.08;
-    if (topo === 'oval') F.push({ t: 'track', at: sc([0, 0.15]), straight, r, width, fill: look.road ?? C.asphalt, infield: C.grass, along: 'x' });
-    else for (let i = 0; i < 12; i++) { const a = Math.PI * 2 * (i / 12); F.push({ t: 'circle', at: sc([Math.cos(a) * 0.72, 0.15 + Math.sin(a) * 0.4]), r: h[0] * 0.012, fill: '#e8862a' }); }
-    F.push({ t: 'box', at: sc([0, -0.5]), size: [h[0] * 1.2, h[1] * 0.06], h: 10, fill: '@seat', stroke: '@edge' });
-    F.push({ t: 'text', at: sc([0, 0.15]), s: topo === 'oval' ? 'INFIELD' : 'COURSE', size: h[0] * 0.04, fill: C.white });
+  if (topologyName === 'oval' || topologyName === 'water') {
+    const straight = half[0] * 0.8, radius = half[1] * 0.3, width = half[1] * 0.08;
+    if (topologyName === 'oval') floor.push({ t: 'track', at: scale([0, 0.15]), straight, r: radius, width, fill: look.road ?? COLOURS.asphalt, infield: COLOURS.grass, along: 'x' });
+    else for (let buoyIndex = 0; buoyIndex < 12; buoyIndex++) { const angle = Math.PI * 2 * (buoyIndex / 12); floor.push({ t: 'circle', at: scale([Math.cos(angle) * 0.72, 0.15 + Math.sin(angle) * 0.4]), r: half[0] * 0.012, fill: '#e8862a' }); }
+    floor.push({ t: 'box', at: scale([0, -0.5]), size: [half[0] * 1.2, half[1] * 0.06], h: 10, fill: '@seat', stroke: '@edge' });
+    floor.push({ t: 'text', at: scale([0, 0.15]), s: topologyName === 'oval' ? 'INFIELD' : 'COURSE', size: half[0] * 0.04, fill: COLOURS.white });
   }
-  if (topo === 'strip') {
-    F.push({ t: 'rect', at: sc([0, 0.05]), size: [h[0] * 0.2, h[1] * 1.5], fill: C.asphalt });
-    F.push({ t: 'lanes', at: sc([0, 0.05]), size: [h[0] * 0.2, h[1] * 1.5], n: 2, along: 'z', stroke: C.white });
-    F.push({ t: 'wall', pts: [sc([-0.1, -0.7]), sc([-0.1, 0.8])], h: 1, fill: C.concrete, stroke: '@edge' });
-    F.push({ t: 'wall', pts: [sc([0.1, -0.7]), sc([0.1, 0.8])], h: 1, fill: C.concrete, stroke: '@edge' });
-    F.push({ t: 'box', at: sc([0, -0.55]), size: [h[0] * 0.02, h[1] * 0.02], h: 3, fill: '#e8c23a' });
-    F.push({ t: 'text', at: sc([0, -0.72]), s: 'BURNOUT BOX', size: h[0] * 0.03, fill: C.white });
-    F.push({ t: 'text', at: sc([0, 0.84]), s: 'FINISH', size: h[0] * 0.03, fill: C.white });
-    F.push({ t: 'box', at: sc([-0.4, 0.05]), size: [h[0] * 0.12, h[1] * 1.0], h: 8, fill: '@seat', stroke: '@edge' });
+  if (topologyName === 'strip') {
+    floor.push({ t: 'rect', at: scale([0, 0.05]), size: [half[0] * 0.2, half[1] * 1.5], fill: COLOURS.asphalt });
+    floor.push({ t: 'lanes', at: scale([0, 0.05]), size: [half[0] * 0.2, half[1] * 1.5], n: 2, along: 'z', stroke: COLOURS.white });
+    floor.push({ t: 'wall', pts: [scale([-0.1, -0.7]), scale([-0.1, 0.8])], h: 1, fill: COLOURS.concrete, stroke: '@edge' });
+    floor.push({ t: 'wall', pts: [scale([0.1, -0.7]), scale([0.1, 0.8])], h: 1, fill: COLOURS.concrete, stroke: '@edge' });
+    floor.push({ t: 'box', at: scale([0, -0.55]), size: [half[0] * 0.02, half[1] * 0.02], h: 3, fill: '#e8c23a' });
+    floor.push({ t: 'text', at: scale([0, -0.72]), s: 'BURNOUT BOX', size: half[0] * 0.03, fill: COLOURS.white });
+    floor.push({ t: 'text', at: scale([0, 0.84]), s: 'FINISH', size: half[0] * 0.03, fill: COLOURS.white });
+    floor.push({ t: 'box', at: scale([-0.4, 0.05]), size: [half[0] * 0.12, half[1] * 1.0], h: 8, fill: '@seat', stroke: '@edge' });
   }
-  if (topo === 'dirt') for (const [x, y] of [[-0.4, 0.0], [0.25, 0.1], [0.5, 0.4]]) F.push({ t: 'box', at: sc([x, y]), size: [h[0] * 0.08, h[1] * 0.04], h: 3, fill: C.dirt });
-  if (look.stands) for (const x of [-0.8, 0.8]) F.push({ t: 'box', at: sc([x, 0.15]), size: [h[0] * 0.1, h[1] * 0.9], h: 10, fill: '@seat', stroke: '@edge' });
+  if (topologyName === 'dirt') for (const [across, ahead] of [[-0.4, 0.0], [0.25, 0.1], [0.5, 0.4]]) floor.push({ t: 'box', at: scale([across, ahead]), size: [half[0] * 0.08, half[1] * 0.04], h: 3, fill: COLOURS.dirt });
+  if (look.stands) for (const across of [-0.8, 0.8]) floor.push({ t: 'box', at: scale([across, 0.15]), size: [half[0] * 0.1, half[1] * 0.9], h: 10, fill: '@seat', stroke: '@edge' });
   // the announcer booth behind the listener (pick.ts draws the shapes marked booth)
-  F.push({ t: 'box', at: sc([0, -0.92]), size: [h[0] * 0.08, h[1] * 0.03], h: 1.1, fill: '@seat', stroke: '@edge', booth: true });
-  F.push({ t: 'text', at: sc([0, -0.96]), s: 'ANNOUNCER BOOTH', size: h[0] * 0.012, booth: true });
-  return F;
+  floor.push({ t: 'box', at: scale([0, -0.92]), size: [half[0] * 0.08, half[1] * 0.03], h: 1.1, fill: '@seat', stroke: '@edge', booth: true });
+  floor.push({ t: 'text', at: scale([0, -0.96]), s: 'ANNOUNCER BOOTH', size: half[0] * 0.012, booth: true });
+  return floor;
 }
 
-// ── the motorsports: key, name, topology, half (m), what, look, the sixteen [name, mic], the competitors ──
+// ── the motorsports: key, name, topology, half (metres), what, look, the sixteen [name, microphone], the competitors ──
 const SPORTS = [
   ['openwheel', 'OPEN WHEEL', 'circuit', [900, 900], 'an open-wheel grand prix circuit: hybrid turbo V6s at 115-130 dB trackside, kerb mics on the apexes, the listener on the pit wall at the start line', {},
     [['T1 BRAKE', 'S'], ['T1 KERB', 'B'], ['T3 APEX', 'S'], ['ESSES', 'S'], ['BACK STR', 'S'], ['HAIRPIN', 'S'], ['HAIRPN K', 'B'], ['CHICANE', 'S'], ['CHIC KRB', 'B'], ['T9 APEX', 'S'], ['LAST T', 'S'], ['GANTRY', 'A'], ['PIT WALL', 'S'], ['PIT BOX', 'B'], ['GRANDST', 'A'], ['HELI', 'R']],
@@ -213,41 +213,41 @@ const SPORTS = [
 ];
 
 const out = [];
-for (const [key, name, topo, half, what, look, sixteen, who, n, role] of SPORTS) {
+for (const [key, name, topologyName, half, what, look, sixteen, who, racerCount, role] of SPORTS) {
   if (sixteen.length !== 16) throw new Error(`${key}: ${sixteen.length} marks`);
-  for (const [nm] of sixteen) if (nm.length > 8) throw new Error(`${key}: ${nm} (8 letters)`);
-  const marks = marksOf(topo);
-  const patch = sixteen.map(([nm, m], i) => ({ ch: i + 1, name: nm, mic: MIC[m][0], pattern: MIC[m][1], x: marks[i][0], y: marks[i][1] }));
-  let ch = 17;
+  for (const [markName] of sixteen) if (markName.length > 8) throw new Error(`${key}: ${markName} (8 letters)`);
+  const marks = marksOf(topologyName);
+  const patch = sixteen.map(([markName, microphone], markIndex) => ({ ch: markIndex + 1, name: markName, mic: MICROPHONE[microphone][0], pattern: MICROPHONE[microphone][1], x: marks[markIndex][0], y: marks[markIndex][1] }));
+  let channel = 17;
   const talent = [
     ['HOST', 'Host', 'ANNOUNCER BOOTH', 'Commentary headset', 'cardioid', [-0.06, -0.85]],
     ['COMMENT', 'Commentator', 'ANNOUNCER BOOTH', 'Commentary headset', 'cardioid', [0.0, -0.85]],
     ['PIT 1', 'Pit reporter', 'FIELD LEVEL', 'Handheld reporter', 'omni', [-0.3, -0.55]],
     ['PIT 2', 'Pit reporter', 'FIELD LEVEL', 'Handheld reporter', 'omni', [0.3, -0.55]],
   ];
-  talent.forEach(([nm, r, at, mic, pat, [x, y]], i) => patch.push({ ch: ch++, name: nm, role: r, at, mic, pattern: pat, x, y, to: 'CONSOLE', box: `M7886 ${i + 1}` }));
+  talent.forEach(([talentName, talentRole, at, microphone, pattern, [across, ahead]], talentIndex) => patch.push({ ch: channel++, name: talentName, role: talentRole, at, mic: microphone, pattern, x: across, y: ahead, to: 'CONSOLE', box: `M7886 ${talentIndex + 1}` }));
   // the competitors: each one's team radio (the broadcast taps it, limited and cleaned up); rally: the crew's
   // helmet intercom, driver and co-driver
-  racersOf(topo, n).forEach(([x, y], i) => {
+  racersOf(topologyName, racerCount).forEach(([across, ahead], racerIndex) => {
     if (key === 'rally') {
-      patch.push({ ch: ch++, name: `DRIVER ${i + 1}`.slice(0, 8), role: 'Driver (helmet intercom)', at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x, y, to: 'CONSOLE' });
-      patch.push({ ch: ch++, name: `CODRV ${i + 1}`, role: 'Co-driver, pace notes (helmet intercom)', at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x: r3(x + 0.02), y, to: 'CONSOLE' });
-    } else patch.push({ ch: ch++, name: `${who} ${i + 1}`, role: `${role}, team radio`, at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x, y, to: 'CONSOLE' });
+      patch.push({ ch: channel++, name: `DRIVER ${racerIndex + 1}`.slice(0, 8), role: 'Driver (helmet intercom)', at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x: across, y: ahead, to: 'CONSOLE' });
+      patch.push({ ch: channel++, name: `CODRV ${racerIndex + 1}`, role: 'Co-driver, pace notes (helmet intercom)', at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x: roundThousandths(across + 0.02), y: ahead, to: 'CONSOLE' });
+    } else patch.push({ ch: channel++, name: `${who} ${racerIndex + 1}`, role: `${role}, team radio`, at: 'FIELD OF PLAY', mic: 'Line in (radio / comms)', pattern: '—', x: across, y: ahead, to: 'CONSOLE' });
   });
-  const d = { key, name, rack: 'sports', col: 'MOTORSPORT', what, half, near: 20, late: false, ...(topo === 'stage' && half[0] > 1000 ? { cam: 0.8 } : {}), patch, floor: floorOf(topo, half, look) };
+  const placement = { key, name, rack: 'sports', col: 'MOTORSPORT', what, half, near: 20, late: false, ...(topologyName === 'stage' && half[0] > 1000 ? { cam: 0.8 } : {}), patch, floor: floorOf(topologyName, half, look) };
   out.push(key);
   if (!DRY) {
     // keep a show written before (intercom-shows.mjs writes it as the last field)
     let keep;
     try { keep = JSON.parse(readFileSync(`Places/${key.toUpperCase()}/sports.${key}.json`, 'utf8')).intercom; } catch { /* new */ }
     mkdirSync(`Places/${key.toUpperCase()}`, { recursive: true });
-    writeFileSync(`Places/${key.toUpperCase()}/sports.${key}.json`, JSON.stringify(keep ? { ...d, intercom: keep } : d, null, 1) + '\n');
+    writeFileSync(`Places/${key.toUpperCase()}/sports.${key}.json`, JSON.stringify(keep ? { ...placement, intercom: keep } : placement, null, 1) + '\n');
   }
 }
-const ix = JSON.parse(readFileSync('index.json', 'utf8'));
-if (!ix.sports.columns.includes('MOTORSPORT')) ix.sports.columns.splice(ix.sports.columns.indexOf('HISTORIC'), 0, 'MOTORSPORT');
-const hist = ix.sports.order.findIndex((k) => k === 'pelota');
-ix.sports.order = ix.sports.order.filter((k) => !out.includes(k));
-ix.sports.order.splice(hist >= 0 ? ix.sports.order.indexOf('pelota') : ix.sports.order.length, 0, ...out);
-if (!DRY) writeFileSync('index.json', JSON.stringify(ix, null, 1) + '\n');
+const index = JSON.parse(readFileSync('index.json', 'utf8'));
+if (!index.sports.columns.includes('MOTORSPORT')) index.sports.columns.splice(index.sports.columns.indexOf('HISTORIC'), 0, 'MOTORSPORT');
+const historicStart = index.sports.order.findIndex((sportKey) => sportKey === 'pelota');
+index.sports.order = index.sports.order.filter((sportKey) => !out.includes(sportKey));
+index.sports.order.splice(historicStart >= 0 ? index.sports.order.indexOf('pelota') : index.sports.order.length, 0, ...out);
+if (!DRY) writeFileSync('index.json', JSON.stringify(index, null, 1) + '\n');
 console.log(`${out.length} motorsports${DRY ? ' (dry run)' : ''}: ${out.join(' ')}`);
