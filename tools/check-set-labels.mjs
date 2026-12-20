@@ -12,9 +12,9 @@
  * name for all the turrets (ANNOUNCER n or ANN n), and the whole names in the accessible name of the set.
  *
  * Reads:   the build (--dir), ../index.json
- * Writes:  nothing (a temporary Chrome profile, removed); with --shots DIR a picture of each fault
+ * Writes:  nothing (a temporary Chrome profile, removed); with --shots FOLDER a picture of each fault
  * Rerun:   safe
- * Needs:   Node 22+, Chrome or Chromium ($CHROME names another); this repo as the submodule of the XTM
+ * Needs:   Node 22+, Chrome or Chromium ($CHROME names another); this repository as the submodule of the XTM (Ward-Beck XTM console)
  *
  * Usage (in the XTM):
  *     npx vite build --outDir /tmp/build --emptyOutDir
@@ -29,44 +29,44 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { openLook, serve, startChrome } from '../../tools/check-looks.mjs';
 
-const { values: o } = parseArgs({ options: { dir: { type: 'string' }, only: { type: 'string' }, shots: { type: 'string' }, help: { type: 'boolean', short: 'h' } } });
-if (o.help || !o.dir || !existsSync(join(o.dir, 'index.html'))) {
-  console.log('usage: node Placements.WBSps.ca/tools/check-set-labels.mjs --dir BUILD [--only KEY,KEY] [--shots DIR]');
-  process.exit(o.help ? 0 : 2);
+const { values: options } = parseArgs({ options: { dir: { type: 'string' }, only: { type: 'string' }, shots: { type: 'string' }, help: { type: 'boolean', short: 'h' } } });
+if (options.help || !options.dir || !existsSync(join(options.dir, 'index.html'))) {
+  console.log('usage: node Placements.WBSps.ca/tools/check-set-labels.mjs --dir BUILD [--only KEY,KEY] [--shots FOLDER]');
+  process.exit(options.help ? 0 : 2);
 }
-if (o.shots) mkdirSync(o.shots, { recursive: true });
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+if (options.shots) mkdirSync(options.shots, { recursive: true });
+const sleep = (milliseconds) => new Promise((resolveSleep) => setTimeout(resolveSleep, milliseconds));
 const SIZES = [{ width: 1920, height: 1100 }, { width: 1600, height: 900 }];
 const index = JSON.parse(readFileSync(new URL('../index.json', import.meta.url), 'utf8'));
-const only = o.only?.split(',');
+const only = options.only?.split(',');
 /** The name of each placement, by "rack.key". Why: the set must be the one that the test picked. */
 const PLACES = new URL('../Places/', import.meta.url);
-const names = new Map(readdirSync(PLACES).flatMap((d) => (d.startsWith('PLACE.') ? [] : readdirSync(new URL(`${d}/`, PLACES)).filter((f) => /^(sports|places)\..*\.json$/.test(f)).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(new URL(`${d}/${f}`, PLACES), 'utf8')).name]))));
+const names = new Map(readdirSync(PLACES).flatMap((folder) => (folder.startsWith('PLACE.') ? [] : readdirSync(new URL(`${folder}/`, PLACES)).filter((fileName) => /^(sports|places)\..*\.json$/.test(fileName)).map((fileName) => [fileName.slice(0, -5), JSON.parse(readFileSync(new URL(`${folder}/${fileName}`, PLACES), 'utf8')).name]))));
 /** Each set: its view, and the field to pick in it. */
 const SETS = [
   ...['stage', 'arena', 'stadium', 'studio', 'gathering', 'audience', 'concerthall', 'openfield'].map((view) => ({ view, key: view })),
   ...['sports', 'places'].flatMap((view) => index[view].order.map((field) => ({ view, field, key: field }))),
-].filter((s) => !only || only.includes(s.key));
+].filter((set) => !only || only.includes(set.key));
 
 /** Looks at the set of `view`: its size, its texts, its accessible name. Null until it is drawn. */
-const LOOK = (view) => `(()=>{const c=document.querySelector('#${view}Stage canvas');return c?.xtmTexts&&c.width>300?{w:c.width,h:c.height,label:c.getAttribute('aria-label')??'',t:c.xtmTexts}:null})()`;
+const LOOK = (view) => `(()=>{const canvas=document.querySelector('#${view}Stage canvas');return canvas?.xtmTexts&&canvas.width>300?{width:canvas.width,height:canvas.height,label:canvas.getAttribute('aria-label')??'',texts:canvas.xtmTexts}:null})()`;
 
 /** Gives the faults of one set. */
-function faults({ w, h, label, t }, view) {
-  const bad = [], px = (b) => [b.x0, b.y0, b.x1, b.y1].map(Math.round).join(',');
-  t.forEach((a, i) => {
-    if (![a.x0, a.y0, a.x1, a.y1].every(Number.isFinite)) { bad.push(`"${a.s}" has no place`); return; }
-    if (a.x0 < -1 || a.y0 < -1 || a.x1 > w + 1 || a.y1 > h + 1) bad.push(`"${a.s}" is cut at the edge (${px(a)} in ${w}x${h})`);
-    for (const b of t.slice(i + 1)) if (a.x0 + 1 < b.x1 && b.x0 + 1 < a.x1 && a.y0 + 1 < b.y1 && b.y0 + 1 < a.y1) bad.push(`"${a.s}" and "${b.s}" (${px(a)} / ${px(b)})`);
+function faults({ width, height, label, texts }, view) {
+  const bad = [], pixels = (box) => [box.x0, box.y0, box.x1, box.y1].map(Math.round).join(',');
+  texts.forEach((text, textIndex) => {
+    if (![text.x0, text.y0, text.x1, text.y1].every(Number.isFinite)) { bad.push(`"${text.s}" has no place`); return; }
+    if (text.x0 < -1 || text.y0 < -1 || text.x1 > width + 1 || text.y1 > height + 1) bad.push(`"${text.s}" is cut at the edge (${pixels(text)} in ${width}x${height})`);
+    for (const other of texts.slice(textIndex + 1)) if (text.x0 + 1 < other.x1 && other.x0 + 1 < text.x1 && text.y0 + 1 < other.y1 && other.y0 + 1 < text.y1) bad.push(`"${text.s}" and "${other.s}" (${pixels(text)} / ${pixels(other)})`);
   });
   if (view === 'stage') return bad; // (no intercom on it)
-  const long = t.filter((x) => x.s.startsWith('ANNOUNCER ') && /\d$/.test(x.s)).length, short = t.filter((x) => /^ANN \d$/.test(x.s)).length;
+  const long = texts.filter((text) => text.s.startsWith('ANNOUNCER ') && /\d$/.test(text.s)).length, short = texts.filter((text) => /^ANN \d$/.test(text.s)).length;
   if (long + short !== 8 || (long && short)) bad.push(`${long} turrets say ANNOUNCER and ${short} say ANN, want 8 of one kind`);
-  for (let n = 1; n <= 8; n++) if (!label.includes(`ANNOUNCER ${n}`) || !label.includes(`PANEL ${n}`)) { bad.push(`the accessible name has no ANNOUNCER ${n} or PANEL ${n}`); break; }
+  for (let turret = 1; turret <= 8; turret++) if (!label.includes(`ANNOUNCER ${turret}`) || !label.includes(`PANEL ${turret}`)) { bad.push(`the accessible name has no ANNOUNCER ${turret} or PANEL ${turret}`); break; }
   return bad;
 }
 
-const server = await serve(resolve(o.dir)), base = `http://127.0.0.1:${server.address().port}/`;
+const server = await serve(resolve(options.dir)), base = `http://127.0.0.1:${server.address().port}/`;
 let chrome, failed = 0, looked = 0;
 try {
   chrome = await startChrome();
@@ -78,21 +78,21 @@ try {
         if (view !== at) { await page.open(view); at = view; }
         if (field) await page.run(`document.querySelector('#${view}Stage canvas').xtmTexts=null,window.dispatchEvent(new CustomEvent('xtm-pick',{detail:{view:'${view}',field:'${field}'}}))`);
         for (const demo of [false, true]) {
-          await page.run(`(()=>{const b=document.querySelector('#${view}Stage .vn-demo');if(b&&(b.getAttribute('aria-pressed')==='true')!==${demo})b.click()})()`);
+          await page.run(`(()=>{const button=document.querySelector('#${view}Stage .vn-demo');if(button&&(button.getAttribute('aria-pressed')==='true')!==${demo})button.click()})()`);
           await sleep(250); // (the new set and its names are drawn)
-          let s = null;
-          for (let i = 0; i < 100 && !s; i++) { s = await page.run(LOOK(view)); if (!s) await sleep(100); }
-          const bad = s ? faults(s, view) : ['the set was not drawn'], want = field && names.get(`${view}.${field}`);
-          if (s && field && s.label.split('; ')[0] !== want) bad.unshift(`the set is ${s.label.split('; ')[0]}, want ${want}`);
+          let look = null;
+          for (let attempt = 0; attempt < 100 && !look; attempt++) { look = await page.run(LOOK(view)); if (!look) await sleep(100); }
+          const bad = look ? faults(look, view) : ['the set was not drawn'], want = field && names.get(`${view}.${field}`);
+          if (look && field && look.label.split('; ')[0] !== want) bad.unshift(`the set is ${look.label.split('; ')[0]}, want ${want}`);
           looked++;
           if (!bad.length) continue;
           failed++;
           console.log(`✘ ${view}${field ? `/${field}` : ''} ${size.width}x${size.height}${demo ? ' DEMO' : ''}: ${bad.length}\n    ${bad.slice(0, 6).join('\n    ')}`);
-          if (o.shots) await page.shot(join(o.shots, `${key}-${size.width}${demo ? '-demo' : ''}.png`));
+          if (options.shots) await page.shot(join(options.shots, `${key}-${size.width}${demo ? '-demo' : ''}.png`));
         }
-      } catch (e) { failed++; console.log(`✘ ${view}${field ? `/${field}` : ''} ${size.width}x${size.height}: ${e.message}`); }
+      } catch (lookError) { failed++; console.log(`✘ ${view}${field ? `/${field}` : ''} ${size.width}x${size.height}: ${lookError.message}`); }
     }
-    for (const e of new Set(page.errors)) { failed++; console.log(`✘ script error: ${e}`); }
+    for (const scriptError of new Set(page.errors)) { failed++; console.log(`✘ script error: ${scriptError}`); }
     await page.close();
   }
 } finally { await chrome?.close(); server.close(); }
