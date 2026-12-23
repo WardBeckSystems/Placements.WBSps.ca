@@ -1,0 +1,165 @@
+{
+  "midi_ci_version": 2,
+  "status": "draft",
+  "profile_messages": {
+    "20": "Profile Inquiry",
+    "21": "Reply to Profile Inquiry",
+    "22": "Set Profile On",
+    "23": "Set Profile Off",
+    "24": "Profile Enabled Report",
+    "25": "Profile Disabled Report"
+  },
+  "models": [
+    "M456",
+    "M456B",
+    "M477",
+    "M495"
+  ],
+  "names": [
+    "Stage",
+    "Position",
+    "Return",
+    "Arena",
+    "Position",
+    "Return",
+    "Stadium",
+    "Position",
+    "Return",
+    "Studio",
+    "Position",
+    "Return",
+    "Gathering",
+    "Position",
+    "Return",
+    "Studio Audience",
+    "Position",
+    "Return",
+    "Concert Hall",
+    "Position",
+    "Return",
+    "Open Field",
+    "Position",
+    "Return",
+    "Bobsleigh",
+    "Position",
+    "Return",
+    "Tennis",
+    "Position",
+    "Return",
+    "Ping Pong",
+    "Position",
+    "Return",
+    "Hockey",
+    "Position",
+    "Return",
+    "Boxing",
+    "Position",
+    "Return",
+    "Swimming",
+    "Position",
+    "Return",
+    "Sports",
+    "Position",
+    "Return",
+    "Places",
+    "Position",
+    "Return",
+    "Stereo Monitor Module"
+  ],
+  "devices": [
+    {
+      "plugin": "stage",
+      "bucket": "PLACEMENT",
+      "bucket_identifier": 5,
+      "profile_identifier": [
+        "7D",
+        "00",
+        "00",
+        "05",
+        "01"
+      ],
+      "resources": [
+        "ResourceList",
+        "DeviceInfo",
+        "State"
+      ],
+      "parameters": [
+        {
+          "path": "stage/N/input",
+          "kind": "text"
+        },
+        {
+          "path": "stage/N/level",
+          "kind": "number",
+          "min": -60.0,
+          "max": 10.0,
+          "step": 0.1,
+          "unit": "dB"
+        },
+        {
+          "path": "stage/N/on",
+          "kind": "bool"
+        },
+        {
+          "path": "stage/N/x",
+          "kind": "number",
+          "min": -1.0,
+          "max": 1.0,
+          "step": 0.01,
+          "unit": ""
+        },
+        {
+          "path": "stage/N/y",
+          "kind": "number",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 0.01,
+          "unit": ""
+        },
+        {
+          "path": "stage/N/z",
+          "kind": "number",
+          "min": -1.0,
+          "max": 1.0,
+          "step": 0.01,
+          "unit": ""
+        },
+        {
+          "path": "stage/master/N/format",
+          "kind": "enum",
+          "options": [
+            "2.0",
+            "4.0",
+            "5.1"
+          ]
+        },
+        {
+          "path": "stage/master/N/level",
+          "kind": "number",
+          "min": -60.0,
+          "max": 10.0,
+          "step": 0.1,
+          "unit": "dB"
+        }
+      ]
+    },
+    {
+      "plugin": "venues",
+      "bucket": "CONTROL",
+      "bucket_identifier": 19,
+      "profile_identifier": [
+        "7D",
+        "00",
+        "00",
+        "13",
+        "01"
+      ],
+      "resources": [
+        "ResourceList",
+        "DeviceInfo",
+        "State"
+      ],
+      "parameters": []
+    }
+  ]
+}
