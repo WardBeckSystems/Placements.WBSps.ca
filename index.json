@@ -101,10 +101,11 @@
    "VENUES",
    "DEVICES",
    "BROADCAST",
+   "GAMES",
+   "PERFORMANCES",
+   "WORKPLACES",
    "ELECTION",
-   "LIVE",
    "PUBLIC",
-   "SAFETY",
    "MEDICAL",
    "SCIENCE",
    "MAPS"
@@ -158,7 +159,15 @@
    "gunshot",
    "campus",
    "perimeter",
-   "harbour"
+   "harbour",
+   "office",
+   "boardroom",
+   "newsroom",
+   "callcentre",
+   "courtroom",
+   "legislature",
+   "warehouse",
+   "kitchen"
   ]
  },
  "venues": [

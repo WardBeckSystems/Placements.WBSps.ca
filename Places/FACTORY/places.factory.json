@@ -2,7 +2,7 @@
  "key": "factory",
  "name": "FACTORY",
  "rack": "places",
- "col": "SCIENCE",
+ "col": "WORKPLACES",
  "what": "a machine floor with ultrasonic and acoustic-emission sensors on bearings, pumps and gas lines, the listener at the condition-monitoring station facing the mill",
  "half": [
   20,

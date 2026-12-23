@@ -2,7 +2,7 @@
  "key": "shipbridge",
  "name": "SHIP BRIDGE",
  "rack": "places",
- "col": "SAFETY",
+ "col": "WORKPLACES",
  "what": "a ship's bridge with its wings, the listener at the conning position facing the bow",
  "half": [
   13,

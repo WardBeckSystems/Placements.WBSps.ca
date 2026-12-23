@@ -2,7 +2,7 @@
  "key": "school",
  "name": "SCHOOL",
  "rack": "places",
- "col": "PUBLIC",
+ "col": "WORKPLACES",
  "what": "a school on its PA: classrooms off the main hall, gym, cafeteria, library, the yard, the listener at the PA mic in the main office facing the hall",
  "half": [
   50,

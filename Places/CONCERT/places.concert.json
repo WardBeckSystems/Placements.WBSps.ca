@@ -2,7 +2,7 @@
  "key": "concert",
  "name": "CONCERT",
  "rack": "places",
- "col": "LIVE",
+ "col": "PERFORMANCES",
  "what": "a rock concert in an arena: vocal and instrument mics on stage, wedges, the PA hung either side, the crowd, the listener at the front-of-house desk facing the stage",
  "half": [
   12,

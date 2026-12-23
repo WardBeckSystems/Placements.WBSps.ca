@@ -2,7 +2,7 @@
  "key": "dispatch",
  "name": "911 DISPATCH",
  "rack": "places",
- "col": "SAFETY",
+ "col": "WORKPLACES",
  "what": "a public safety answering point: rows of dispatch consoles, the listener at the supervisor's desk facing the video wall",
  "half": [
   12,

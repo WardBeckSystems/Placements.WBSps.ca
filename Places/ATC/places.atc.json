@@ -2,7 +2,7 @@
  "key": "atc",
  "name": "ATC TOWER",
  "rack": "places",
- "col": "SAFETY",
+ "col": "WORKPLACES",
  "what": "an air traffic control tower cab over the runway and taxiways, the listener at the centre of the cab facing the runway",
  "half": [
   12,

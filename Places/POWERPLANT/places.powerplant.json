@@ -2,7 +2,7 @@
  "key": "powerplant",
  "name": "POWER PLANT",
  "rack": "places",
- "col": "SCIENCE",
+ "col": "WORKPLACES",
  "what": "a turbine hall: the steam turbine and generator on their deck, acoustic sensors on every bearing, the listener at the floor desk facing the turbine",
  "half": [
   44,

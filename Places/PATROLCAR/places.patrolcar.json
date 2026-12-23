@@ -2,7 +2,7 @@
  "key": "patrolcar",
  "name": "PATROL CAR",
  "rack": "places",
- "col": "SAFETY",
+ "col": "WORKPLACES",
  "what": "a police patrol car's cab, the listener at the console between the front seats facing the windscreen",
  "half": [
   1.2,

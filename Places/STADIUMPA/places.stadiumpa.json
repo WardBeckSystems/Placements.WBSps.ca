@@ -2,7 +2,7 @@
  "key": "stadiumpa",
  "name": "STADIUM PA",
  "rack": "places",
- "col": "LIVE",
+ "col": "PERFORMANCES",
  "what": "a stadium's announcer booth over halfway: the PA announcer, the field, referee mic and crowd, the listener in the booth facing the pitch",
  "half": [
   70,

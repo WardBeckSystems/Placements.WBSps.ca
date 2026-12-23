@@ -1,0 +1,584 @@
+{
+ "key": "warehouse",
+ "name": "WAREHOUSE",
+ "rack": "places",
+ "col": "WORKPLACES",
+ "what": "a distribution warehouse: tall racking in aisles, forklifts and a conveyor, dock doors along the wall, the listener at the dispatch cage",
+ "half": [
+  24,
+  16
+ ],
+ "room": [
+  0.05,
+  0.2
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "AISLE 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.6,
+   "y": 0.0
+  },
+  {
+   "ch": 2,
+   "name": "AISLE 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.424,
+   "y": 0.389
+  },
+  {
+   "ch": 3,
+   "name": "AISLE 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.55
+  },
+  {
+   "ch": 4,
+   "name": "AISLE 4",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.424,
+   "y": 0.389
+  },
+  {
+   "ch": 5,
+   "name": "DOCK 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.6,
+   "y": 0.0
+  },
+  {
+   "ch": 6,
+   "name": "DOCK 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.424,
+   "y": -0.389
+  },
+  {
+   "ch": 7,
+   "name": "DOCK 3",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.0,
+   "y": -0.55
+  },
+  {
+   "ch": 8,
+   "name": "FORKLFT",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.424,
+   "y": -0.389
+  },
+  {
+   "ch": 9,
+   "name": "CONVEYOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.306,
+   "y": 0.089
+  },
+  {
+   "ch": 10,
+   "name": "CAGE",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.071,
+   "y": 0.293
+  },
+  {
+   "ch": 11,
+   "name": "ALARM",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.235,
+   "y": 0.204
+  },
+  {
+   "ch": 12,
+   "name": "PA",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.306,
+   "y": -0.089
+  },
+  {
+   "ch": 13,
+   "name": "PACK 1",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": -0.071,
+   "y": -0.293
+  },
+  {
+   "ch": 14,
+   "name": "PACK 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.235,
+   "y": -0.204
+  },
+  {
+   "ch": 15,
+   "name": "DOOR",
+   "mic": "Shotgun",
+   "pattern": "super-cardioid",
+   "x": 0.0,
+   "y": 0.85
+  },
+  {
+   "ch": 16,
+   "name": "FLOOR",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.85,
+   "y": 0.02
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    48,
+    32
+   ],
+   "fill": "#7f858a"
+  },
+  {
+   "t": "box",
+   "at": [
+    -14,
+    0
+   ],
+   "size": [
+    3,
+    24
+   ],
+   "h": 5,
+   "fill": "#c46a1c"
+  },
+  {
+   "t": "box",
+   "at": [
+    -4,
+    0
+   ],
+   "size": [
+    3,
+    24
+   ],
+   "h": 5,
+   "fill": "#c46a1c"
+  },
+  {
+   "t": "box",
+   "at": [
+    6,
+    0
+   ],
+   "size": [
+    3,
+    24
+   ],
+   "h": 5,
+   "fill": "#c46a1c"
+  },
+  {
+   "t": "box",
+   "at": [
+    16,
+    0
+   ],
+   "size": [
+    3,
+    24
+   ],
+   "h": 5,
+   "fill": "#c46a1c"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -14
+   ],
+   "size": [
+    30,
+    1.6
+   ],
+   "h": 0.9,
+   "fill": "#3c4146"
+  }
+ ],
+ "intercom": {
+  "show": "WAREHOUSE",
+  "ports": {
+   "1": [
+    "CTRL",
+    "Control"
+   ],
+   "2": [
+    "OPER",
+    "Operator"
+   ],
+   "3": [
+    "ENG",
+    "Engineer"
+   ],
+   "4": [
+    "SAFE",
+    "Safety"
+   ],
+   "5": [
+    "SIT1",
+    "Site 1"
+   ],
+   "6": [
+    "SIT2",
+    "Site 2"
+   ],
+   "7": [
+    "SIT3",
+    "Site 3"
+   ],
+   "8": [
+    "SIT4",
+    "Site 4"
+   ],
+   "9": [
+    "SIT5",
+    "Site 5"
+   ],
+   "10": [
+    "SIT6",
+    "Site 6"
+   ],
+   "11": [
+    "SIT7",
+    "Site 7"
+   ],
+   "12": [
+    "SIT8",
+    "Site 8"
+   ],
+   "13": [
+    "MNT",
+    "Maintenance"
+   ],
+   "14": [
+    "DATA",
+    "Data"
+   ],
+   "15": [
+    "LOG",
+    "Logistics"
+   ],
+   "16": [
+    "IT",
+    "IT"
+   ],
+   "17": [
+    "SP5",
+    "Spare 5"
+   ],
+   "18": [
+    "SP6",
+    "Spare 6"
+   ],
+   "19": [
+    "SP7",
+    "Spare 7"
+   ],
+   "20": [
+    "SP8",
+    "Spare 8"
+   ],
+   "21": [
+    "SP9",
+    "Spare 9"
+   ],
+   "22": [
+    "SP10",
+    "Spare 10"
+   ],
+   "23": [
+    "SP11",
+    "Spare 11"
+   ],
+   "24": [
+    "SP12",
+    "Spare 12"
+   ],
+   "25": [
+    "TAL1",
+    "Talent 1"
+   ],
+   "26": [
+    "TAL2",
+    "Talent 2"
+   ],
+   "27": [
+    "TAL3",
+    "Talent 3"
+   ],
+   "28": [
+    "TAL4",
+    "Talent 4"
+   ],
+   "29": [
+    "TAL5",
+    "Talent 5"
+   ],
+   "30": [
+    "TAL6",
+    "Talent 6"
+   ],
+   "31": [
+    "TAL7",
+    "Talent 7"
+   ],
+   "32": [
+    "TAL8",
+    "Talent 8"
+   ]
+  },
+  "keys": {
+   "CTRL": [
+    "OPER",
+    "ENG",
+    "SAFE",
+    "SIT1",
+    "SIT2",
+    "SIT3",
+    "SIT4",
+    "SIT5",
+    "SIT6",
+    "SIT7",
+    "SIT8",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4"
+   ],
+   "OPER": [
+    "CTRL",
+    "ENG",
+    "SAFE",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "MNT",
+    "DATA"
+   ],
+   "ENG": [
+    "CTRL",
+    "OPER",
+    "SAFE",
+    "SIT1",
+    "SIT2",
+    "SIT3",
+    "SIT4",
+    "SIT5",
+    "SIT6",
+    "SIT7",
+    "SIT8"
+   ],
+   "SAFE": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "MNT",
+    "DATA"
+   ],
+   "SIT1": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT2": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT3": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT4": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT5": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT6": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT7": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "SIT8": [
+    "CTRL",
+    "ENG",
+    "MNT"
+   ],
+   "MNT": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "DATA",
+    "LOG",
+    "IT",
+    "SP5"
+   ],
+   "DATA": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "LOG",
+    "IT",
+    "SP5"
+   ],
+   "LOG": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "IT",
+    "SP5"
+   ],
+   "IT": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "SP5"
+   ],
+   "SP5": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP6": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP7": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP8": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP9": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP10": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP11": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ],
+   "SP12": [
+    "CTRL",
+    "OPER",
+    "ENG",
+    "SAFE",
+    "MNT",
+    "DATA",
+    "LOG",
+    "IT"
+   ]
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "key": "theatre",
  "name": "THEATRE",
  "rack": "places",
- "col": "LIVE",
+ "col": "PERFORMANCES",
  "what": "a proscenium theatre: actors in lavaliers, boundary mics on the stage lip, the orchestra pit, the house, the listener in the middle of the stalls facing the stage",
  "half": [
   10,

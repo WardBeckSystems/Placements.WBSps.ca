@@ -2,7 +2,7 @@
  "key": "cockpit",
  "name": "COCKPIT",
  "rack": "places",
- "col": "SAFETY",
+ "col": "WORKPLACES",
  "what": "an airliner's flight deck, the listener on the centre line behind the pedestal facing the windscreen",
  "half": [
   1.2,
