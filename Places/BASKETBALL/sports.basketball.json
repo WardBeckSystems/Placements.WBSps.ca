@@ -299,6 +299,30 @@
    "x": 0.15,
    "y": 0.85,
    "to": "CONSOLE"
+  },
+  {
+   "ch": 31,
+   "name": "CLOCK",
+   "role": "Game clock",
+   "at": "ON THE WALL",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.62,
+   "y": 0.97,
+   "to": "CONSOLE",
+   "unit": "M752S-C"
+  },
+  {
+   "ch": 32,
+   "name": "SCOREBOARD",
+   "role": "Scoreboard",
+   "at": "OVER THE FAR END",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.97,
+   "to": "CONSOLE",
+   "unit": "M752S"
   }
  ],
  "floor": [
@@ -768,6 +792,36 @@
    "s": "ANNOUNCER BOOTH",
    "size": 0.5,
    "booth": true
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    19.0
+   ],
+   "size": [
+    6.0,
+    0.35
+   ],
+   "h": 1.8,
+   "y": 5.32,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -10.54,
+    19.0
+   ],
+   "size": [
+    1.6,
+    0.25
+   ],
+   "h": 0.8,
+   "y": 4.52,
+   "fill": "@board",
+   "stroke": "@edge"
   }
  ],
  "intercom": {

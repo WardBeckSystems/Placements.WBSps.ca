@@ -16,11 +16,11 @@ const MICROPHONES = ['Shotgun', 'Ambience condenser', 'Radio lavalier', 'Boundar
   'Line in (radio / comms)', 'Small-diaphragm condenser', 'Measurement condenser', 'Vocal dynamic', 'Large-diaphragm condenser',
   'Hydrophone', 'Instrument dynamic', 'Parabolic dish', 'Infrasound sensor', 'Commentary headset', 'Handheld reporter', 'Gooseneck condenser'];
 const PATTERNS = ['omni', 'cardioid', 'super-cardioid', 'half-cardioid', 'narrow', '—'];
-const AT = ['', 'ANNOUNCER BOOTH', 'FIELD LEVEL', 'FIELD OF PLAY'];
+const AT = ['', 'ANNOUNCER BOOTH', 'FIELD LEVEL', 'FIELD OF PLAY', 'ON THE WALL', 'ON A STAND', 'OVER THE FAR END'];
 /** the set's paints (@name) as the XTM's light theme has them */
 const PAINT = { screen: '#fff', floor: '#e9e6dd', board: '#b9b4a6', edge: '#55524a', drop: '#00000022', ink: '#1d1f24', legend: '#6d6a62',
   live: '#d94a1a', pick: '#d94a1a', off: '#aaa', spk: '#333', field: '#cfe3c8', seat: '#9aa3ad', glass: '#bcd7e688' };
-const MARK = { pos: '#ffffff', 'ANNOUNCER BOOTH': '#f2c230', 'FIELD LEVEL': '#f29a30', 'FIELD OF PLAY': '#7fb3e6' };
+const MARK = { pos: '#ffffff', 'ANNOUNCER BOOTH': '#f2c230', 'FIELD LEVEL': '#f29a30', 'FIELD OF PLAY': '#7fb3e6', 'ON THE WALL': '#e6d27f', 'ON A STAND': '#e6d27f', 'OVER THE FAR END': '#e6d27f' };
 
 const $ = (selector) => document.querySelector(selector);
 const files = new Map();      // name → { data, original (text), originalCompact (once compared) }

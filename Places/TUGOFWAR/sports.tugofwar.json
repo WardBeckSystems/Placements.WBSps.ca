@@ -361,6 +361,30 @@
    "x": 0.75,
    "y": 0.85,
    "to": "CONSOLE"
+  },
+  {
+   "ch": 37,
+   "name": "CLOCK",
+   "role": "Game clock",
+   "at": "ON A STAND",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.62,
+   "y": 0.97,
+   "to": "CONSOLE",
+   "unit": "M752S-C"
+  },
+  {
+   "ch": 38,
+   "name": "SCOREBOARD",
+   "role": "Scoreboard",
+   "at": "OVER THE FAR END",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.97,
+   "to": "CONSOLE",
+   "unit": "M752S"
   }
  ],
  "floor": [
@@ -710,6 +734,81 @@
    "s": "ANNOUNCER BOOTH",
    "size": 0.5,
    "booth": true
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    20.0
+   ],
+   "size": [
+    6.0,
+    0.35
+   ],
+   "h": 1.8,
+   "y": 5.6,
+   "fill": "@board",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -2.52,
+    20.0
+   ],
+   "size": [
+    0.2,
+    0.2
+   ],
+   "h": 5.6,
+   "y": 0,
+   "fill": "@edge",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    2.52,
+    20.0
+   ],
+   "size": [
+    0.2,
+    0.2
+   ],
+   "h": 5.6,
+   "y": 0,
+   "fill": "@edge",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -12.4,
+    20.0
+   ],
+   "size": [
+    0.18,
+    0.18
+   ],
+   "h": 3.2,
+   "y": 0,
+   "fill": "@edge",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -12.4,
+    20.0
+   ],
+   "size": [
+    1.6,
+    0.25
+   ],
+   "h": 0.8,
+   "y": 3.2,
+   "fill": "@board",
+   "stroke": "@edge"
   }
  ],
  "intercom": {
