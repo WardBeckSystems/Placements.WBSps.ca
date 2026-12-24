@@ -53,14 +53,14 @@ const LOOK = (view) => `(()=>{const canvas=document.querySelector('#${view}Stage
 
 /** Gives the faults of one set. */
 function faults({ width, height, label, texts }, view) {
-  const bad = [], pixels = (box) => [box.x0, box.y0, box.x1, box.y1].map(Math.round).join(',');
+  const bad = [], pixels = (box) => [box.left, box.top, box.right, box.bottom].map(Math.round).join(',');
   texts.forEach((text, textIndex) => {
-    if (![text.x0, text.y0, text.x1, text.y1].every(Number.isFinite)) { bad.push(`"${text.s}" has no place`); return; }
-    if (text.x0 < -1 || text.y0 < -1 || text.x1 > width + 1 || text.y1 > height + 1) bad.push(`"${text.s}" is cut at the edge (${pixels(text)} in ${width}x${height})`);
-    for (const other of texts.slice(textIndex + 1)) if (text.x0 + 1 < other.x1 && other.x0 + 1 < text.x1 && text.y0 + 1 < other.y1 && other.y0 + 1 < text.y1) bad.push(`"${text.s}" and "${other.s}" (${pixels(text)} / ${pixels(other)})`);
+    if (![text.left, text.top, text.right, text.bottom].every(Number.isFinite)) { bad.push(`"${text.text}" has no place`); return; }
+    if (text.left < -1 || text.top < -1 || text.right > width + 1 || text.bottom > height + 1) bad.push(`"${text.text}" is cut at the edge (${pixels(text)} in ${width}x${height})`);
+    for (const other of texts.slice(textIndex + 1)) if (text.left + 1 < other.right && other.left + 1 < text.right && text.top + 1 < other.bottom && other.top + 1 < text.bottom) bad.push(`"${text.text}" and "${other.text}" (${pixels(text)} / ${pixels(other)})`);
   });
   if (view === 'stage') return bad; // (no intercom on it)
-  const long = texts.filter((text) => text.s.startsWith('ANNOUNCER ') && /\d$/.test(text.s)).length, short = texts.filter((text) => /^ANN \d$/.test(text.s)).length;
+  const long = texts.filter((text) => text.text.startsWith('ANNOUNCER ') && /\d$/.test(text.text)).length, short = texts.filter((text) => /^ANN \d$/.test(text.text)).length;
   // a label only for a turret inside the window (2026-12-20: labels only for what the window shows): on a long course
   // (road cycling, biathlon, ski mountaineering …) one or two of the 8 turrets are outside it, so up to 8, never none
   if (long + short > 8 || !(long + short) || (long && short)) bad.push(`${long} turrets say ANNOUNCER and ${short} say ANN, want 1 to 8 of one kind`);
