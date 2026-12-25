@@ -821,6 +821,24 @@ The plugin `venues` of the Tap answers here; its code is not in this repo.
 </details>
 <!-- /made:api -->
 
+### POST fields
+
+A field with `?` is optional. `GET` gives the permitted ranges (`level_range`, `formats`, `y_range`).
+
+| Route | Body | What it does |
+|---|---|---|
+| `/api/stage` | `{n: 1…16, flow?, x?: −1…1, y?: 0…1, z?: −1…1, level_db?: −60…10, on?}` | Sets one position |
+| `/api/stage` | `{master: 1…3, format?: "2.0" \| "4.0" \| "5.1", master_db?: −60…10}` | Sets one return (M477) |
+| `/api/<place>` | `{n: 1…16, flow?, x?, y?, z?, level_db?, on?}` | Sets one position |
+| `/api/<place>` | `{master: 1, format?, master_db?}` | Sets the return |
+| `/api/sports`, `/api/places` | `{pick: {key, half: [width, depth] in metres, name?, near?, room?, hall?, late?, home?}}` | Picks the field |
+| `/api/<place>` | `{zone: 1…16, src?, level_db?, mute?, dim?, mono?, talk?, …}` | Sets one loudspeaker zone |
+| `/api/<place>` | `{zone_add: name}` or `{zone_remove: 1…16}` | Adds or removes a zone |
+
+All the zone fields are in the head comment of
+[venues/src/lib.rs](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca/blob/main/rust/venues/src/lib.rs).
+A position cannot take the mix of a place, because that makes a loop.
+
 ## Parameters
 
 <!-- made:params -->
@@ -937,12 +955,12 @@ The example [docs/example.ts](docs/example.ts):
 ```ts
 /**
  * Reads one placement as plain data and prints its patch list. Run it: node docs/example.ts (Node 22.18 or later).
- * Why: the files need no XTM. Any program that reads JSON can use them.
+ * Why: the files need no XTM (Ward-Beck XTM console). Any program that reads JSON (JavaScript Object Notation) can use them.
  */
 import place from '../Places/BIATHLON/sports.biathlon.json' with { type: 'json' };
 
 console.log(`${place.name}: ${place.what}`);
-for (const p of place.patch) console.log(p.ch, p.name, p.mic, p.pattern, p.x, p.y);
+for (const patchRow of place.patch) console.log(patchRow.ch, patchRow.name, patchRow.mic, patchRow.pattern, patchRow.x, patchRow.y);
 ```
 
 Build and test:
@@ -963,7 +981,7 @@ npm install && npx vite
 - **As a face**: the XTM mounts this repo as `Placements.WBSps.ca/`. The face imports the parts that it shares (the module shell, the dot screens) from the `src/` of the XTM, so it runs inside the XTM or a page with that folder. The XTM uses it so (`src/app.ts`):
 
   ```ts
-  mountLazy(stageStageEl, () => import('../Placements.WBSps.ca/Places/PLACE.STAGE.WBSps.ca/web'), (m, el) => new m.StageView(el).build());
+  mountLazy(stageStageElement, () => import('../Placements.WBSps.ca/Places/PLACE.STAGE.WBSps.ca/web'), (loaded, element) => new loaded.StageView(element).build());
   ```
 - **Licence**: Apache 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). Keep the notices. Ward-Beck Systems is a trademark; the licence does not cover the name.
 <!-- /made:reuse -->
@@ -977,6 +995,23 @@ The tests and the procedure by hand: [TEST.md](TEST.md). From the XTM's folder:
 node tools/module-test.mjs Placements.WBSps.ca
 ```
 <!-- /made:test -->
+
+## MIDI 2.0
+
+Each STAGE position and each STAGE return has a MIDI 2.0 device in the bucket PLACEMENT (plugin `stage`).
+The places (plugin `venues`) publish no parameters, thus they have no MIDI 2.0 device. The profile is a draft.
+
+The draft profile is in [midi/README.md](midi/README.md) and `midi/profile.json`. A tool writes these files: do not edit them.
+
+## Install and deploy
+
+The Audio Tap contains this module. The module has no install step of its own.
+
+1. Install the Tap: [Linux steps](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap/blob/main/linux/README.md). Linux is the only build that is tested with system audio.
+2. Open <https://xtm.wbsps.ca>. With the `-site` download, you can open <http://localhost:8467/> with no network.
+
+The placement files are data. The XTM reads them when it is built. To deploy a change, commit it in this
+repository. Then move the submodule pointer in the XTM and build the XTM again.
 
 ## Files
 

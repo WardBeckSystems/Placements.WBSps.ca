@@ -30,7 +30,7 @@ Open the XTM.
 
 1. Open the editor (index.html, online at the Pages site of the repo). Pick a placement and drag a mark. Make sure
    that the patch list next to it is checked while you type.
-2. In the XTM, run `node tools/check-places.mjs`. Make sure that it exits 0 and shows nothing (each file is good).
+2. In the XTM, run `node tools/check-places.mjs`. Make sure that it exits 0 and says `all good`.
 3. Open PLACEMENT → SPORTS and PLACES, and pick a field from the columns. Make sure that its sixteen marks and names
    show on the M456.
 4. Change the patch of a file (a name, a mark) and build the XTM again. Make sure that the M456 shows the change.
