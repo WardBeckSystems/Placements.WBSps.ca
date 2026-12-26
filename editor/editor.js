@@ -27,7 +27,7 @@ const files = new Map();      // name → { data, original (text), originalCompa
 let index, rack = 'sports', current = '', selected = -1, raw = false;
 
 const paint = (paintName, fallback = 'none') => (paintName ? (paintName.startsWith('@') ? PAINT[paintName.slice(1)] ?? '#999' : paintName) : fallback);
-const escapeHtml = (value) => String(value).replace(/[&<>"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[character]);
+const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const text = (data) => JSON.stringify(data, null, 1) + '\n';
 const draftKey = (fileName) => `placements.draft.${fileName}`;
 const status = (message) => { $('#status').textContent = message; };
