@@ -10,7 +10,7 @@
  *   ports  {"1" … "32": [mnemonic (4 letters), role]}: 1-24 the key panels (1 the lead who calls the show, 2-4 the
  *          leads beside them, 5-12 the crew out on the floor, 13-24 the rest), 25-32 the talent on IFB (Interruptible Foldback)
  *   keys   {mnemonic: [mnemonic …]}: who each panel's keys talk and listen to, in key order
- * The XTM (Ward-Beck XTM console) loads it into the MICROCOM production on screen when the place changes (COMS.WBSps.ca/web/show.ts).
+ * The XTM (Ward-Beck XTM console) loads it into the MICROCOM production on screen when the place changes (SUB MODULE - COMS.WBSps.ca/web/show.ts).
  *
  * Reads:   Places/<KEY>/<rack>.<key>.json (name, rack, its column `col`, key, patch)
  * Writes:  Places/<KEY>/<rack>.<key>.json, its `intercom` (always the last field; the rest of the file is left as it is);
@@ -22,7 +22,7 @@
  * Usage:   node tools/intercom-shows.mjs [--dry-run] [--keep]
  * Tutorial: a template is 24 panels and 8 talent; a place picks one by its column (FIELDS → the sports broadcast …),
  *          or its own (SHOW[key]); a sport's officials take the word its patch uses (REFEREE, UMPIRE, JUDGE …).
- * Related: Placements.WBSps.ca/README.md (the fields), COMS.WBSps.ca/Microcom-Simulator (the engine).
+ * Related: SUB MODULE - Placements.WBSps.ca/README.md (the fields), SUB MODULE - COMS.WBSps.ca/Microcom-Simulator (the engine).
  */
 
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';

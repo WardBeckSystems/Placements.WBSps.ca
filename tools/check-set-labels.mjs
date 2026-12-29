@@ -18,8 +18,8 @@
  *
  * Usage (in the XTM):
  *     npx vite build --outDir /tmp/build --emptyOutDir
- *     node Placements.WBSps.ca/tools/check-set-labels.mjs --dir /tmp/build
- *     node Placements.WBSps.ca/tools/check-set-labels.mjs --dir /tmp/build --only arena,blank --shots /tmp/shots
+ *     node SUB MODULE - Placements.WBSps.ca/tools/check-set-labels.mjs --dir /tmp/build
+ *     node SUB MODULE - Placements.WBSps.ca/tools/check-set-labels.mjs --dir /tmp/build --only arena,blank --shots /tmp/shots
  *
  * Exit: 0 all good, 1 a name covers another one, 2 a usage or start error.
  * Related: tools/check-looks.mjs of the XTM (its server and its Chrome), TEST.md
@@ -31,7 +31,7 @@ import { openLook, serve, startChrome } from '../../tools/check-looks.mjs';
 
 const { values: options } = parseArgs({ options: { dir: { type: 'string' }, only: { type: 'string' }, shots: { type: 'string' }, help: { type: 'boolean', short: 'h' } } });
 if (options.help || !options.dir || !existsSync(join(options.dir, 'index.html'))) {
-  console.log('usage: node Placements.WBSps.ca/tools/check-set-labels.mjs --dir BUILD [--only KEY,KEY] [--shots FOLDER]');
+  console.log('usage: node SUB MODULE - Placements.WBSps.ca/tools/check-set-labels.mjs --dir BUILD [--only KEY,KEY] [--shots FOLDER]');
   process.exit(options.help ? 0 : 2);
 }
 if (options.shots) mkdirSync(options.shots, { recursive: true });
