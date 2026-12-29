@@ -60,7 +60,7 @@ function list() {
   const query = $('#find').value.trim().toUpperCase();
   const hit = (fileName) => { if (!query) return true; const data = files.get(fileName).data; return `${data.key} ${data.name}`.toUpperCase().includes(query) || data.patch.some((patchRow) => `${patchRow.name} ${patchRow.mic} ${patchRow.role ?? ''}`.toUpperCase().includes(query)); };
   let html = '';
-  const link = (fileName) => `<a data-f="${fileName}" class="${fileName === current ? 'on' : ''}${dirty(fileName) ? ' dirty' : ''}">${escapeHtml(files.get(fileName).data.name ?? files.get(fileName).data.key)}</a>`;
+  const link = (fileName) => `<a data-f="${escapeHtml(fileName)}" class="${fileName === current ? 'on' : ''}${dirty(fileName) ? ' dirty' : ''}">${escapeHtml(files.get(fileName).data.name ?? files.get(fileName).data.key)}</a>`;
   if (rack === 'venues') html = index.venues.map((key) => `venue.${key}.json`).filter(hit).map(link).join('');
   else for (const column of index[rack].columns) {
     const fileNames = index[rack].order.map((key) => `${rack}.${key}.json`).filter((fileName) => files.get(fileName)?.data.col === column && hit(fileName));
@@ -85,29 +85,30 @@ let view = null;
 const metres = (data, patchRow) => (data.half ? [patchRow.x * data.half[0], patchRow.y * data.half[1]] : [patchRow.x * 10, patchRow.y * 10]);
 
 function shape(floorShape) {
-  const fill = paint(floorShape.fill), stroke = paint(floorShape.stroke), strokeWidth = floorShape.w ?? 0.6;
-  const points = (pointList) => pointList.map(([across, ahead]) => `${across},${-ahead}`).join(' ');
+  // The floor comes from a placement file, a draft or the JSON box: a "number" there can be any text, so each value that goes into markup as it is gets escaped.
+  const fill = escapeHtml(paint(floorShape.fill)), stroke = escapeHtml(paint(floorShape.stroke)), strokeWidth = escapeHtml(floorShape.w ?? 0.6);
+  const points = (pointList) => pointList.map(([across, ahead]) => `${escapeHtml(across)},${-ahead}`).join(' ');
   switch (floorShape.t) {
-    case 'rect': case 'box': return `<rect x="${floorShape.at[0] - floorShape.size[0] / 2}" y="${-floorShape.at[1] - floorShape.size[1] / 2}" width="${floorShape.size[0]}" height="${floorShape.size[1]}" fill="${fill}" stroke="${stroke}" stroke-width="${strokeWidth}" vector-effect="non-scaling-stroke"/>`;
+    case 'rect': case 'box': return `<rect x="${floorShape.at[0] - floorShape.size[0] / 2}" y="${-floorShape.at[1] - floorShape.size[1] / 2}" width="${escapeHtml(floorShape.size[0])}" height="${escapeHtml(floorShape.size[1])}" fill="${fill}" stroke="${stroke}" stroke-width="${strokeWidth}" vector-effect="non-scaling-stroke"/>`;
     case 'poly': return `<polygon points="${points(floorShape.pts)}" fill="${fill}" stroke="${stroke}" vector-effect="non-scaling-stroke"/>`;
     case 'line': return `<poly${floorShape.close ? 'gon' : 'line'} points="${points(floorShape.pts)}" fill="none" stroke="${stroke}" stroke-width="${strokeWidth}" vector-effect="non-scaling-stroke"/>`;
     case 'wall': return `<polyline points="${points(floorShape.pts)}" fill="none" stroke="${stroke === 'none' ? fill : stroke}" stroke-width="3" vector-effect="non-scaling-stroke"/>`;
-    case 'path': return `<polyline points="${points(floorShape.pts)}" fill="none" stroke="${fill}" stroke-width="${floorShape.width}" stroke-linecap="round" stroke-linejoin="round"/>`;
-    case 'circle': return `<ellipse cx="${floorShape.at[0]}" cy="${-floorShape.at[1]}" rx="${floorShape.r}" ry="${floorShape.rz ?? floorShape.r}" fill="${fill}" stroke="${stroke}" vector-effect="non-scaling-stroke"/>`;
+    case 'path': return `<polyline points="${points(floorShape.pts)}" fill="none" stroke="${fill}" stroke-width="${escapeHtml(floorShape.width)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    case 'circle': return `<ellipse cx="${escapeHtml(floorShape.at[0])}" cy="${-floorShape.at[1]}" rx="${escapeHtml(floorShape.r)}" ry="${escapeHtml(floorShape.rz ?? floorShape.r)}" fill="${fill}" stroke="${stroke}" vector-effect="non-scaling-stroke"/>`;
     case 'track': {
       const outerRadius = floorShape.r + floorShape.width, along = floorShape.along ?? 'x', roundedRectangle = (radius) => (along === 'x'
-        ? `<rect x="${floorShape.at[0] - floorShape.straight / 2 - radius}" y="${-floorShape.at[1] - radius}" width="${floorShape.straight + 2 * radius}" height="${2 * radius}" rx="${radius}"`
-        : `<rect x="${floorShape.at[0] - radius}" y="${-floorShape.at[1] - floorShape.straight / 2 - radius}" width="${2 * radius}" height="${floorShape.straight + 2 * radius}" rx="${radius}"`);
-      return `${roundedRectangle(outerRadius)} fill="${fill}"/>${roundedRectangle(floorShape.r)} fill="${paint(floorShape.infield ?? '@field')}"/>`;
+        ? `<rect x="${floorShape.at[0] - floorShape.straight / 2 - radius}" y="${-floorShape.at[1] - radius}" width="${escapeHtml(floorShape.straight + 2 * radius)}" height="${2 * radius}" rx="${escapeHtml(radius)}"`
+        : `<rect x="${floorShape.at[0] - radius}" y="${-floorShape.at[1] - floorShape.straight / 2 - radius}" width="${2 * radius}" height="${escapeHtml(floorShape.straight + 2 * radius)}" rx="${escapeHtml(radius)}"`);
+      return `${roundedRectangle(outerRadius)} fill="${fill}"/>${roundedRectangle(floorShape.r)} fill="${escapeHtml(paint(floorShape.infield ?? '@field'))}"/>`;
     }
     case 'lanes': case 'grid': {
       const [across, ahead] = floorShape.at, [width, depth] = floorShape.size; let html = '';
-      if (floorShape.t === 'lanes') for (let lane = 1; lane < floorShape.n; lane++) html += floorShape.along === 'x' ? `<line x1="${across - width / 2}" x2="${across + width / 2}" y1="${-(ahead - depth / 2 + (depth * lane) / floorShape.n)}" y2="${-(ahead - depth / 2 + (depth * lane) / floorShape.n)}"/>` : `<line y1="${-ahead - depth / 2}" y2="${-ahead + depth / 2}" x1="${across - width / 2 + (width * lane) / floorShape.n}" x2="${across - width / 2 + (width * lane) / floorShape.n}"/>`;
-      else { for (let lineAcross = across - width / 2; lineAcross <= across + width / 2 + 1e-6; lineAcross += floorShape.step) html += `<line x1="${lineAcross}" x2="${lineAcross}" y1="${-ahead - depth / 2}" y2="${-ahead + depth / 2}"/>`; for (let lineAhead = ahead - depth / 2; lineAhead <= ahead + depth / 2 + 1e-6; lineAhead += floorShape.step) html += `<line x1="${across - width / 2}" x2="${across + width / 2}" y1="${-lineAhead}" y2="${-lineAhead}"/>`; }
+      if (floorShape.t === 'lanes') for (let lane = 1; lane < floorShape.n; lane++) html += floorShape.along === 'x' ? `<line x1="${across - width / 2}" x2="${escapeHtml(across + width / 2)}" y1="${-(ahead - depth / 2 + (depth * lane) / floorShape.n)}" y2="${-(ahead - depth / 2 + (depth * lane) / floorShape.n)}"/>` : `<line y1="${-ahead - depth / 2}" y2="${-ahead + depth / 2}" x1="${across - width / 2 + (width * lane) / floorShape.n}" x2="${across - width / 2 + (width * lane) / floorShape.n}"/>`;
+      else { for (let lineAcross = across - width / 2; lineAcross <= across + width / 2 + 1e-6; lineAcross += floorShape.step) html += `<line x1="${lineAcross}" x2="${lineAcross}" y1="${-ahead - depth / 2}" y2="${-ahead + depth / 2}"/>`; for (let lineAhead = ahead - depth / 2; lineAhead <= ahead + depth / 2 + 1e-6; lineAhead += floorShape.step) html += `<line x1="${across - width / 2}" x2="${escapeHtml(across + width / 2)}" y1="${-lineAhead}" y2="${-lineAhead}"/>`; }
       return `<g stroke="${stroke}" stroke-width="${strokeWidth}" vector-effect="non-scaling-stroke">${html}</g>`;
     }
     case 'stands': return '';
-    case 'text': return `<text x="${floorShape.at[0]}" y="${-floorShape.at[1]}" font-size="${floorShape.size}" text-anchor="middle" fill="${paint(floorShape.fill ?? '@ink')}">${escapeHtml(floorShape.s)}</text>`;
+    case 'text': return `<text x="${escapeHtml(floorShape.at[0])}" y="${-floorShape.at[1]}" font-size="${escapeHtml(floorShape.size)}" text-anchor="middle" fill="${escapeHtml(paint(floorShape.fill ?? '@ink'))}">${escapeHtml(floorShape.s)}</text>`;
     default: return '';
   }
 }
@@ -128,12 +129,12 @@ function draw(keepView = false) {
     ? `<ellipse rx="${halfAcross * floorShape.to}" ry="${halfAhead * floorShape.to}" fill="#e3e0d6"/><ellipse rx="${halfAcross * floorShape.from}" ry="${halfAhead * floorShape.from}" fill="#fff"/>`
     : `<rect x="${-halfAcross * floorShape.to}" y="${-halfAhead * floorShape.to}" width="${2 * halfAcross * floorShape.to}" height="${2 * halfAhead * floorShape.to}" fill="#e3e0d6"/><rect x="${-halfAcross * floorShape.from}" y="${-halfAhead * floorShape.from}" width="${2 * halfAcross * floorShape.from}" height="${2 * halfAhead * floorShape.from}" fill="#fff"/>`).join('');
   // the pan's reach (the circle of x² + y² = 1, in metres) and the listener
-  const reach = `<ellipse rx="${halfAcross}" ry="${halfAhead}" fill="none" stroke="#c9c6bd" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`
+  const reach = `<ellipse rx="${escapeHtml(halfAcross)}" ry="${escapeHtml(halfAhead)}" fill="none" stroke="#c9c6bd" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`
     + `<path d="M${-radius * 1.4} ${radius * 1.2} L${radius * 1.4} ${radius * 1.2} L0 ${-radius * 1.4}Z" fill="#1d1f24"/>`;
   const marks = data.patch.map((patchRow, rowIndex) => {
     const [across, ahead] = metres(data, patchRow), fill = rowIndex < 16 ? MARK.pos : MARK[patchRow.at] ?? '#ddd';
     return `<g class="mark${rowIndex === selected ? ' sel' : ''}" data-i="${rowIndex}" transform="translate(${across} ${-ahead})"><circle r="${radius}" fill="${fill}"/>`
-      + `<text x="0" y="${radius * 0.35}" font-size="${radius}" text-anchor="middle" style="stroke-width:${radius * 0.25}px">${patchRow.ch}</text>`
+      + `<text x="0" y="${radius * 0.35}" font-size="${radius}" text-anchor="middle" style="stroke-width:${radius * 0.25}px">${escapeHtml(patchRow.ch)}</text>`
       + `<text x="${radius * 1.4}" y="${-radius * 0.6}" font-size="${radius * 1.05}" style="stroke-width:${radius * 0.3}px">${escapeHtml(patchRow.name)}${patchRow.box ? ` → ${escapeHtml(patchRow.box)}` : ''}</text></g>`;
   }).join('');
   svg.innerHTML = stands + (data.floor ?? []).map(shape).join('') + reach + marks;
@@ -175,10 +176,10 @@ function table() {
   data.patch.forEach((patchRow, rowIndex) => {
     const rowGroup = rowIndex < 16 ? 'POSITIONS' : patchRow.at ?? 'MORE';
     if (rowGroup !== group) { group = rowGroup; html += `<tr class="group"><td colspan="9">${escapeHtml(rowGroup)}</td></tr>`; }
-    html += `<tr data-i="${rowIndex}" class="${rowIndex === selected ? 'sel' : ''}"><td class="n">${patchRow.ch}</td>`
+    html += `<tr data-i="${rowIndex}" class="${rowIndex === selected ? 'sel' : ''}"><td class="n">${escapeHtml(patchRow.ch)}</td>`
       + `<td><input data-k="name" value="${escapeHtml(patchRow.name)}" maxlength="12" title="${escapeHtml(patchRow.role ?? '')}"></td>`
       + `<td><select data-k="mic">${options(MICROPHONES, patchRow.mic)}</select></td><td><select data-k="pattern">${options(PATTERNS, patchRow.pattern)}</select></td>`
-      + `<td><input class="xy" data-k="x" type="number" step="0.01" value="${patchRow.x}"></td><td><input class="xy" data-k="y" type="number" step="0.01" value="${patchRow.y}"></td>`
+      + `<td><input class="xy" data-k="x" type="number" step="0.01" value="${escapeHtml(patchRow.x)}"></td><td><input class="xy" data-k="y" type="number" step="0.01" value="${escapeHtml(patchRow.y)}"></td>`
       + `<td>${rowIndex < 16 ? '' : `<select data-k="at">${options(AT, patchRow.at)}</select>`}</td>`
       + `<td><input data-k="box" value="${escapeHtml(patchRow.box ?? '')}" placeholder="—" title="its M7886 announcer turret (any talent that talks), then the console"></td>`
       + `<td>${rowIndex < 16 ? '' : `<button class="del" title="Remove this channel">✕</button>`}</td></tr>`;
