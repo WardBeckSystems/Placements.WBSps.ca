@@ -259,16 +259,35 @@ $('#dl').onclick = () => {
   setTimeout(() => URL.revokeObjectURL(link.href), 10000);
 };
 
+/** Asks for one line of text in a window of this page. Gives null on Cancel or Escape. Why: not the browser's own box. */
+function askText(question, initial = '') {
+  return new Promise((resolve) => {
+    const dialog = document.createElement('dialog'), form = document.createElement('form'), title = document.createElement('p'), field = document.createElement('input');
+    form.method = 'dialog';
+    title.textContent = question;
+    field.value = initial;
+    field.setAttribute('aria-label', question);
+    field.style.cssText = 'display:block;width:min(70vw,420px);margin-bottom:8px';
+    const key = (text, value) => { const button = document.createElement('button'); button.value = value; button.textContent = text; return button; };
+    form.append(title, field, key('OK', 'ok'), key('Cancel', ''));
+    dialog.append(form);
+    dialog.addEventListener('close', () => { dialog.remove(); resolve(dialog.returnValue === 'ok' ? field.value : null); });
+    document.body.append(dialog);
+    dialog.showModal();
+    field.select();
+  });
+}
+
 $('#commit').onclick = async () => {
   if (!dirty(current)) { status('nothing changed'); return; }
   if (!check() && !confirm('This file has faults (in red). Commit it anyway?')) return;
   let token = localStorage.getItem('placements.token');
   if (!token) {
-    token = prompt(`A GitHub token with Contents read/write on ${REPOSITORY} (kept in this browser only):`) ?? '';
+    token = await askText(`A GitHub token with Contents read/write on ${REPOSITORY} (kept in this browser only):`) ?? '';
     if (!token) return;
     localStorage.setItem('placements.token', token);
   }
-  const message = prompt('What changed?', `${current}: edited in the placements editor`);
+  const message = await askText('What changed?', `${current}: edited in the placements editor`);
   if (!message) return;
   const api = `https://api.github.com/repos/${REPOSITORY}/contents/Places/${current.split('.')[1].toUpperCase()}/${current}`, headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
   status('committing …');
