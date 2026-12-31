@@ -2316,7 +2316,7 @@
         {
           "name": "TALK",
           "where": "When the Audio Tap runs",
-          "does": "Hold it to speak to the zone. It also lights when the intercom or a page speaks to this zone.",
+          "does": "Hold it to speak to the zone; the space bar and Enter do the same when the key has the keyboard. A tap does not leave it on. It also lights when the intercom or a page speaks to this zone.",
           "match": [
             "[data-ls-talk]"
           ]

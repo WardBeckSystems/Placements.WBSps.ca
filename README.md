@@ -1080,7 +1080,7 @@ Each zone of the place has its own M495, up to 16. The five source keys select w
 | 15 | **MUTE** | When the Audio Tap runs. Silences the zone. The key lights. |
 | 16 | **DIM** | When the Audio Tap runs. Makes the zone quieter by DIM LVL. |
 | 17 | **MONO** | When the Audio Tap runs. Plays both channels as one. |
-| 18 | **TALK** | When the Audio Tap runs. Hold it to speak to the zone. It also lights when the intercom or a page speaks to this zone. |
+| 18 | **TALK** | When the Audio Tap runs. Hold it to speak to the zone; the space bar and Enter do the same when the key has the keyboard. A tap does not leave it on. It also lights when the intercom or a page speaks to this zone. |
 | 19 | **LEVEL** | When the Audio Tap runs. Sets the level of the zone from OFF (−60 dB) to +10 dB. A double-click sets it to 0 dB. |
 
 #### How to play the mix of the place in a zone
