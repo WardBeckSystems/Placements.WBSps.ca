@@ -3,10 +3,10 @@
  "name": "BOARDROOM",
  "rack": "places",
  "col": "WORKPLACES",
- "what": "a boardroom: the long table with a boundary mic at each seat, a ceiling array over it, the screen wall at the far end, the listener at the head of the table",
+ "what": "a boardroom: one big table of 12 metres for twenty-two, the chair at its far end under the screen, a gooseneck microphone for each two seats and ceiling arrays; the listener in the middle of the table",
  "half": [
-  7,
-  5
+  4.7,
+  9.52
  ],
  "room": [
   0.1,
@@ -16,131 +16,131 @@
  "patch": [
   {
    "ch": 1,
-   "name": "SEAT 1",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": 0.6,
-   "y": 0.0
+   "name": "CHAIR",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.672
   },
   {
    "ch": 2,
-   "name": "SEAT 2",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": 0.424,
-   "y": 0.389
+   "name": "LEFT 1",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.34,
+   "y": 0.504
   },
   {
    "ch": 3,
-   "name": "SEAT 3",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": 0.0,
-   "y": 0.55
+   "name": "LEFT 2",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.34,
+   "y": 0.252
   },
   {
    "ch": 4,
-   "name": "SEAT 4",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": -0.424,
-   "y": 0.389
+   "name": "LEFT 3",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.34,
+   "y": 0
   },
   {
    "ch": 5,
-   "name": "SEAT 5",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": -0.6,
-   "y": 0.0
+   "name": "LEFT 4",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.34,
+   "y": -0.252
   },
   {
    "ch": 6,
-   "name": "SEAT 6",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": -0.424,
-   "y": -0.389
+   "name": "LEFT 5",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": -0.34,
+   "y": -0.504
   },
   {
    "ch": 7,
-   "name": "SEAT 7",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": -0.0,
-   "y": -0.55
+   "name": "RIGHT 1",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": 0.504
   },
   {
    "ch": 8,
-   "name": "SEAT 8",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": 0.424,
-   "y": -0.389
+   "name": "RIGHT 2",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": 0.252
   },
   {
    "ch": 9,
-   "name": "HEAD",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": 0.306,
-   "y": 0.089
+   "name": "RIGHT 3",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": 0
   },
   {
    "ch": 10,
-   "name": "FOOT",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": 0.071,
-   "y": 0.293
+   "name": "RIGHT 4",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": -0.252
   },
   {
    "ch": 11,
-   "name": "ARRAY L",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": -0.235,
-   "y": 0.204
+   "name": "RIGHT 5",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0.34,
+   "y": -0.504
   },
   {
    "ch": 12,
-   "name": "ARRAY R",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": -0.306,
-   "y": -0.089
+   "name": "FOOT",
+   "mic": "Gooseneck condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": -0.672
   },
   {
    "ch": 13,
-   "name": "SCREEN",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": -0.071,
-   "y": -0.293
+   "name": "CEILNG F",
+   "mic": "Small-diaphragm condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.315
   },
   {
    "ch": 14,
-   "name": "DOOR",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": 0.235,
-   "y": -0.204
+   "name": "CEILNG N",
+   "mic": "Small-diaphragm condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": -0.315
   },
   {
    "ch": 15,
-   "name": "PHONE",
-   "mic": "Shotgun",
-   "pattern": "super-cardioid",
-   "x": 0.0,
-   "y": 0.85
+   "name": "FAR END",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.851
   },
   {
    "ch": 16,
-   "name": "ROOM",
-   "mic": "Boundary",
-   "pattern": "half-cardioid",
-   "x": -0.85,
-   "y": 0.02
+   "name": "DOOR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.681,
+   "y": -0.63
   }
  ],
  "floor": [
@@ -151,10 +151,55 @@
     0
    ],
    "size": [
-    14,
-    10
+    8.4,
+    17
    ],
-   "fill": "#a9a39a"
+   "fill": "#8d9298",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -4.2,
+     8.5
+    ],
+    [
+     4.2,
+     8.5
+    ]
+   ],
+   "h": 2.7,
+   "fill": "#c9c4ba",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    8.4
+   ],
+   "size": [
+    4,
+    0.1
+   ],
+   "h": 2.2,
+   "fill": "#1b1d20",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     4.2,
+     -8.3
+    ],
+    [
+     4.2,
+     -7.4
+    ]
+   ],
+   "stroke": "#e8c23a"
   },
   {
    "t": "box",
@@ -163,92 +208,398 @@
     0
    ],
    "size": [
-    9,
-    2.4
+    2.4,
+    12
    ],
    "h": 0.75,
-   "fill": "#4a3426"
+   "fill": "#4a3426",
+   "top": "#6b4a34",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    5.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    4.2
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    1.8
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    0.6
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    -0.6
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    -1.8
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    -3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    -4.2
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.6,
+    -5.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    5.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    4.2
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    1.8
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -0.6
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -1.8
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -3
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -4.2
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.6,
+    -5.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
   },
   {
    "t": "box",
    "at": [
     0,
-    4.6
+    6.4
    ],
    "size": [
-    6,
-    0.4
+    0.5,
+    0.5
    ],
-   "h": 1.6,
-   "fill": "#1b1d20"
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    -6.4
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.45,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -9.33
+   ],
+   "s": "BOARDROOM",
+   "size": 0.85
   }
  ],
  "intercom": {
   "show": "BOARDROOM",
   "ports": {
    "1": [
-    "CTRL",
-    "Control"
+    "HOST",
+    "Meeting Host"
    ],
    "2": [
-    "OPER",
-    "Operator"
+    "AV",
+    "Audio Video Technician"
    ],
    "3": [
-    "ENG",
-    "Engineer"
-   ],
-   "4": [
-    "SAFE",
-    "Safety"
-   ],
-   "5": [
-    "SIT1",
-    "Site 1"
-   ],
-   "6": [
-    "SIT2",
-    "Site 2"
-   ],
-   "7": [
-    "SIT3",
-    "Site 3"
-   ],
-   "8": [
-    "SIT4",
-    "Site 4"
-   ],
-   "9": [
-    "SIT5",
-    "Site 5"
-   ],
-   "10": [
-    "SIT6",
-    "Site 6"
-   ],
-   "11": [
-    "SIT7",
-    "Site 7"
-   ],
-   "12": [
-    "SIT8",
-    "Site 8"
-   ],
-   "13": [
-    "MNT",
-    "Maintenance"
-   ],
-   "14": [
-    "DATA",
-    "Data"
-   ],
-   "15": [
-    "LOG",
-    "Logistics"
-   ],
-   "16": [
     "IT",
     "IT"
+   ],
+   "4": [
+    "RECP",
+    "Reception"
+   ],
+   "5": [
+    "CHR",
+    "Chair"
+   ],
+   "6": [
+    "PRES",
+    "Presenter"
+   ],
+   "7": [
+    "FAR1",
+    "Far End 1"
+   ],
+   "8": [
+    "FAR2",
+    "Far End 2"
+   ],
+   "9": [
+    "CAM",
+    "Camera"
+   ],
+   "10": [
+    "REC",
+    "Recording"
+   ],
+   "11": [
+    "INT1",
+    "Interpreter 1"
+   ],
+   "12": [
+    "INT2",
+    "Interpreter 2"
+   ],
+   "13": [
+    "CAT",
+    "Catering"
+   ],
+   "14": [
+    "SEC",
+    "Security"
+   ],
+   "15": [
+    "FAC",
+    "Facilities"
+   ],
+   "16": [
+    "SP4",
+    "Spare 4"
    ],
    "17": [
     "SP5",
@@ -316,31 +667,31 @@
    ]
   },
   "keys": {
-   "CTRL": [
-    "OPER",
-    "ENG",
-    "SAFE",
-    "SIT1",
-    "SIT2",
-    "SIT3",
-    "SIT4",
-    "SIT5",
-    "SIT6",
-    "SIT7",
-    "SIT8",
-    "MNT",
-    "DATA",
-    "LOG",
+   "HOST": [
+    "AV",
     "IT",
+    "RECP",
+    "CHR",
+    "PRES",
+    "FAR1",
+    "FAR2",
+    "CAM",
+    "REC",
+    "INT1",
+    "INT2",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4",
     "TAL1",
     "TAL2",
     "TAL3",
     "TAL4"
    ],
-   "OPER": [
-    "CTRL",
-    "ENG",
-    "SAFE",
+   "AV": [
+    "HOST",
+    "IT",
+    "RECP",
     "TAL1",
     "TAL2",
     "TAL3",
@@ -349,196 +700,196 @@
     "TAL6",
     "TAL7",
     "TAL8",
-    "MNT",
-    "DATA"
-   ],
-   "ENG": [
-    "CTRL",
-    "OPER",
-    "SAFE",
-    "SIT1",
-    "SIT2",
-    "SIT3",
-    "SIT4",
-    "SIT5",
-    "SIT6",
-    "SIT7",
-    "SIT8"
-   ],
-   "SAFE": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "TAL1",
-    "TAL2",
-    "TAL3",
-    "TAL4",
-    "TAL5",
-    "TAL6",
-    "TAL7",
-    "TAL8",
-    "MNT",
-    "DATA"
-   ],
-   "SIT1": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT2": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT3": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT4": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT5": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT6": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT7": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "SIT8": [
-    "CTRL",
-    "ENG",
-    "MNT"
-   ],
-   "MNT": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "DATA",
-    "LOG",
-    "IT",
-    "SP5"
-   ],
-   "DATA": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "LOG",
-    "IT",
-    "SP5"
-   ],
-   "LOG": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "IT",
-    "SP5"
+    "CAT",
+    "SEC"
    ],
    "IT": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
+    "HOST",
+    "AV",
+    "RECP",
+    "CHR",
+    "PRES",
+    "FAR1",
+    "FAR2",
+    "CAM",
+    "REC",
+    "INT1",
+    "INT2"
+   ],
+   "RECP": [
+    "HOST",
+    "AV",
+    "IT",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "CAT",
+    "SEC"
+   ],
+   "CHR": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "PRES": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "FAR1": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "FAR2": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "CAM": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "REC": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "INT1": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "INT2": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "CAT": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "SEC",
+    "FAC",
+    "SP4",
+    "SP5"
+   ],
+   "SEC": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "FAC",
+    "SP4",
+    "SP5"
+   ],
+   "FAC": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "SP4",
+    "SP5"
+   ],
+   "SP4": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
     "SP5"
    ],
    "SP5": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP6": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP7": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP8": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP9": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP10": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP11": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ],
    "SP12": [
-    "CTRL",
-    "OPER",
-    "ENG",
-    "SAFE",
-    "MNT",
-    "DATA",
-    "LOG",
-    "IT"
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
    ]
   }
  }

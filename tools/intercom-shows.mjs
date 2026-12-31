@@ -115,6 +115,11 @@ BY_COLUMN.ELECTION = () => TV(run('RMT', 'Remote', 8), [['DEC', 'Decision Desk']
   ['BOOK', 'Bookings'], ['GFX', 'Graphics'], ['PROM', 'Prompter'], ['MCR', 'Master Control'], ['TX', 'Transmission'], ['A2', 'Audio Assist'], ['FM', 'Floor Manager'], ['SOC', 'Social']],
 [['ANCH', 'Anchor'], ['AN1', 'Analyst 1'], ['AN2', 'Analyst 2'], ['PAN1', 'Panel 1'], ['PAN2', 'Panel 2'], ['RPT1', 'Reporter 1'], ['RPT2', 'Reporter 2'], ['MAPT', 'Map Talent']]);
 
+/** The meeting rooms, from one seat to the boardroom: the same people run them. */
+const MEETING = OPERATIONS(['HOST', 'Meeting Host'], [['AV', 'Audio Video Technician'], ['IT', 'IT'], ['RECP', 'Reception']],
+  [['CHR', 'Chair'], ['PRES', 'Presenter'], ['FAR1', 'Far End 1'], ['FAR2', 'Far End 2'], ['CAM', 'Camera'], ['REC', 'Recording'], ['INT1', 'Interpreter 1'], ['INT2', 'Interpreter 2']],
+  [['CAT', 'Catering'], ['SEC', 'Security'], ['FAC', 'Facilities']]);
+
 /** places with their own crew */
 const SHOW = {
   runway: () => OPERATIONS(['CALL', 'Show Caller'], [['PRD', 'Producer'], ['A1', 'Audio'], ['LX', 'Lighting']],
@@ -186,6 +191,7 @@ const SHOW = {
     [['GEN', 'Generator'], ['BOIL', 'Boiler'], ['COND', 'Condenser'], ['FEED', 'Feedwater'], ['XFMR', 'Transformer'], ['LUBE', 'Lube Oil'], ['CRNE', 'Crane'], ['CHEM', 'Chemistry']],
     [['GRID', 'Grid'], ['MNT', 'Maintenance'], ['FIRE', 'Fire']]),
   testmeters: () => OPERATIONS(['LEAD', 'Test Lead'], [['ENG', 'Engineer'], ['CAL', 'Calibration'], ['DATA', 'Data']], run('ARP', 'Test Meter', 8)),
+  confsingle: () => MEETING, confdouble: () => MEETING, confmedium: () => MEETING, conflarge: () => MEETING, boardroom: () => MEETING,
   blank: () => ({ panels: fill([], 24, 'P', 'Panel'), ifb: fill([], 8, 'IFB', 'IFB') }),
 };
 

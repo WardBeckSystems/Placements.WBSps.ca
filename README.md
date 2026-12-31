@@ -2063,6 +2063,7 @@ repository. Then move the submodule pointer in the XTM and build the XTM again.
 | `index.html`, `editor/editor.js`, `editor/access-token.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
 | `tools/intercom-shows.mjs` | Writes the `intercom` show into each placement |
 | `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS bucket (`Places/<KEY>/sports.<key>.json`) and adds it to `index.json` |
+| `tools/conference-rooms.mjs` | Writes the meeting rooms of PLACES (CONF SINGLE, DOUBLE, MEDIUM, LARGE and BOARDROOM) and adds them to `index.json` |
 | `tools/productions.mjs` | Writes the production formats of PLACES (`Places/<KEY>/places.<key>.json`) and adds them to `index.json` |
 | `test/module-test.json` | The views, the models and the checks that `tools/module-test.mjs` of the XTM runs |
 

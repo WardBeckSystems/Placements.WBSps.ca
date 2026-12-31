@@ -1,0 +1,700 @@
+{
+ "key": "confmedium",
+ "name": "CONF MEDIUM",
+ "rack": "places",
+ "col": "WORKPLACES",
+ "what": "a conference room for eight: four on each side of the table, boundary microphones along it, a ceiling array and a screen on the far wall; the listener in the middle of the table",
+ "half": [
+  2.69,
+  3.58
+ ],
+ "room": [
+  0.06,
+  0.22
+ ],
+ "hall": true,
+ "patch": [
+  {
+   "ch": 1,
+   "name": "LEFT 1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": 0.355
+  },
+  {
+   "ch": 2,
+   "name": "LEFT 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": 0.12
+  },
+  {
+   "ch": 3,
+   "name": "LEFT 3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": -0.117
+  },
+  {
+   "ch": 4,
+   "name": "LEFT 4",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": -0.409,
+   "y": -0.355
+  },
+  {
+   "ch": 5,
+   "name": "RIGHT 1",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.409,
+   "y": 0.355
+  },
+  {
+   "ch": 6,
+   "name": "RIGHT 2",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.409,
+   "y": 0.12
+  },
+  {
+   "ch": 7,
+   "name": "RIGHT 3",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.409,
+   "y": -0.117
+  },
+  {
+   "ch": 8,
+   "name": "RIGHT 4",
+   "mic": "Boundary",
+   "pattern": "half-cardioid",
+   "x": 0.409,
+   "y": -0.355
+  },
+  {
+   "ch": 9,
+   "name": "CEILNG F",
+   "mic": "Small-diaphragm condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": 0.279
+  },
+  {
+   "ch": 10,
+   "name": "CEILNG N",
+   "mic": "Small-diaphragm condenser",
+   "pattern": "cardioid",
+   "x": 0,
+   "y": -0.279
+  },
+  {
+   "ch": 11,
+   "name": "FAR L",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": -0.372,
+   "y": 0.81
+  },
+  {
+   "ch": 12,
+   "name": "FAR R",
+   "mic": "Line in (radio / comms)",
+   "pattern": "—",
+   "x": 0.372,
+   "y": 0.81
+  },
+  {
+   "ch": 13,
+   "name": "SCREEN",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0,
+   "y": 0.838
+  },
+  {
+   "ch": 14,
+   "name": "LAPTOP",
+   "mic": "Line in (DI)",
+   "pattern": "—",
+   "x": 0,
+   "y": -0.447
+  },
+  {
+   "ch": 15,
+   "name": "DOOR",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": 0.743,
+   "y": -0.615
+  },
+  {
+   "ch": 16,
+   "name": "ROOM",
+   "mic": "Ambience condenser",
+   "pattern": "cardioid",
+   "x": -0.743,
+   "y": -0.559
+  }
+ ],
+ "floor": [
+  {
+   "t": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    4.8,
+    6.4
+   ],
+   "fill": "#8d9298",
+   "stroke": "@edge"
+  },
+  {
+   "t": "wall",
+   "pts": [
+    [
+     -2.4,
+     3.2
+    ],
+    [
+     2.4,
+     3.2
+    ]
+   ],
+   "h": 1.92,
+   "fill": "#c9c4ba",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    3.1
+   ],
+   "size": [
+    1.8,
+    0.1
+   ],
+   "h": 1.1,
+   "fill": "#1b1d20",
+   "stroke": "@edge"
+  },
+  {
+   "t": "line",
+   "pts": [
+    [
+     2.4,
+     -3
+    ],
+    [
+     2.4,
+     -2.1
+    ]
+   ],
+   "stroke": "#e8c23a"
+  },
+  {
+   "t": "box",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    1.4,
+    3.4
+   ],
+   "h": 0.53,
+   "fill": "#4a3426",
+   "top": "#6b4a34",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.1,
+    1.27
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.1,
+    0.43
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.1,
+    -0.42
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    -1.1,
+    -1.27
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.1,
+    1.27
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.1,
+    0.43
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.1,
+    -0.42
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "box",
+   "at": [
+    1.1,
+    -1.27
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "h": 0.32,
+   "fill": "@seat",
+   "stroke": "@edge"
+  },
+  {
+   "t": "text",
+   "at": [
+    0,
+    -3.71
+   ],
+   "s": "MEDIUM",
+   "size": 0.32
+  }
+ ],
+ "intercom": {
+  "show": "CONF MEDIUM",
+  "ports": {
+   "1": [
+    "HOST",
+    "Meeting Host"
+   ],
+   "2": [
+    "AV",
+    "Audio Video Technician"
+   ],
+   "3": [
+    "IT",
+    "IT"
+   ],
+   "4": [
+    "RECP",
+    "Reception"
+   ],
+   "5": [
+    "CHR",
+    "Chair"
+   ],
+   "6": [
+    "PRES",
+    "Presenter"
+   ],
+   "7": [
+    "FAR1",
+    "Far End 1"
+   ],
+   "8": [
+    "FAR2",
+    "Far End 2"
+   ],
+   "9": [
+    "CAM",
+    "Camera"
+   ],
+   "10": [
+    "REC",
+    "Recording"
+   ],
+   "11": [
+    "INT1",
+    "Interpreter 1"
+   ],
+   "12": [
+    "INT2",
+    "Interpreter 2"
+   ],
+   "13": [
+    "CAT",
+    "Catering"
+   ],
+   "14": [
+    "SEC",
+    "Security"
+   ],
+   "15": [
+    "FAC",
+    "Facilities"
+   ],
+   "16": [
+    "SP4",
+    "Spare 4"
+   ],
+   "17": [
+    "SP5",
+    "Spare 5"
+   ],
+   "18": [
+    "SP6",
+    "Spare 6"
+   ],
+   "19": [
+    "SP7",
+    "Spare 7"
+   ],
+   "20": [
+    "SP8",
+    "Spare 8"
+   ],
+   "21": [
+    "SP9",
+    "Spare 9"
+   ],
+   "22": [
+    "SP10",
+    "Spare 10"
+   ],
+   "23": [
+    "SP11",
+    "Spare 11"
+   ],
+   "24": [
+    "SP12",
+    "Spare 12"
+   ],
+   "25": [
+    "TAL1",
+    "Talent 1"
+   ],
+   "26": [
+    "TAL2",
+    "Talent 2"
+   ],
+   "27": [
+    "TAL3",
+    "Talent 3"
+   ],
+   "28": [
+    "TAL4",
+    "Talent 4"
+   ],
+   "29": [
+    "TAL5",
+    "Talent 5"
+   ],
+   "30": [
+    "TAL6",
+    "Talent 6"
+   ],
+   "31": [
+    "TAL7",
+    "Talent 7"
+   ],
+   "32": [
+    "TAL8",
+    "Talent 8"
+   ]
+  },
+  "keys": {
+   "HOST": [
+    "AV",
+    "IT",
+    "RECP",
+    "CHR",
+    "PRES",
+    "FAR1",
+    "FAR2",
+    "CAM",
+    "REC",
+    "INT1",
+    "INT2",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4"
+   ],
+   "AV": [
+    "HOST",
+    "IT",
+    "RECP",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "CAT",
+    "SEC"
+   ],
+   "IT": [
+    "HOST",
+    "AV",
+    "RECP",
+    "CHR",
+    "PRES",
+    "FAR1",
+    "FAR2",
+    "CAM",
+    "REC",
+    "INT1",
+    "INT2"
+   ],
+   "RECP": [
+    "HOST",
+    "AV",
+    "IT",
+    "TAL1",
+    "TAL2",
+    "TAL3",
+    "TAL4",
+    "TAL5",
+    "TAL6",
+    "TAL7",
+    "TAL8",
+    "CAT",
+    "SEC"
+   ],
+   "CHR": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "PRES": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "FAR1": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "FAR2": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "CAM": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "REC": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "INT1": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "INT2": [
+    "HOST",
+    "IT",
+    "CAT"
+   ],
+   "CAT": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "SEC",
+    "FAC",
+    "SP4",
+    "SP5"
+   ],
+   "SEC": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "FAC",
+    "SP4",
+    "SP5"
+   ],
+   "FAC": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "SP4",
+    "SP5"
+   ],
+   "SP4": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP5"
+   ],
+   "SP5": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP6": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP7": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP8": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP9": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP10": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP11": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ],
+   "SP12": [
+    "HOST",
+    "AV",
+    "IT",
+    "RECP",
+    "CAT",
+    "SEC",
+    "FAC",
+    "SP4"
+   ]
+  }
+ }
+}
