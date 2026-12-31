@@ -1,0 +1,2391 @@
+{
+  "modules": [
+    {
+      "model": "M456",
+      "name": "Stage",
+      "purpose": "The M456 Stage mixes up to sixteen microphones by where they stand on a stage. Use it to place a band or a panel in front of the listener, without a pan knob for each channel.",
+      "works": "You look at the stage from the house. Left and right on the floor is left and right in the sound. The back of the stage goes to the front loudspeakers, and the front edge goes to the surrounds. The height of a column is its level. The stage is the only place with three M477 modules, so it makes three mixes at the same time. The Audio Tap does the mixing, and the flows start with wbs-stage-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the stage with a column for each position. A flat column is off, and the top is +10 dB. Green has sound, and a yellow ring shows the picked one. Drag a column to move it, and drag its top for its level. Drag it with Shift for its height.",
+          "match": [
+            ".st-screen canvas",
+            ".vn-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "place a band on the stage",
+          "steps": [
+            "Start the Ward-Beck Audio Tap.",
+            "Click the first column on the Map.",
+            "Pick the microphone at the red screen of the M456B.",
+            "Drag the column to the place where the player stands.",
+            "Do the same for the other players.",
+            "Pick the flow wbs-stage-mix as an input of the console."
+          ],
+          "result": "You hear each player from the place where the column stands."
+        },
+        {
+          "title": "change the balance of the mix",
+          "steps": [
+            "Play the music.",
+            "Drag the top of a column up to make it louder.",
+            "Drag the top of a column down to make it quieter."
+          ],
+          "result": "The height of the columns shows the balance."
+        },
+        {
+          "title": "make a stereo mix and a 5.1 mix at the same time",
+          "steps": [
+            "Push 2.0 on the first M477.",
+            "Push 5.1 on the second M477.",
+            "Listen to the flow of each M477."
+          ],
+          "result": "Both flows have the same stage, each for its own loudspeakers."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "Nothing moves when you drag a column.",
+          "cause": "The Audio Tap does not run. The stage needs it for each change.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "A sound comes from behind the listener.",
+          "cause": "Its column is near the front edge, which belongs to the surrounds.",
+          "remedy": "Drag the column toward the back of the stage."
+        }
+      ],
+      "notes": [
+        "The sixteen sources are the same in all places. The other places show the same microphones at other marks."
+      ]
+    },
+    {
+      "model": "M456B",
+      "name": "Position",
+      "purpose": "The M456B holds the settings of the one position that you picked on the map. Use it to give the position a sound, a name and an exact place.",
+      "works": "The map and this module work on the same position: a drag on the map turns these knobs, and a knob moves the column. The source is a flow of the Audio Tap. The Tap makes it mono and puts it into the mix of the place. All places share the same sixteen sources, but each place keeps its own marks and levels. The Stage has no list of objects.",
+      "controls": [
+        {
+          "name": "Name",
+          "does": "Shows the name of the position. Click it to type up to 8 characters.",
+          "match": [
+            "[data-vn-name]",
+            "[data-st-name]"
+          ]
+        },
+        {
+          "name": "Source screen",
+          "does": "The red screen. Selects the flow that sounds at this position. The mix of a place is not in the list.",
+          "match": [
+            "[data-vn-input]",
+            "[data-st-input]"
+          ]
+        },
+        {
+          "name": "Object screen",
+          "where": "In all places except the Stage",
+          "does": "Selects what the map draws at the position, such as a podium, a chair or a guitar. It does not change the sound.",
+          "match": [
+            "[data-vn-what]"
+          ]
+        },
+        {
+          "name": "BACK and NEXT",
+          "does": "Pick the position before or after this one, 1 to 16.",
+          "match": [
+            "prev",
+            "next"
+          ]
+        },
+        {
+          "name": "LEVEL",
+          "does": "Sets the level from OFF (−60 dB) to +10 dB. It starts at 0 dB. The column gets taller or shorter.",
+          "match": [
+            "lv"
+          ]
+        },
+        {
+          "name": "PAN",
+          "does": "Moves the position to the left or to the right.",
+          "match": [
+            "pan"
+          ]
+        },
+        {
+          "name": "PUSH",
+          "does": "Moves the position nearer to you (F) or farther away (B).",
+          "match": [
+            "push"
+          ]
+        },
+        {
+          "name": "PICK",
+          "does": "Moves the position up to the ceiling (C) or down to the floor (F).",
+          "match": [
+            "pull"
+          ]
+        },
+        {
+          "name": "Signal lamp",
+          "does": "Green while the source is above −50 dBFS.",
+          "match": [
+            "[data-ir-lamp=\"sig\"]"
+          ]
+        },
+        {
+          "name": "ON",
+          "does": "Lit: the position is in the mix. Out: it stands on the map, but you do not hear it.",
+          "match": [
+            "on"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "give a microphone its place",
+          "steps": [
+            "Push NEXT until the Name shows the position that you want.",
+            "Click the Source screen and pick the microphone.",
+            "Push ON until it lights.",
+            "Turn PAN and PUSH until the column stands where the person stands.",
+            "Turn LEVEL to set how loud it is."
+          ],
+          "result": "The Signal lamp is green when the person speaks, and the sound comes from that place."
+        },
+        {
+          "title": "name the positions",
+          "steps": [
+            "Click the Name.",
+            "Type the name and push the Enter key.",
+            "Push NEXT and do the same for the next position."
+          ],
+          "result": "The map and this module show the names."
+        },
+        {
+          "title": "take one microphone out for a moment",
+          "steps": [
+            "Click its column on the map.",
+            "Push ON so that its light goes out.",
+            "Push ON again to bring it back."
+          ],
+          "result": "Its place and its level stay the same."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The Signal lamp is dark.",
+          "cause": "The source is silent, or no source is picked.",
+          "remedy": "Click the Source screen and pick a flow that has sound."
+        },
+        {
+          "sign": "The Signal lamp is green, but you do not hear the position.",
+          "cause": "ON is out, or LEVEL is at OFF.",
+          "remedy": "Push ON until it lights, and turn LEVEL up."
+        },
+        {
+          "sign": "A new source also changed in another place.",
+          "cause": "All places share one set of sources.",
+          "remedy": "This is normal. Only the marks and the levels are different in each place."
+        },
+        {
+          "sign": "The Source screen shows no TAP.",
+          "cause": "The Audio Tap does not run on this computer.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M477",
+      "name": "Return",
+      "purpose": "The M477 sets for which loudspeakers a place is mixed, and how loud that mix is. Use it to change from stereo to surround, and to watch the level of the mix.",
+      "works": "The Audio Tap mixes the sixteen positions for the format that you select. The mix leaves as a flow with the name of the place, such as wbs-arena-mix, that any other module can take. Each place has one M477. Only the Stage has three, and each of those makes its own mix.",
+      "controls": [
+        {
+          "name": "VU meter",
+          "does": "Shows the loudest channel of the mix. 0 VU is −20 dBFS.",
+          "match": [
+            "[data-ir-vu=\"out\"]",
+            ".ir-vu"
+          ]
+        },
+        {
+          "name": "2.0, 4.0 and 5.1",
+          "does": "Select the loudspeakers: left and right, the same with two surrounds, or full surround with centre and LFE. The start depends on the place.",
+          "match": [
+            "fmt"
+          ]
+        },
+        {
+          "name": "RETURN LEVEL",
+          "does": "Sets the level of the full mix from OFF (−60 dB) to +10 dB. It starts at 0 dB.",
+          "match": [
+            "mlv"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "send the mix of a place to the air",
+          "steps": [
+            "Push 2.0 for a stereo programme, or 5.1 for a surround programme.",
+            "Turn RETURN LEVEL until the VU meter moves around 0 VU.",
+            "Open the list of an input of the console and pick the mix of the place."
+          ],
+          "result": "The console has the full place on one input."
+        },
+        {
+          "title": "compare stereo and surround",
+          "steps": [
+            "Listen to the mix.",
+            "Push 5.1, then push 2.0.",
+            "Look at the loudspeakers on the map."
+          ],
+          "result": "The map draws the loudspeakers of the lit format, and the sound follows."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The VU meter stays at the bottom.",
+          "cause": "No position has sound, or RETURN LEVEL is at OFF.",
+          "remedy": "Look for green columns on the map, then turn RETURN LEVEL up."
+        },
+        {
+          "sign": "The surround loudspeakers are silent.",
+          "cause": "2.0 is lit, or all positions stand at the front.",
+          "remedy": "Push 5.1 and move a position to the sides or behind."
+        },
+        {
+          "sign": "The keys do nothing.",
+          "cause": "The Audio Tap does not run. The format needs it.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Arena",
+      "purpose": "The M456 Arena mixes in the round: the listener stands on the centre spot, and the sound comes from all sides. Use it for a show with the public all around.",
+      "works": "The direction from the centre to a column is the direction that you hear. The distance is the focus: on the centre spot it comes from all loudspeakers, and at the rail only from its own side. Distance does not make it later or quieter. Positions 1 to 6 start in a ring on the floor, and 7 to 16 start near the rail. The mix goes out as the flow wbs-arena-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the round floor, the rail and the seats, with you in the middle. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "put the applause all around the listener",
+          "steps": [
+            "Pick an audience microphone for each of the positions 7 to 16.",
+            "Leave their columns near the rail.",
+            "Push 5.1 on the M477.",
+            "Drag their tops until the applause has the correct level."
+          ],
+          "result": "The applause comes from all sides."
+        },
+        {
+          "title": "move a singer through the arena",
+          "steps": [
+            "Click the column of the singer.",
+            "Drag it slowly across the floor, over the centre spot.",
+            "Listen to the direction."
+          ],
+          "result": "The voice opens to all loudspeakers at the centre and closes again on the other side."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "A sound has no direction.",
+          "cause": "Its column is on the centre spot.",
+          "remedy": "Drag it toward the rail."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Stadium",
+      "purpose": "The M456 Stadium mixes a large field with stands around it. Use it for field sports, where a far microphone must also sound far.",
+      "works": "You stand on the centre spot. The direction of a column is its direction in the sound, as in the Arena. In addition, a far column is heard later, up to about 0.17 s at the far end. Positions 1 to 4 start near the centre, 5 to 10 half way out, and 11 to 16 near the stands. The mix goes out as the flow wbs-stadium-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the field with its stripes and the stands. While you move a column, it shows its delay. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "place the crowd and the field",
+          "steps": [
+            "Pick the field microphones for the positions 1 to 10.",
+            "Pick the crowd microphones for the positions 11 to 16.",
+            "Drag each column to the place of its microphone.",
+            "Lower the crowd until you hear the ball."
+          ],
+          "result": "The field is clear, and the crowd is behind it."
+        },
+        {
+          "title": "follow a player down the field",
+          "steps": [
+            "Click the column of the microphone.",
+            "Drag it slowly while it plays.",
+            "Read the delay on the Map."
+          ],
+          "result": "The delay glides, so you hear the player go away without a click."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "A sound comes too late for the picture.",
+          "cause": "Its column stands far from the centre, and distance adds delay.",
+          "remedy": "Drag the column nearer to the centre."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Studio",
+      "purpose": "The M456 Studio mixes a live room that you see through the glass of the control room. Use it to put players into one room, some near and some far.",
+      "works": "Left and right on the floor is left and right on the loudspeakers. The distance from the glass is how much of the room you hear: dry at the glass, full of room at the back wall. In 4.0 and 5.1, the surrounds carry the room. Positions 1 to 6 start near the glass, 7 to 12 in the middle, and 13 to 16 at the back. The mix goes out as the flow wbs-studio-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the wood floor and the walls behind the glass, with the loudspeakers on the console. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "put a voice in front of a band",
+          "steps": [
+            "Pick the voice for position 1 and drag its column to the glass.",
+            "Pick the players for other positions.",
+            "Drag their columns toward the back wall.",
+            "Drag the top of the voice up until it is clear."
+          ],
+          "result": "The voice is dry and near, and the band is in the room behind it."
+        },
+        {
+          "title": "give a dry recording some room",
+          "steps": [
+            "Pick the recording as the source of a position.",
+            "Drag its column slowly to the back wall.",
+            "Stop where the room is correct."
+          ],
+          "result": "You hear the recording inside the room."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The mix sounds far away.",
+          "cause": "Too many columns are at the back wall.",
+          "remedy": "Drag the important ones to the glass."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ],
+      "notes": [
+        "The M477 starts at 2.0 here."
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Gathering",
+      "purpose": "The M456 Gathering mixes a meeting room with presenters at the front and people in rows. Use it for a conference, a lecture or a service.",
+      "works": "The presenters are on the front loudspeakers. A person farther back moves to the surrounds, half of the sound at the back row, and has more of the room. Positions 1 to 3 start as presenters at podiums, and 4 to 16 as people on chairs. You can put a table, a pulpit or an instrument at each position. The mix goes out as the flow wbs-gathering-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the room from the back, with the screen at the front and the rows of chairs. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "set up a meeting with questions from the room",
+          "steps": [
+            "Pick the microphones of the presenters for positions 1 to 3.",
+            "Pick the microphones of the room for the next positions.",
+            "Drag each column to the seat of its microphone.",
+            "Lower the room microphones until a question starts."
+          ],
+          "result": "The presenters come from the front, and a question comes from its seat."
+        },
+        {
+          "title": "change the room into a small concert",
+          "steps": [
+            "Click a column at the front.",
+            "Click the Object screen of the M456B and pick an instrument.",
+            "Pick the sound of that instrument.",
+            "Do the same for the other players."
+          ],
+          "result": "The map shows the instruments where they sound."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "A presenter sounds far away.",
+          "cause": "The column stands in the rows, where the room is louder.",
+          "remedy": "Drag it to the front of the room."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ],
+      "notes": [
+        "The M477 starts at 2.0 here."
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Studio Audience",
+      "purpose": "The M456 Studio Audience mixes a television show with hosts on a set and an audience on steps. Use it to keep the hosts clear and put the laughter behind the viewer.",
+      "works": "The set is on the front loudspeakers. Higher on the steps, a column moves to the surrounds, three quarters of it at the top, and has more of the room. Positions 1 to 4 start as the microphones of the hosts, and 5 to 16 as seats of the audience. The mix goes out as the flow wbs-audience-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the set with its APPLAUSE sign from the top of the steps. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "balance the hosts and the laughter",
+          "steps": [
+            "Pick the microphones of the hosts for positions 1 to 4.",
+            "Pick the audience microphones for positions 5 and higher.",
+            "Play a rehearsal with applause.",
+            "Drag the tops of the audience columns until the hosts stay clear."
+          ],
+          "result": "The hosts are in front, and the audience is around the viewer."
+        },
+        {
+          "title": "bring one guest from the audience to the set",
+          "steps": [
+            "Click the column of the guest.",
+            "Drag it down the steps to the set."
+          ],
+          "result": "The voice moves from behind the viewer to the front."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The applause covers the hosts.",
+          "cause": "The audience columns are too tall, or they stand near the set.",
+          "remedy": "Drag their tops down and move them up the steps."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ],
+      "notes": [
+        "The M477 starts at 2.0 here."
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Concert Hall",
+      "purpose": "The M456 Concert Hall mixes an orchestra on a stage and an audience in a long hall. Use it for music that needs a large, warm room around it.",
+      "works": "On the stage, a column is on the front loudspeakers, and farther back it gets more of the hall. In the stalls, a column goes to the surrounds, two thirds of it at the back row. The hall has a long decay. Positions 1 to 12 start as the orchestra: strings in front, winds behind them, brass and timpani at the back. Positions 13 to 16 are the audience. The mix goes out as the flow wbs-concerthall-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the hall from the back of the stalls, with the stage, the organ and the balconies. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "place an orchestra",
+          "steps": [
+            "Pick the string microphones for the columns at the edge of the stage.",
+            "Pick the winds and the brass for the columns behind them.",
+            "Drag each column to its section.",
+            "Raise the audience columns only for the applause."
+          ],
+          "result": "Each section has its place, and the back of the stage has more hall."
+        },
+        {
+          "title": "bring a soloist forward",
+          "steps": [
+            "Click the column of the soloist.",
+            "Drag it to the front edge of the stage.",
+            "Drag its top up by a few dB."
+          ],
+          "result": "The soloist is nearer and drier than the orchestra."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The orchestra is not clear.",
+          "cause": "The columns are too far back and get too much hall.",
+          "remedy": "Drag them to the front edge of the stage."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Open Field",
+      "purpose": "The M456 Open Field mixes sounds outside, on grass without walls. Use it for nature sound, a parade or a play outdoors.",
+      "works": "There is no room sound here. The direction of a column is its direction, and its distance makes it both later and quieter. At the tree line, 50 m away, a sound is about 0.15 s late and 20 dB down. Positions 1 to 4 start near you, 5 to 10 half way, and 11 to 16 near the trees. The mix goes out as the flow wbs-openfield-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the grass to the tree line. While you move a column, it shows its delay and its loss. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "make a sound come from far away",
+          "steps": [
+            "Pick the source, such as a bell or a car.",
+            "Drag its column to the tree line.",
+            "Drag it slowly toward you while it plays."
+          ],
+          "result": "The sound comes nearer: it gets louder and its delay gets shorter."
+        },
+        {
+          "title": "place voices around the listener",
+          "steps": [
+            "Pick a source for each of the positions 1 to 4.",
+            "Drag each column to a different side, all at the same distance."
+          ],
+          "result": "All voices are equally loud, each from its own side."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "A sound is too quiet with its column at the top.",
+          "cause": "The distance takes up to 20 dB away.",
+          "remedy": "Drag the column nearer to the centre."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Bobsleigh",
+      "purpose": "The M456 Bobsleigh mixes the microphones along an ice run down a hill. Use it to make a sled come, pass and go.",
+      "works": "You stand at the big curve. Far columns are later, up to about 0.23 s, and quieter: the top of the hill is 20 dB down. There is no room sound. Positions 1 to 14 start along the run, from the start house at the top to the finish. Positions 15 and 16 start beside the run, for the people who watch. The mix goes out as the flow wbs-bobsleigh-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the ice run through the trees, the start house far away and the finish near you. While you move a column, it shows its delay and its loss. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "follow a sled with the microphones of the run",
+          "steps": [
+            "Pick a microphone of the run for each of the positions 1 to 14, from the top to the bottom.",
+            "Leave the columns on their marks.",
+            "Pick the crowd for positions 15 and 16.",
+            "Listen while a sled comes down."
+          ],
+          "result": "The sound comes from the hill, passes at the curve and goes to the finish."
+        },
+        {
+          "title": "make a ride from one recording",
+          "steps": [
+            "Pick the recording as the source of position 1.",
+            "Play it and drag the column down the run.",
+            "Keep the speed of your hand steady."
+          ],
+          "result": "The sound glides past the listener like a sled."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The start house is almost silent.",
+          "cause": "It is far away, so it loses 20 dB.",
+          "remedy": "Drag its top up, or drag its column down the run."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Tennis",
+      "purpose": "The M456 Tennis mixes a centre court from the place of the umpire at the net. Use it to hear on which side the ball is hit.",
+      "works": "The court goes away from you, so a player is in front or behind. The direction of a column is its direction. A far column is later, up to about 65 ms, but there is no room sound because the court is outside. Position 1 is the player on the far side, 2 the near player, 3 the umpire, and 4 to 7 the line judges. The others start as the crowd. The mix goes out as the flow wbs-tennis-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the court with the net across the middle and the stands around it. While you move a column, it shows its delay. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "mix a match",
+          "steps": [
+            "Pick the microphones of the two baselines for positions 1 and 2.",
+            "Pick the microphone of the umpire for position 3.",
+            "Pick the crowd for positions 8 to 16.",
+            "Push 5.1 on the M477.",
+            "Raise the baselines until each stroke is clear."
+          ],
+          "result": "Each stroke comes from its own end of the court."
+        },
+        {
+          "title": "keep the crowd down during play",
+          "steps": [
+            "Click a crowd column.",
+            "Drag its top down before the serve.",
+            "Drag it up again after the point."
+          ],
+          "result": "The strokes are clear, and the applause is full."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "Both players come from the front in stereo.",
+          "cause": "2.0 has no loudspeakers behind the listener.",
+          "remedy": "Push 5.1 on the M477."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Ping Pong",
+      "purpose": "The M456 Ping Pong mixes a table tennis hall from the chair of the umpire, beside the table. Use it to hear the ball go from left to right.",
+      "works": "The table is in front of you, so one player is at the left and one at the right. The hall is small: distance adds only some ms, and a column near the barriers gets a little more of the hall. Positions 1 and 2 start as the players, 3 as the umpire, 4 and 5 as the coaches, and 6 to 16 as the crowd. The mix goes out as the flow wbs-pingpong-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the table in its court, the low barriers and the crowd behind them. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "make the ball go from side to side",
+          "steps": [
+            "Pick the microphones at the two ends of the table for positions 1 and 2.",
+            "Drag their columns a little farther apart.",
+            "Lower the umpire and the coaches.",
+            "Listen in stereo."
+          ],
+          "result": "Each hit comes from its own end of the table."
+        },
+        {
+          "title": "add the coaches between the points",
+          "steps": [
+            "Pick their microphones for positions 4 and 5.",
+            "Click a coach column.",
+            "Push ON of the M456B between the points only."
+          ],
+          "result": "You hear the coaches, but not during play."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The ball stays in the middle.",
+          "cause": "The two columns are too near to each other, or both have the same source.",
+          "remedy": "Drag them apart and check the source of each one."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Hockey",
+      "purpose": "The M456 Hockey mixes an ice rink from centre ice. Use it for the hits on the boards, the skates and a crowd on all sides.",
+      "works": "The rink goes from left to right, so the two goals are at your sides. A far column is later, up to about 0.1 s, and has more of the long echo of the building. Position 1 starts at the faceoff, 2 to 5 as wingers and defence, and 6 and 7 as the goalies. The benches and the crowd come after them. The mix goes out as the flow wbs-hockey-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the ice inside the boards and the stands around it. While you move a column, it shows its delay. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "place the microphones of the rink",
+          "steps": [
+            "Pick the microphones of the two goals for positions 6 and 7.",
+            "Pick the microphones of the boards for positions 2 to 5.",
+            "Drag each column to the place of its microphone.",
+            "Pick the crowd for positions 11 to 16."
+          ],
+          "result": "A shot at the left goal comes from the left, and the crowd is all around."
+        },
+        {
+          "title": "make the hits clearer",
+          "steps": [
+            "Click the column of the microphone near the hits.",
+            "Drag it toward centre ice.",
+            "Drag its top up until the hits are clear."
+          ],
+          "result": "The hits have less echo and come through the crowd."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The mix has too much echo.",
+          "cause": "Many columns stand at the boards and in the stands.",
+          "remedy": "Drag the important columns nearer to centre ice."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Boxing",
+      "purpose": "The M456 Boxing mixes a fight from the middle of the ring, where the referee stands. Use it to have the punches near and the crowd around.",
+      "works": "The ring is raised, and columns in it stand on the canvas. A far column is later, up to about 40 ms, and has more of the echo of the arena. Positions 1 and 2 start as the boxers, very near to you, and 3 and 4 as the corners. Positions 5 to 8 are at the ringside, and 9 to 16 are the crowd. The mix goes out as the flow wbs-boxing-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the ring with its ropes, the tables at the ringside and the crowd. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "mix a round",
+          "steps": [
+            "Pick the ring microphones for positions 1 and 2.",
+            "Pick the ringside microphones for positions 5 to 8.",
+            "Pick the crowd for positions 9 to 16.",
+            "Raise positions 1 and 2 until the punches are clear."
+          ],
+          "result": "The punches are near and dry, and the crowd is around them."
+        },
+        {
+          "title": "listen to a corner between the rounds",
+          "steps": [
+            "Pick the microphones of the corners for positions 3 and 4.",
+            "Push ON of the M456B so that its light goes out for both.",
+            "Push ON for one corner in the pause."
+          ],
+          "result": "You hear the trainer only in the pause."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The punches have no direction.",
+          "cause": "The columns of the boxers are almost in the centre.",
+          "remedy": "Drag each one a little away from the centre."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Swimming",
+      "purpose": "The M456 Swimming mixes a 50 m pool from a point above its middle. Use it to have the lanes in order, with the stands on the two long sides.",
+      "works": "The pool goes from left to right, and the lanes go away from you. A far column is later, up to about 90 ms, and has more of the long echo of the hall. Positions 1 to 8 start as the swimmers, one in each lane. Position 9 is the starter at the end of the pool, and 10 to 16 are the stands. The mix goes out as the flow wbs-swimming-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places. Click a name to go to that place.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the pool with eight lanes, the blocks at both ends and the stands. While you move a column, it shows its delay. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "follow a race",
+          "steps": [
+            "Pick the microphone of each lane for positions 1 to 8.",
+            "Pick the start signal for position 9.",
+            "Play the race and drag the column of the leader down its lane.",
+            "Raise the stands for the finish."
+          ],
+          "result": "The leader moves across the sound, and the finish is loud."
+        },
+        {
+          "title": "make the start clear",
+          "steps": [
+            "Click the column of the starter.",
+            "Drag its top up before the start.",
+            "Drag the stands down for the same time."
+          ],
+          "result": "The start signal comes through the hall."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The speech of the starter is not clear.",
+          "cause": "The hall has a long echo, and the starter stands far away.",
+          "remedy": "Drag the column of the starter nearer to the middle."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Sports",
+      "purpose": "The M456 Sports holds the other fields of play in one module, such as football, curling or a ski slope. Use it when your sport has no place of its own.",
+      "works": "The list has seven columns: INDOOR, FIELDS, WATER, STREET, MOUNTAIN, MOTORSPORT and HISTORIC. Each field brings its size, its floor, its echo and sixteen marks with names. The Audio Tap keeps where you moved the marks of each field. The sources and the levels stay when you change the field. The direction of a column is its direction from the listener. The mix goes out as the flow wbs-sports-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places, with the sports in columns. Click a sport to go to it.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the picked field with its lines and its sixteen named marks. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "go to another sport",
+          "steps": [
+            "Push the Top screw.",
+            "Find the column of the list, such as FIELDS or WATER.",
+            "Click the name of the sport.",
+            "Look at the names of the marks and pick a source for each one that you use."
+          ],
+          "result": "The map shows the new field, and the mix has its size and its echo."
+        },
+        {
+          "title": "fit the marks to your own microphones",
+          "steps": [
+            "Go to your sport.",
+            "Drag each column to the place of the real microphone.",
+            "Click the Name of the M456B and type your own name."
+          ],
+          "result": "The marks are still there when you come back to this sport."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The sources of the last sport are still there.",
+          "cause": "All fields share one set of sources.",
+          "remedy": "Pick the correct source for each position at the M456B."
+        },
+        {
+          "sign": "A mark stands in the wrong place.",
+          "cause": "Somebody moved it, and the Tap keeps the change.",
+          "remedy": "Drag it back to its place."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M456",
+      "name": "Places",
+      "purpose": "The M456 Places holds all other locations where microphones are, such as an airport, a cockpit, a courtroom or a harbour. Use it for sound that is not on a stage or at a sport.",
+      "works": "The list has columns such as VENUES, DEVICES, BROADCAST, WORKPLACES, PUBLIC, MEDICAL and MAPS. Each place brings its size, its floor, its echo and sixteen marks with names. A place in MAPS is a plan of microphones on cables or radio, so distance does not make them late. The Audio Tap keeps the marks that you move in each place. The mix goes out as the flow wbs-places-mix.",
+      "controls": [
+        {
+          "name": "Top screw",
+          "does": "Opens the list of all places in columns. Click a place to go to it.",
+          "match": [
+            ".wbs-mod-top .wbs-screw"
+          ]
+        },
+        {
+          "name": "Map",
+          "does": "Shows the picked place with its floor and its sixteen named marks. A click picks a column. Drag a column to move it, and drag its top to set its level. Drag the empty floor to look from another side, and turn the wheel to come nearer.",
+          "match": [
+            ".vn-screen canvas",
+            ".st-screen canvas"
+          ]
+        },
+        {
+          "name": "POP OUT",
+          "does": "Opens the bucket in a window of its own, to fill a second screen.",
+          "match": [
+            "[data-vn-pop-out]"
+          ]
+        },
+        {
+          "name": "CHANNELS",
+          "does": "Shows or hides the columns, their marks and what stands on them. Lit while they show.",
+          "match": [
+            "[data-vn-layer=\"ch\"]"
+          ]
+        },
+        {
+          "name": "OUTPUTS",
+          "does": "Shows or hides the loudspeakers and their zones.",
+          "match": [
+            "[data-vn-layer=\"out\"]"
+          ]
+        },
+        {
+          "name": "INTERCOM",
+          "does": "Shows or hides the intercom panels and the headsets.",
+          "match": [
+            "[data-vn-layer=\"ic\"]"
+          ]
+        },
+        {
+          "name": "TURRETS",
+          "does": "Shows or hides the announcer turrets.",
+          "match": [
+            "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "LABELS",
+          "does": "Shows or hides the names on the map.",
+          "match": [
+            "[data-vn-layer=\"lbl\"]"
+          ]
+        },
+        {
+          "name": "ARROWS",
+          "does": "Shows or hides the arrows from a name to its item.",
+          "match": [
+            "[data-vn-layer=\"arr\"]"
+          ]
+        },
+        {
+          "name": "Bank keys 1-24 to 121-128",
+          "does": "Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24.",
+          "match": [
+            "[data-vn-bank]"
+          ]
+        },
+        {
+          "name": "DEMO screw",
+          "does": "The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out.",
+          "match": [
+            ".vn-demo"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "open a place and give it sound",
+          "steps": [
+            "Push the Top screw.",
+            "Find the column and click the name of the place.",
+            "Click a column on the Map.",
+            "Pick its sound at the red screen of the M456B."
+          ],
+          "result": "The column is green, and you hear the sound in that place."
+        },
+        {
+          "title": "listen to many microphones on a plan",
+          "steps": [
+            "Push the Top screw and click a place in MAPS.",
+            "Pick the flow of each microphone at its mark.",
+            "Look for the tall green columns."
+          ],
+          "result": "You see on the plan where the sound is."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The place has other names on its marks than you expect.",
+          "cause": "Each place brings its own names.",
+          "remedy": "Click the Name of the M456B and type your own."
+        },
+        {
+          "sign": "Some sources are different from the other places.",
+          "cause": "A place can bring its own sources, which stay in that place.",
+          "remedy": "Pick your sources there again. The other places do not change."
+        },
+        {
+          "sign": "A column stays flat on the floor as a ring.",
+          "cause": "The position has no source.",
+          "remedy": "Pick a source on the M456B beside the map."
+        },
+        {
+          "sign": "The columns move, but there is no sound.",
+          "cause": "The Audio Tap does the mixing, and it does not run.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        }
+      ]
+    },
+    {
+      "model": "M495",
+      "name": "Stereo Monitor Module",
+      "purpose": "The M495 controls one group of loudspeakers in the place that you picked. Use it to send the programme to that zone, to protect its loudspeakers and to speak to the people there.",
+      "works": "Each zone of the place has its own M495, up to 16. The five source keys select what the zone plays. The sound goes through LEVEL, DIM and MUTE, then through the limiter, and leaves as a flow of its own. TALK puts a voice into the zone and lowers the programme by 15 dB. The Audio Tap does all of this. Without it, the module is empty and shows NO TAP.",
+      "controls": [
+        {
+          "name": "Zone name",
+          "where": "When the Audio Tap runs",
+          "does": "Shows the name of the zone. Click it to type up to 8 characters.",
+          "match": [
+            "[data-ls-name]"
+          ]
+        },
+        {
+          "name": "VU meter",
+          "where": "When the Audio Tap runs",
+          "does": "Shows what goes to the loudspeakers. 0 VU is −20 dBFS.",
+          "match": [
+            "[data-ls-vu]"
+          ]
+        },
+        {
+          "name": "MIX",
+          "where": "When the Audio Tap runs",
+          "does": "Plays the mix of the place itself.",
+          "match": [
+            "[data-ls-src=\"MIX\"]"
+          ]
+        },
+        {
+          "name": "MST",
+          "where": "When the Audio Tap runs",
+          "does": "Plays the full master of the console. A new zone starts here.",
+          "match": [
+            "[data-ls-src=\"MST\"]"
+          ]
+        },
+        {
+          "name": "M1 and M2",
+          "where": "When the Audio Tap runs",
+          "does": "Play only master 1 or only master 2 of the console.",
+          "match": [
+            "[data-ls-src=\"M1\"]",
+            "[data-ls-src=\"M2\"]"
+          ]
+        },
+        {
+          "name": "SUB",
+          "where": "When the Audio Tap runs",
+          "does": "Plays a sub group. Push it again for the next one, 1 to 8.",
+          "match": [
+            "[data-ls-src=\"SUB\"]"
+          ]
+        },
+        {
+          "name": "LIMIT lamps 12 and 6",
+          "where": "When the Audio Tap runs",
+          "does": "Light when the limiter takes 12 dB or 6 dB away.",
+          "match": [
+            "[data-ls-lamp=\"led12\"]",
+            "[data-ls-lamp=\"led6\"]"
+          ]
+        },
+        {
+          "name": "LIMIT THLD",
+          "where": "When the Audio Tap runs",
+          "does": "Sets the highest level, from 0 to +20, where 0 is −20 dBFS. It starts at +18, which is −2 dBFS.",
+          "match": [
+            "[data-ls-thld]"
+          ]
+        },
+        {
+          "name": "LIM",
+          "where": "When the Audio Tap runs",
+          "does": "Puts the limiter in or out. It starts in. The lamp above it lights when it takes 1 dB or more.",
+          "match": [
+            "[data-ls-k=\"lim\"]"
+          ]
+        },
+        {
+          "name": "RMS",
+          "where": "When the Audio Tap runs",
+          "does": "Puts a second, slow limiter in, against long loud sound that heats the loudspeakers. It starts out.",
+          "match": [
+            "[data-ls-k=\"rms\"]"
+          ]
+        },
+        {
+          "name": "RLS",
+          "where": "When the Audio Tap runs",
+          "does": "Sets how fast the limiter lets go, from 0.1 to 5 s. It starts at 0.5 s.",
+          "match": [
+            "[data-ls-rls]"
+          ]
+        },
+        {
+          "name": "THLD",
+          "where": "When the Audio Tap runs",
+          "does": "Sets the level for RMS, from −40 to 0 dBFS. It starts at −10 dBFS.",
+          "match": [
+            "[data-ls-rmst]"
+          ]
+        },
+        {
+          "name": "DIM LVL",
+          "where": "When the Audio Tap runs",
+          "does": "Sets how much quieter DIM makes the zone, from −40 to −3 dB. It starts at −20 dB.",
+          "match": [
+            "[data-ls-dim]"
+          ]
+        },
+        {
+          "name": "AMB",
+          "where": "When the Audio Tap runs",
+          "does": "Raises the programme when the crowd gets louder. Click its name to pick the microphone that listens, and CONT or GATED.",
+          "match": [
+            "[data-ls-amb]"
+          ]
+        },
+        {
+          "name": "MUTE",
+          "where": "When the Audio Tap runs",
+          "does": "Silences the zone. The key lights.",
+          "match": [
+            "[data-ls-k=\"mute\"]"
+          ]
+        },
+        {
+          "name": "DIM",
+          "where": "When the Audio Tap runs",
+          "does": "Makes the zone quieter by DIM LVL.",
+          "match": [
+            "[data-ls-k=\"dim\"]"
+          ]
+        },
+        {
+          "name": "MONO",
+          "where": "When the Audio Tap runs",
+          "does": "Plays both channels as one.",
+          "match": [
+            "[data-ls-k=\"mono\"]"
+          ]
+        },
+        {
+          "name": "TALK",
+          "where": "When the Audio Tap runs",
+          "does": "Hold it to speak to the zone. It also lights when the intercom or a page speaks to this zone.",
+          "match": [
+            "[data-ls-talk]"
+          ]
+        },
+        {
+          "name": "LEVEL",
+          "where": "When the Audio Tap runs",
+          "does": "Sets the level of the zone from OFF (−60 dB) to +10 dB. A double-click sets it to 0 dB.",
+          "match": [
+            "[data-ls-level]"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "play the mix of the place in a zone",
+          "steps": [
+            "Go to the place on the map, then open LOUDSPEAKERS.",
+            "Turn LEVEL down.",
+            "Push MIX until it lights.",
+            "Turn LEVEL up slowly until the zone is loud enough.",
+            "Turn LIMIT THLD down until LIM only lights at the loudest moments."
+          ],
+          "result": "The zone plays the mix, and the limiter stops the highest peaks."
+        },
+        {
+          "title": "speak to the people in one zone",
+          "steps": [
+            "Find the module with the name of the zone.",
+            "Hold TALK and speak.",
+            "Let TALK go."
+          ],
+          "result": "The people hear you above the programme, which then comes back to its level."
+        },
+        {
+          "title": "make a zone quiet for a short time",
+          "steps": [
+            "Push DIM to make it quieter, or MUTE to make it silent.",
+            "Turn DIM LVL when DIM is too much or too little.",
+            "Push the same key again at the end."
+          ],
+          "result": "The zone comes back to the same level as before."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The module shows NO TAP.",
+          "cause": "The Audio Tap does not run on this computer.",
+          "remedy": "Start the Ward-Beck Audio Tap."
+        },
+        {
+          "sign": "The zone is silent.",
+          "cause": "MUTE is lit, LEVEL is at OFF, or the source has no sound.",
+          "remedy": "Look at the VU meter, then check MUTE, LEVEL and the source keys."
+        },
+        {
+          "sign": "The zone does not get louder when you turn LEVEL up.",
+          "cause": "The limiter holds the level.",
+          "remedy": "Look at the LIMIT lamps, then turn the source down or LIMIT THLD up."
+        },
+        {
+          "sign": "AMB opens a list and does not light.",
+          "cause": "No microphone is picked for it.",
+          "remedy": "Pick the microphone in the list."
+        }
+      ],
+      "notes": [
+        "The zones belong to the place that you picked last. A different place has different zones."
+      ]
+    }
+  ]
+}
