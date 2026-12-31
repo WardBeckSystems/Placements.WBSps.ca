@@ -15,7 +15,7 @@ Draft, under the development manufacturer identifier 7D. Written by `midi2_profi
 
 ## stage (bucket PLACEMENT, 5)
 
-Profile `7D 00 00 05 01`. Resources: ResourceList, DeviceInfo, X-State, X-ParameterList, X-Blocks.
+Profile `7D 00 00 05 01`. Resources: ResourceList, DeviceInfo, X-State, X-ParameterList.
 
 The order is that of every control protocol of the Tap: the inputs, then the named parameters, then bare numbered controls.
 
@@ -44,7 +44,7 @@ An input reads `null` when nothing is connected, `connected` when the Tap does n
 
 ## venues (bucket CONTROL, 19)
 
-Profile `7D 00 00 13 01`. Resources: ResourceList, DeviceInfo, X-State, X-ParameterList, X-Blocks.
+Profile `7D 00 00 13 01`. Resources: ResourceList, DeviceInfo, X-State, X-ParameterList.
 
 The order is that of every control protocol of the Tap: the inputs, then the named parameters, then bare numbered controls.
 
