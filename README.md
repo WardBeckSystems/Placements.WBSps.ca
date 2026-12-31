@@ -56,7 +56,7 @@
 
 **Browse and edit them online: <https://wardbecksystems.github.io/Placements.WBSps.ca/>**, the floor drawn from above
 with every channel on it (drag a mark to move it), the patch list beside it, checked as you type. Edits stay in your browser
-until DOWNLOAD or COMMIT (to this repo, with your own GitHub token: Contents read/write here, kept in your browser only).
+until DOWNLOAD or COMMIT (to this repo, with your own GitHub token: Contents read/write here, kept until the browser tab closes).
 
 Every XTM placement (the PLACEMENT drop-up) as one JSON file in its own folder, `Places/<KEY>/`. Each file is the placement's patch list
 first, then what the bucket draws:
@@ -1023,7 +1023,7 @@ repository. Then move the submodule pointer in the XTM and build the XTM again.
 | `docs/example.ts` | Reads one placement as plain data (`node docs/example.ts`) |
 | `Places/PLACE.*.WBSps.ca` | The place repos (submodules): the buckets of the STAGE, the venues (ARENA, STADIUM, STUDIO …), the sports with their own buckets, and the SPORTS and PLACES pickers. The XTM imports them from here |
 | `shows/*.json` | The intercom shows of the sports that have buckets of their own |
-| `index.html`, `editor/editor.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
+| `index.html`, `editor/editor.js`, `editor/access-token.js`, `editor/editor.css` | The online browser and editor (the Pages site of this repo): the floor from above, the patch list, the live checks, DOWNLOAD and COMMIT |
 | `tools/intercom-shows.mjs` | Writes the `intercom` show into each placement |
 | `tools/motorsports.mjs` | Writes the MOTORSPORT column of the SPORTS bucket (`Places/<KEY>/sports.<key>.json`) and adds it to `index.json` |
 | `tools/productions.mjs` | Writes the production formats of PLACES (`Places/<KEY>/places.<key>.json`) and adds them to `index.json` |

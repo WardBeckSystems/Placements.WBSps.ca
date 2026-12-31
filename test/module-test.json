@@ -4,6 +4,7 @@
     {"view": "places", "minModules": 3, "models": ["M456", "M456B", "M477"]}
   ],
   "checks": [
-    "node tools/check-places.mjs"
+    "node tools/check-places.mjs",
+    "node SUB MODULE - Placements.WBSps.ca/test/check-access-token.mjs"
   ]
 }

@@ -8,8 +8,10 @@
  *   edit     any cell of the patch list; drag a mark on the plan to move it; + CHANNEL; JSON (JavaScript Object Notation) edits the whole file
  *   check    the same rules as XTM (Ward-Beck XTM console) tools/check-places.mjs, live: 16 positions, known microphones, the talent's turrets in order
  *   keep     edits are drafts in this browser until DOWNLOAD (the file) or COMMIT (to GitHub, with your own token:
- *            a fine-grained token with Contents read/write on this repository, kept in this browser only)
+ *            a fine-grained token with Contents read/write on this repository, kept until this browser tab closes: access-token.js)
  */
+
+import { forgetOldToken, forgetToken, keepToken, readToken } from './access-token.js';
 
 const REPOSITORY = 'WardBeckSystems/Placements.WBSps.ca';
 const MICROPHONES = ['Shotgun', 'Ambience condenser', 'Radio lavalier', 'Boundary', 'MEMS capsule', 'Desk dynamic', 'Line in (DI)',
@@ -281,11 +283,11 @@ function askText(question, initial = '') {
 $('#commit').onclick = async () => {
   if (!dirty(current)) { status('nothing changed'); return; }
   if (!check() && !confirm('This file has faults (in red). Commit it anyway?')) return;
-  let token = localStorage.getItem('placements.token');
+  let token = readToken();
   if (!token) {
-    token = await askText(`A GitHub token with Contents read/write on ${REPOSITORY} (kept in this browser only):`) ?? '';
+    token = await askText(`A GitHub token with Contents read/write on ${REPOSITORY} (kept until this tab closes):`) ?? '';
     if (!token) return;
-    localStorage.setItem('placements.token', token);
+    keepToken(token);
   }
   const message = await askText('What changed?', `${current}: edited in the placements editor`);
   if (!message) return;
@@ -293,7 +295,7 @@ $('#commit').onclick = async () => {
   status('committing …');
   try {
     const now = await fetch(`${api}?ref=main`, { headers, cache: 'no-store' });
-    if (now.status === 401) { localStorage.removeItem('placements.token'); throw new Error('token refused'); }
+    if (now.status === 401) { forgetToken(); throw new Error('token refused'); }
     const sha = (await now.json()).sha;
     const body = text(files.get(current).data), base64Content = btoa(String.fromCharCode(...new TextEncoder().encode(body)));
     const response = await fetch(api, { method: 'PUT', headers, body: JSON.stringify({ message, content: base64Content, sha, branch: 'main' }) });
@@ -304,4 +306,5 @@ $('#commit').onclick = async () => {
 };
 
 window.addEventListener('hashchange', () => { const hashName = decodeURIComponent(location.hash.slice(1)); if (hashName !== current && files.has(hashName)) open(hashName); });
+forgetOldToken();
 load();
