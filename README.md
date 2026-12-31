@@ -1196,60 +1196,7 @@ Hold the model number M456 for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#stage](https://xtm.wbsps.ca/#stage), [#arena](https://xtm.wbsps.ca/#arena), [#stadium](https://xtm.wbsps.ca/#stadium), [#studio](https://xtm.wbsps.ca/#studio), [#gathering](https://xtm.wbsps.ca/#gathering), [#audience](https://xtm.wbsps.ca/#audience), [#concerthall](https://xtm.wbsps.ca/#concerthall), [#openfield](https://xtm.wbsps.ca/#openfield), [#bobsleigh](https://xtm.wbsps.ca/#bobsleigh), [#tennis](https://xtm.wbsps.ca/#tennis), [#pingpong](https://xtm.wbsps.ca/#pingpong), [#hockey](https://xtm.wbsps.ca/#hockey), [#boxing](https://xtm.wbsps.ca/#boxing), [#swimming](https://xtm.wbsps.ca/#swimming), [#sports](https://xtm.wbsps.ca/#sports), [#places](https://xtm.wbsps.ca/#places) and [#loudspeakers](https://xtm.wbsps.ca/#loudspeakers). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-**M456 Stage**
-
-1. PUSH a column to pick a position.
-2. HOLD and drag it to where it stands.
-3. HOLD and drag its top for the level.
-4. WATCH the column light with its sound.
-
-**M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position, M456B Position and M456B Position**
-
-1. PUSH NEXT to pick a position.
-2. PICK its sound at the red screen.
-3. PUSH ON until the key lights.
-4. TURN PAN for left and right.
-5. TURN "PUSH" for front and back.
-6. TURN LEVEL to set how loud.
-7. WATCH the lamp. Green: it has sound.
-
-**M477 Return**
-
-1. PUSH 2.0, 4.0 or 5.1 for the speakers.
-2. TURN RETURN LEVEL to set how loud.
-3. WATCH the meter: the mix of the stage.
-
-**M456 Arena, M456 Stadium, M456 Studio, M456 Gathering, M456 Studio Audience, M456 Concert Hall, M456 Open Field, M456 Bobsleigh, M456 Tennis, M456 Ping Pong, M456 Hockey, M456 Boxing and M456 Swimming**
-
-1. PUSH a column to pick a position.
-2. HOLD and drag it to where it stands.
-3. HOLD and drag its top for the level.
-4. PUSH CHANNELS to show or hide them.
-5. WATCH the column light with its sound.
-
-**M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return, M477 Return and M477 Return**
-
-1. PUSH 2.0, 4.0 or 5.1 for the speakers.
-2. TURN RETURN LEVEL to set how loud.
-3. WATCH the meter: the mix of the place.
-
-**M456 Sports and M456 Places**
-
-1. PUSH the top screw to pick the place.
-2. PUSH a column to pick a position.
-3. HOLD and drag it to where it stands.
-4. HOLD and drag its top for the level.
-5. PUSH CHANNELS to show or hide them.
-6. WATCH the column light with its sound.
-
-**M495 Stereo Monitor Module**
-
-1. PUSH MIX to play the place's mix.
-2. TURN LEVEL to set how loud.
-3. TURN LIMIT THLD to protect the loudspeakers.
-4. PUSH DIM or MUTE to make it quiet.
-5. HOLD TALK to speak to the zone.
-6. WATCH the meter: what the loudspeakers get.
+The steps of each job are in the [Manual](#manual).
 <!-- /made:use -->
 
 ## Controls
