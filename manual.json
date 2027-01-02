@@ -348,6 +348,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -469,6 +483,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -596,6 +624,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -720,6 +762,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -851,6 +907,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -974,6 +1044,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -1101,6 +1185,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -1220,6 +1318,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -1344,6 +1456,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -1472,6 +1598,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -1593,6 +1733,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -1720,6 +1874,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -1844,6 +2012,20 @@
           ]
         },
         {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
+          ]
+        },
+        {
           "name": "LABELS",
           "does": "Shows or hides the names on the map.",
           "match": [
@@ -1965,6 +2147,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {
@@ -2094,6 +2290,20 @@
           "does": "Shows or hides the announcer turrets.",
           "match": [
             "[data-vn-layer=\"tur\"]"
+          ]
+        },
+        {
+          "name": "PERFORMERS",
+          "does": "Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies.",
+          "match": [
+            "[data-vn-layer=\"perf\"]"
+          ]
+        },
+        {
+          "name": "ANTENNA",
+          "does": "Shows or hides the antennas that the AIR SPACE has in this venue.",
+          "match": [
+            "[data-vn-layer=\"ant\"]"
           ]
         },
         {

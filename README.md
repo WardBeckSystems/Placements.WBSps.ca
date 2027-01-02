@@ -292,10 +292,12 @@ The direction from the centre to a column is the direction that you hear. The di
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to put the applause all around the listener
 
@@ -343,10 +345,12 @@ You stand on the centre spot. The direction of a column is its direction in the 
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to place the crowd and the field
 
@@ -394,10 +398,12 @@ Left and right on the floor is left and right on the loudspeakers. The distance 
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to put a voice in front of a band
 
@@ -449,10 +455,12 @@ The presenters are on the front loudspeakers. A person farther back moves to the
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to set up a meeting with questions from the room
 
@@ -505,10 +513,12 @@ The set is on the front loudspeakers. Higher on the steps, a column moves to the
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to balance the hosts and the laughter
 
@@ -559,10 +569,12 @@ On the stage, a column is on the front loudspeakers, and farther back it gets mo
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to place an orchestra
 
@@ -610,10 +622,12 @@ There is no room sound here. The direction of a column is its direction, and its
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to make a sound come from far away
 
@@ -659,10 +673,12 @@ You stand at the big curve. Far columns are later, up to about 0.23 s, and quiet
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to follow a sled with the microphones of the run
 
@@ -710,10 +726,12 @@ The court goes away from you, so a player is in front or behind. The direction o
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to mix a match
 
@@ -762,10 +780,12 @@ The table is in front of you, so one player is at the left and one at the right.
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to make the ball go from side to side
 
@@ -813,10 +833,12 @@ The rink goes from left to right, so the two goals are at your sides. A far colu
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to place the microphones of the rink
 
@@ -864,10 +886,12 @@ The ring is raised, and columns in it stand on the canvas. A far column is later
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to mix a round
 
@@ -915,10 +939,12 @@ The pool goes from left to right, and the lanes go away from you. A far column i
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to follow a race
 
@@ -966,10 +992,12 @@ The list has seven columns: INDOOR, FIELDS, WATER, STREET, MOUNTAIN, MOTORSPORT 
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to go to another sport
 
@@ -1018,10 +1046,12 @@ The list has columns such as VENUES, DEVICES, BROADCAST, WORKPLACES, PUBLIC, MED
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to open a place and give it sound
 
